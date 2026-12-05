@@ -518,6 +518,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get errUndefinedResult => 'Este cálculo no da un número válido.';
 
   @override
+  String get errProfessorRejected =>
+      'El juez del profesor no acepta esta cuenta: usa enteros hasta 32536, potencias con números hasta 9, un ! cada vez y raíces exactas.';
+
+  @override
   String get opPlus => 'Suma';
 
   @override

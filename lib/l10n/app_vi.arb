@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Phép tính này không ra một số hợp lệ.",
+  "errProfessorRejected": "Bộ chấm của giáo sư không chấp nhận phép tính này: dùng số nguyên đến 32536, lũy thừa với số đến 9, mỗi lần một dấu ! và căn khai được hết.",
   "opPlus": "Phép cộng",
   "opMinus": "Phép trừ hoặc dấu âm",
   "opTimes": "Phép nhân",

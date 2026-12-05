@@ -488,6 +488,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get errUndefinedResult => 'この計算は有効な数になりません。';
 
   @override
+  String get errProfessorRejected =>
+      '先生の判定プログラムはこの式を受け付けません：32536 までの整数、9 までの数のべき乗、! は一度に 1 つ、割り切れる根だけを使ってください。';
+
+  @override
   String get opPlus => '足し算';
 
   @override

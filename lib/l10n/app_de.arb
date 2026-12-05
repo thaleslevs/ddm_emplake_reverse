@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Diese Rechnung ergibt keine gültige Zahl.",
+  "errProfessorRejected": "Der Prüfer des Professors akzeptiert das nicht: ganze Zahlen bis 32536, Potenzen mit Zahlen bis 9, nur ein ! auf einmal und exakte Wurzeln.",
   "opPlus": "Addition",
   "opMinus": "Subtraktion oder Minuszeichen",
   "opTimes": "Multiplikation",

@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Ce calcul ne donne pas un nombre valide.",
+  "errProfessorRejected": "Le correcteur du professeur refuse ce calcul : entiers jusqu'à 32536, puissances avec des nombres jusqu'à 9, un seul ! à la fois et racines exactes.",
   "opPlus": "Addition",
   "opMinus": "Soustraction ou signe négatif",
   "opTimes": "Multiplication",

@@ -514,6 +514,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get errUndefinedResult => 'Questo calcolo non dà un numero valido.';
 
   @override
+  String get errProfessorRejected =>
+      'Il correttore del professore non accetta questo calcolo: interi fino a 32536, potenze con numeri fino a 9, un ! alla volta e radici esatte.';
+
+  @override
   String get opPlus => 'Addizione';
 
   @override

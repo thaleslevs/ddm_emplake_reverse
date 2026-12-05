@@ -519,6 +519,10 @@ class AppLocalizationsPt extends AppLocalizations {
       'Esta conta não resulta em um número válido.';
 
   @override
+  String get errProfessorRejected =>
+      'O juiz do professor não aceita esta conta: use inteiros até 32536, potências com números até 9, um ! de cada vez e raízes exatas.';
+
+  @override
   String get opPlus => 'Soma';
 
   @override

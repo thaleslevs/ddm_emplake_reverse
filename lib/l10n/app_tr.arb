@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Bu işlem geçerli bir sayı vermiyor.",
+  "errProfessorRejected": "Hocanın denetleyicisi bunu kabul etmiyor: 32536'ya kadar tam sayılar, 9'a kadar sayılarla üs, tek seferde bir ! ve tam kökler kullanın.",
   "opPlus": "Toplama",
   "opMinus": "Çıkarma veya eksi işareti",
   "opTimes": "Çarpma",

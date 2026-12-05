@@ -139,6 +139,7 @@
   "errInvalidFactorial": "Factorial only exists for non-negative integers.",
   "errFactorialTooLarge": "Factorial too large (the maximum is {max}!).",
   "errUndefinedResult": "This calculation doesn't produce a valid number.",
+  "errProfessorRejected": "The professor's checker doesn't accept this: use whole numbers up to 32536, powers with numbers up to 9, one ! at a time and exact roots.",
   "opPlus": "Addition",
   "opMinus": "Subtraction or negative sign",
   "opTimes": "Multiplication",

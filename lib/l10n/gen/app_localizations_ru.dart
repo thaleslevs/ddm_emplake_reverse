@@ -521,6 +521,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get errUndefinedResult => 'Это вычисление не даёт допустимого числа.';
 
   @override
+  String get errProfessorRejected =>
+      'Проверка преподавателя это не принимает: целые числа до 32536, степени с числами до 9, по одному ! и точные корни.';
+
+  @override
   String get opPlus => 'Сложение';
 
   @override

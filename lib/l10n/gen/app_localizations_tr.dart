@@ -503,6 +503,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get errUndefinedResult => 'Bu işlem geçerli bir sayı vermiyor.';
 
   @override
+  String get errProfessorRejected =>
+      'Hocanın denetleyicisi bunu kabul etmiyor: 32536\'ya kadar tam sayılar, 9\'a kadar sayılarla üs, tek seferde bir ! ve tam kökler kullanın.';
+
+  @override
   String get opPlus => 'Toplama';
 
   @override

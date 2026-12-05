@@ -506,6 +506,10 @@ class AppLocalizationsUr extends AppLocalizations {
   String get errUndefinedResult => 'اس حساب سے کوئی درست نمبر نہیں نکلتا۔';
 
   @override
+  String get errProfessorRejected =>
+      'پروفیسر کا جانچنے والا یہ حساب قبول نہیں کرتا: 32536 تک کے پورے اعداد، 9 تک کے اعداد والی قوت، ایک وقت میں ایک ! اور مکمل جذر استعمال کریں۔';
+
+  @override
   String get opPlus => 'جمع';
 
   @override

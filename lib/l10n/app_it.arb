@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Questo calcolo non dà un numero valido.",
+  "errProfessorRejected": "Il correttore del professore non accetta questo calcolo: interi fino a 32536, potenze con numeri fino a 9, un ! alla volta e radici esatte.",
   "opPlus": "Addizione",
   "opMinus": "Sottrazione o segno negativo",
   "opTimes": "Moltiplicazione",

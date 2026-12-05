@@ -483,6 +483,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get errUndefinedResult => '这个计算得不到有效的数字。';
 
   @override
+  String get errProfessorRejected =>
+      '老师的判定程序不接受此算式：只能用不超过 32536 的整数、底数和指数不超过 9 的幂、每次一个 !，且开方要开得尽。';
+
+  @override
   String get opPlus => '加法';
 
   @override

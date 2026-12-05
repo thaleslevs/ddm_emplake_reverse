@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Itungan iki ora ngasilaké angka sing sah.",
+  "errProfessorRejected": "Pamriksané dosen ora nampa itungan iki: anggonen angka wutuh nganti 32536, pangkat nganggo angka nganti 9, siji ! saben wektu, lan oyod sing pas.",
   "opPlus": "Penjumlahan",
   "opMinus": "Pengurangan utawa tandha negatif",
   "opTimes": "Perkalian",

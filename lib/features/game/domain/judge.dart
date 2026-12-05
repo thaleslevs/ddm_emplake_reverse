@@ -3,6 +3,7 @@ import 'evaluator.dart';
 import 'expression.dart';
 import 'level.dart';
 import 'parser.dart';
+import 'professor/expression_compiler.dart' as professor;
 import 'token.dart';
 
 sealed class Verdict {
@@ -60,7 +61,19 @@ Verdict judge(List<Token> tokens, {required List<int> digits, required Level lev
     final evaluator = Evaluator(level);
     final left = evaluator.evaluate(equation.left);
     final right = evaluator.evaluate(equation.right);
-    return Evaluator.areEqual(left, right) ? Correct(left) : Incorrect(left, right);
+    final equal = Evaluator.areEqual(left, right);
+
+    // O enunciado permite usar o isExprTrue do professor; ele dá a palavra
+    // final sempre que a conta está na linguagem dele (só inteiros, sem |x|,
+    // ⌊x⌋ e ⌈x⌉). As frações do Fácil continuam com o nosso juiz.
+    final text = professorText(tokens);
+    if (text == null || (level.allowsFractionalDivision && evaluator.sawFraction)) {
+      return equal ? Correct(left) : Incorrect(left, right);
+    }
+    final accepted = professor.isExprTrue(text);
+    if (accepted) return Correct(left);
+    if (equal) throw const ProfessorRejected();
+    return Incorrect(left, right);
   } on EquationError catch (e) {
     return Invalid(e);
   }
@@ -72,4 +85,30 @@ bool _sameList(List<int> a, List<int> b) {
     if (a[i] != b[i]) return false;
   }
   return true;
+}
+
+/// As peças escritas na sintaxe do isExprTrue (`sqrt2`, `sqrt3`, `**`).
+/// Devolve null se a conta usa |x|, ⌊x⌋ ou ⌈x⌉, que ele não tem.
+String? professorText(List<Token> tokens) {
+  final parts = <String>[];
+  for (final t in tokens) {
+    final s = switch (t.kind) {
+      TokenKind.digit => '${t.value}',
+      TokenKind.plus => '+',
+      TokenKind.minus => '-',
+      TokenKind.times => '*',
+      TokenKind.divide => '/',
+      TokenKind.power => '**',
+      TokenKind.sqrt => 'sqrt2',
+      TokenKind.cbrt => 'sqrt3',
+      TokenKind.factorial => '!',
+      TokenKind.parenOpen => '(',
+      TokenKind.parenClose => ')',
+      TokenKind.equals => '=',
+      _ => null,
+    };
+    if (s == null) return null;
+    parts.add(s);
+  }
+  return parts.join(' ');
 }

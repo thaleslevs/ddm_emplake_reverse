@@ -73,3 +73,10 @@ final class FactorialTooLarge extends EquationError {
 final class UndefinedResult extends EquationError {
   const UndefinedResult({super.tokenIndex});
 }
+
+/// A conta fecha pelas nossas contas, mas o isExprTrue do professor recusa:
+/// número acima de 32536, potência com número maior que 9, dois ! seguidos,
+/// raiz que não dá exata ou raiz cúbica de negativo.
+final class ProfessorRejected extends EquationError {
+  const ProfessorRejected();
+}

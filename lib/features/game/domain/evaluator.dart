@@ -5,9 +5,13 @@ import 'expression.dart';
 import 'level.dart';
 
 class Evaluator {
-  const Evaluator(this.level);
+  Evaluator(this.level);
 
   final Level level;
+
+  /// Algum valor no meio da conta não foi inteiro (só acontece no Fácil ou
+  /// com raízes e potências). O isExprTrue do professor só conhece inteiros.
+  bool sawFraction = false;
 
   static const maxFactorial = 20;
 
@@ -28,7 +32,9 @@ class Evaluator {
     if (!value.isFinite || value.abs() > maxMagnitude) {
       throw UndefinedResult(tokenIndex: expr.tokenIndex);
     }
-    return snap(value);
+    final snapped = snap(value);
+    if (!isInteger(snapped)) sawFraction = true;
+    return snapped;
   }
 
   double _binary(Binary e) {
@@ -36,9 +42,9 @@ class Evaluator {
     final r = evaluate(e.right);
     switch (e.op) {
       case BinaryOp.add:
-        return l + r;
+        return cancel(l + r, l, r);
       case BinaryOp.subtract:
-        return l - r;
+        return cancel(l - r, l, r);
       case BinaryOp.multiply:
         return l * r;
       case BinaryOp.divide:
@@ -97,9 +103,22 @@ class Evaluator {
     };
   }
 
-  static bool isInteger(double x) => (x - x.roundToDouble()).abs() < _eps * math.max(1, x.abs());
+  /// Inteiro a menos do erro de arredondamento (relativo ao tamanho de x).
+  ///
+  /// Perto de zero não há tolerância: 24^-7 ≈ 0,0000000002 não é inteiro.
+  /// Os zeros que vêm de arredondamento (√2·√2 − 2) já viram 0 em [cancel].
+  static bool isInteger(double x) {
+    final r = x.roundToDouble();
+    if (r == 0) return x == 0;
+    return (x - r).abs() < _eps * x.abs();
+  }
 
   static double snap(double x) => isInteger(x) ? x.roundToDouble() : x;
 
-  static bool areEqual(double a, double b) => (a - b).abs() <= _eps * math.max(1, math.max(a.abs(), b.abs()));
+  /// Soma ou subtração que deveria dar zero, mas sobrou só erro de
+  /// arredondamento das parcelas, vira zero exato.
+  static double cancel(double result, double l, double r) =>
+      result.abs() <= 1e-12 * math.max(l.abs(), r.abs()) ? 0 : result;
+
+  static bool areEqual(double a, double b) => a == b || (a - b).abs() <= _eps * math.max(a.abs(), b.abs());
 }

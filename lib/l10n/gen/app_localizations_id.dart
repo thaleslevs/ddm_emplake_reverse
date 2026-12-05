@@ -512,6 +512,10 @@ class AppLocalizationsId extends AppLocalizations {
       'Perhitungan ini tidak menghasilkan angka yang sah.';
 
   @override
+  String get errProfessorRejected =>
+      'Pemeriksa dari dosen tidak menerima hitungan ini: pakai bilangan bulat sampai 32536, pangkat dengan angka sampai 9, satu ! sekali, dan akar yang pas.';
+
+  @override
   String get opPlus => 'Penjumlahan';
 
   @override

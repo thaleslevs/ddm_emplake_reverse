@@ -61,6 +61,7 @@ extension GameTexts on AppLocalizations {
     InvalidFactorial() => errInvalidFactorial,
     FactorialTooLarge(:final max) => errFactorialTooLarge(max),
     UndefinedResult() => errUndefinedResult,
+    ProfessorRejected() => errProfessorRejected,
   };
 
   String formatValue(double value) {

@@ -515,6 +515,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'This calculation doesn\'t produce a valid number.';
 
   @override
+  String get errProfessorRejected =>
+      'The professor\'s checker doesn\'t accept this: use whole numbers up to 32536, powers with numbers up to 9, one ! at a time and exact roots.';
+
+  @override
   String get opPlus => 'Addition';
 
   @override

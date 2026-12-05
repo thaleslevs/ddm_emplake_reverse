@@ -508,6 +508,10 @@ class AppLocalizationsMl extends AppLocalizations {
   String get errUndefinedResult => 'ഈ കണക്കിൽ നിന്ന് സാധുവായ സംഖ്യ കിട്ടില്ല.';
 
   @override
+  String get errProfessorRejected =>
+      'പ്രൊഫസറുടെ പരിശോധകൻ ഇത് സ്വീകരിക്കുന്നില്ല: 32536 വരെയുള്ള പൂർണ്ണസംഖ്യകൾ, 9 വരെയുള്ള സംഖ്യകളുടെ കൃതി, ഒരു തവണ ഒരു !, കൃത്യമായ മൂലങ്ങൾ മാത്രം ഉപയോഗിക്കുക.';
+
+  @override
   String get opPlus => 'സങ്കലനം';
 
   @override

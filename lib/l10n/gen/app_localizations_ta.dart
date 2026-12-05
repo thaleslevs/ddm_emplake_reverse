@@ -512,6 +512,10 @@ class AppLocalizationsTa extends AppLocalizations {
   String get errUndefinedResult => 'இந்தக் கணக்கு சரியான எண்ணைத் தராது.';
 
   @override
+  String get errProfessorRejected =>
+      'பேராசிரியரின் சரிபார்ப்பி இதை ஏற்காது: 32536 வரையிலான முழு எண்கள், 9 வரையிலான எண்களுடன் அடுக்கு, ஒரு முறைக்கு ஒரு !, சரியான மூலங்கள் மட்டும் பயன்படுத்துங்கள்.';
+
+  @override
   String get opPlus => 'கூட்டல்';
 
   @override

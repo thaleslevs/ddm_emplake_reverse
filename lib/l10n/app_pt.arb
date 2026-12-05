@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Esta conta não resulta em um número válido.",
+  "errProfessorRejected": "O juiz do professor não aceita esta conta: use inteiros até 32536, potências com números até 9, um ! de cada vez e raízes exatas.",
   "opPlus": "Soma",
   "opMinus": "Subtração ou sinal negativo",
   "opTimes": "Multiplicação",

@@ -974,6 +974,12 @@ abstract class AppLocalizations {
   /// **'Esta conta não resulta em um número válido.'**
   String get errUndefinedResult;
 
+  /// No description provided for @errProfessorRejected.
+  ///
+  /// In pt, this message translates to:
+  /// **'O juiz do professor não aceita esta conta: use inteiros até 32536, potências com números até 9, um ! de cada vez e raízes exatas.'**
+  String get errProfessorRejected;
+
   /// No description provided for @opPlus.
   ///
   /// In pt, this message translates to:

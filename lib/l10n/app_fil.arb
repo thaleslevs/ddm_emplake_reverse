@@ -226,6 +226,7 @@
     }
   },
   "errUndefinedResult": "Hindi wastong numero ang lumalabas sa kalkulasyong ito.",
+  "errProfessorRejected": "Hindi tinatanggap ng checker ng propesor ito: gumamit ng buong numero hanggang 32536, power na may numerong hanggang 9, isang ! bawat isa, at eksaktong root.",
   "opPlus": "Pagdaragdag",
   "opMinus": "Pagbabawas o tandang negatibo",
   "opTimes": "Pagpaparami",

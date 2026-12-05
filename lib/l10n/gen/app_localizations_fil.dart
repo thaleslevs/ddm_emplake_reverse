@@ -510,6 +510,10 @@ class AppLocalizationsFil extends AppLocalizations {
       'Hindi wastong numero ang lumalabas sa kalkulasyong ito.';
 
   @override
+  String get errProfessorRejected =>
+      'Hindi tinatanggap ng checker ng propesor ito: gumamit ng buong numero hanggang 32536, power na may numerong hanggang 9, isang ! bawat isa, at eksaktong root.';
+
+  @override
   String get opPlus => 'Pagdaragdag';
 
   @override

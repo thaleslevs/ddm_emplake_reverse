@@ -35,6 +35,8 @@ A fórmula aparece em LaTeX logo abaixo da expressão, com a divisão escrita co
 - **Firestore:** carregado com `FutureBuilder` e indicador de progresso customizado (`lib/app/account_gate.dart`, `lib/features/ranking/scores_page.dart`).
 - **Pular número**, layout responsivo e animações (peças, reações dos palhaços, efeitos de acerto).
 
+- **Juiz do professor** (`lib/features/game/domain/professor/`): como o enunciado permite, o `isExprTrue` de github.com/joseoliv/emplake-expressions dá a palavra final sempre que a conta está na linguagem dele (só inteiros, sem |x|, ⌊x⌋ e ⌈x⌉). O nosso parser segue a mesma gramática (−3! = (−3)!, −2² = (−2)², 2^3^2 = (2³)²), então os valores mostrados batem com o veredito. Se a conta fecha mas o professor recusa (número acima de 32536, potência com número maior que 9, dois ! seguidos, raiz que não dá exata), o jogo explica o motivo. As frações do Fácil e |x|, ⌊x⌋, ⌈x⌉ continuam com o nosso juiz. O sorteio só escolhe números com solução aceita pelo professor. Os testes em `test/professor/` conferem que os dois dão o mesmo veredito.
+
 Extras: pontuação por nível, loja com skins para os palhaços e efeitos de acerto, e ranking geral pelos pontos ganhos (gastar na loja não muda a posição).
 
 ## Rodar localmente

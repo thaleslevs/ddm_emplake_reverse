@@ -501,6 +501,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get errUndefinedResult => 'Phép tính này không ra một số hợp lệ.';
 
   @override
+  String get errProfessorRejected =>
+      'Bộ chấm của giáo sư không chấp nhận phép tính này: dùng số nguyên đến 32536, lũy thừa với số đến 9, mỗi lần một dấu ! và căn khai được hết.';
+
+  @override
   String get opPlus => 'Phép cộng';
 
   @override

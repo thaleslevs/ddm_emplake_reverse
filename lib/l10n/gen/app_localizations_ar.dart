@@ -516,6 +516,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get errUndefinedResult => 'هذه العملية لا تعطي عددًا صالحًا.';
 
   @override
+  String get errProfessorRejected =>
+      'مُصحِّح الأستاذ لا يقبل هذه العملية: استخدم أعدادًا صحيحة حتى 32536، وقوى بأعداد حتى 9، وعلامة ! واحدة في كل مرة، وجذورًا تامة.';
+
+  @override
   String get opPlus => 'جمع';
 
   @override

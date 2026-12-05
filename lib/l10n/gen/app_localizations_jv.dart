@@ -507,6 +507,10 @@ class AppLocalizationsJv extends AppLocalizations {
   String get errUndefinedResult => 'Itungan iki ora ngasilaké angka sing sah.';
 
   @override
+  String get errProfessorRejected =>
+      'Pamriksané dosen ora nampa itungan iki: anggonen angka wutuh nganti 32536, pangkat nganggo angka nganti 9, siji ! saben wektu, lan oyod sing pas.';
+
+  @override
   String get opPlus => 'Penjumlahan';
 
   @override

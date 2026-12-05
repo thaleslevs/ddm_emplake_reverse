@@ -522,6 +522,10 @@ class AppLocalizationsPl extends AppLocalizations {
   String get errUndefinedResult => 'To działanie nie daje poprawnej liczby.';
 
   @override
+  String get errProfessorRejected =>
+      'Sprawdzarka profesora tego nie przyjmuje: liczby całkowite do 32536, potęgi z liczbami do 9, jeden ! naraz i dokładne pierwiastki.';
+
+  @override
   String get opPlus => 'Dodawanie';
 
   @override

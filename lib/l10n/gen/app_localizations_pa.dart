@@ -507,6 +507,10 @@ class AppLocalizationsPa extends AppLocalizations {
   String get errUndefinedResult => 'ایس حساب نال کوئی ٹھیک نمبر نہیں نکلدا۔';
 
   @override
+  String get errProfessorRejected =>
+      'پروفیسر دا جانچن والا ایہ حساب نہیں من دا: 32536 تک دے پورے عدد، 9 تک دے عدداں والی قوت، اک ویلے اک ! تے پورے جذر ورتو۔';
+
+  @override
   String get opPlus => 'جمع';
 
   @override

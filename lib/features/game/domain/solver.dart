@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'evaluator.dart';
 import 'judge.dart';
 import 'level.dart';
 import 'token.dart';
@@ -43,7 +44,8 @@ class Solver {
   final int maxTier;
   final int maxSetSize;
 
-  static const _maxMagnitude = 1e6;
+  /// Mesmo limite do isExprTrue do professor, que é quem dá a palavra final.
+  static const _maxMagnitude = 32536;
 
   final _cache = <String, Map<int, _Cand>>{};
 
@@ -117,6 +119,8 @@ class Solver {
 
   void _add(Map<int, _Cand> out, _Cand c) {
     if (!_acceptable(c.value)) return;
+    // Valor minúsculo mas não zero (24^-7) cairia na mesma chave do 0.
+    if (c.value != 0 && _key(c.value) == 0) return;
     if (out.length >= maxSetSize) return;
     out.putIfAbsent(_key(c.value), () => c);
   }
@@ -125,17 +129,19 @@ class Solver {
     List<_Piece> wrap(TokenKind op) =>
         [(TokenKind.parenOpen, null), ...a.pieces, (op, null), ...b.pieces, (TokenKind.parenClose, null)];
 
-    _add(out, _Cand(a.value + b.value, wrap(TokenKind.plus)));
-    _add(out, _Cand(a.value - b.value, wrap(TokenKind.minus)));
+    _add(out, _Cand(Evaluator.cancel(a.value + b.value, a.value, b.value), wrap(TokenKind.plus)));
+    _add(out, _Cand(Evaluator.cancel(a.value - b.value, a.value, b.value), wrap(TokenKind.minus)));
     _add(out, _Cand(a.value * b.value, wrap(TokenKind.times)));
     if (b.value.abs() > 1e-9) {
       final q = a.value / b.value;
       if (_fractional || _isInt(q)) _add(out, _Cand(q, wrap(TokenKind.divide)));
     }
-    if (level.allows(TokenKind.power) && _isInt(b.value) && b.value.abs() <= 12) {
+    if (level.allows(TokenKind.power) && _isInt(b.value) && b.value.abs() <= 9) {
       if (a.value != 0 || b.value > 0) {
         final p = math.pow(a.value, b.value).toDouble();
-        _add(out, _Cand(p, wrap(TokenKind.power)));
+        // O professor só faz potência de inteiros até 9, com expoente >= 0.
+        final professorOk = _isInt(a.value) && a.value.abs() <= 9 && b.value >= 0;
+        if (professorOk || (_fractional && !_isInt(p))) _add(out, _Cand(p, wrap(TokenKind.power)));
       }
     }
   }
@@ -169,16 +175,15 @@ class Solver {
       final r = math.sqrt(v);
       if (_isInt(r)) yield _Cand(r.roundToDouble(), [open, (TokenKind.sqrt, null), ...p, close]);
     }
-    if (level.allows(TokenKind.cbrt) && v.abs() > 1) {
-      final r = math.pow(v.abs(), 1 / 3).toDouble();
-      if (_isInt(r)) {
-        final signed = v < 0 ? -r.roundToDouble() : r.roundToDouble();
-        yield _Cand(signed, [open, (TokenKind.cbrt, null), ...p, close]);
-      }
+    // Só as raízes cúbicas que o isExprTrue consegue (ele arredonda
+    // pow(v, 1/3) para baixo, então ∛64 e ∛125 não dão; negativo também não).
+    if (level.allows(TokenKind.cbrt) && v > 1 && _isInt(v)) {
+      final r = math.pow(v, 1 / 3).toInt();
+      if (r * r * r == v.round()) yield _Cand(r.toDouble(), [open, (TokenKind.cbrt, null), ...p, close]);
     }
     if (level.allows(TokenKind.factorial) && _isInt(v)) {
       final n = v.round();
-      if (n == 0 || (n >= 3 && n <= 10)) {
+      if (n == 0 || (n >= 3 && n <= 9)) {
         var f = 1.0;
         for (var i = 2; i <= n; i++) {
           f *= i;
@@ -196,7 +201,7 @@ class Solver {
     }
   }
 
-  static bool _isInt(double x) => (x - x.roundToDouble()).abs() < 1e-9 * math.max(1, x.abs());
+  static bool _isInt(double x) => Evaluator.isInteger(x);
 
   /// Tira um par de parênteses que envolve o lado inteiro, só para a resposta
   /// ficar mais legível.

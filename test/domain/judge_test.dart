@@ -143,7 +143,8 @@ void main() {
   group('math errors', () {
     test('division by zero', () => expect(check('2 / 0 = 2'), isInvalid<DivisionByZero>()));
     test('negative sqrt', () => expect(check('√ ( 1 - 2 ) = 1'), isInvalid<NegativeSqrt>()));
-    test('cube root of negative works', () => expect(check('∛ ( 0 - 8 ) = - 2'), isCorrect(-2)));
+    // O isExprTrue do professor (juiz final) não tira raiz cúbica de negativo.
+    test('cube root of negative is refused', () => expect(check('∛ ( 0 - 8 ) = - 2'), isInvalid<ProfessorRejected>()));
     test('factorial of non-integer', () => expect(check('( 5 / 2 ) ! = 1'), isInvalid<InvalidFactorial>()));
     test('factorial too large', () {
       expect(check('( 9 + 9 + 3 ) ! = 1'), isInvalid<FactorialTooLarge>());
@@ -153,8 +154,12 @@ void main() {
 
   group('precedence and float handling', () {
     test('* before +', () => expect(check('2 + 3 * 4 = 7 + 7'), isCorrect(14)));
-    test('** is right-associative', () => expect(check('2 ** 3 ** 2 = 2 ** 9'), isCorrect(512)));
-    test('-2**2 is -(2**2)', () => expect(check('- 2 ** 2 = - 4'), isCorrect(-4)));
+    // Mesma gramática do expression_compiler.dart do professor.
+    test('** is left-associative', () => expect(check('2 ** 3 ** 2 = 8 ** 2'), isCorrect(64)));
+    test('-2**2 is (-2)**2', () => expect(check('- 2 ** 2 = 4'), isCorrect(4)));
+    test('-3! is (-3)!', () => expect(check('- 3 ! = 0 - 6'), isInvalid<InvalidFactorial>()));
+    test('-0! is (-0)! = 1', () => expect(check('- 0 ! = 1'), isCorrect(1)));
+    test('√-0 needs no parentheses', () => expect(check('√ - 0 = 0'), isCorrect(0)));
     test('√9! is (√9)!', () => expect(check('√ 9 ! = 6'), isCorrect(6)));
     test('floating noise does not break equality', () {
       expect(check('∛ ( 2 * 9 + 9 ) = 3', level: Level.easy), isCorrect(3));
@@ -177,6 +182,8 @@ void main() {
     });
     test('factorial base is braced', () {
       expect(equationToLatex(parseEquation(board('3 ! ** 2 = 6'))), r'{3!}^{2} = 6');
+      expect(equationToLatex(parseEquation(board('- 3 ! = - 2 ** 2'))), r'\left( -3 \right)! = \left( -2 \right)^{2}');
+      expect(equationToLatex(parseEquation(board('2 ** 3 ** 2 = 1'))), r'\left( 2^{3} \right)^{2} = 1');
     });
     test('incomplete board still renders', () {
       expect(boardToLatex(board('√ ( 8 + = 3 ** 1')), r'\surd \; ( \; 8 \; + = 3^{1}');

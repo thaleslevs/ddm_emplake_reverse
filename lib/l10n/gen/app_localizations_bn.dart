@@ -504,6 +504,10 @@ class AppLocalizationsBn extends AppLocalizations {
   String get errUndefinedResult => 'এই হিসাবে কোনো বৈধ সংখ্যা আসে না।';
 
   @override
+  String get errProfessorRejected =>
+      'অধ্যাপকের যাচাইকারী এটি গ্রহণ করে না: 32536 পর্যন্ত পূর্ণসংখ্যা, 9 পর্যন্ত সংখ্যার ঘাত, একবারে একটি ! এবং নিখুঁত মূল ব্যবহার করুন।';
+
+  @override
   String get opPlus => 'যোগ';
 
   @override

@@ -12,7 +12,7 @@ String exprToLatex(Expr e) => switch (e) {
   Power(:final base, :final exponent) => '${_powerBase(base)}^{${_unwrapParen(exponent)}}',
   Root(kind: RootKind.square, :final operand) => '\\sqrt{${_unwrapParen(operand)}}',
   Root(kind: RootKind.cube, :final operand) => '\\sqrt[3]{${_unwrapParen(operand)}}',
-  Factorial(:final operand) => '${exprToLatex(operand)}!',
+  Factorial(:final operand) => '${_tight(operand)}!',
   Group(:final kind, :final inner) => _group(kind, exprToLatex(inner)),
 };
 
@@ -27,7 +27,11 @@ String _op(BinaryOp op) => switch (op) {
 String _unwrapParen(Expr e) =>
     e is Group && e.kind == GroupKind.paren ? exprToLatex(e.inner) : exprToLatex(e);
 
-String _powerBase(Expr base) => base is Factorial ? '{${exprToLatex(base)}}' : exprToLatex(base);
+String _powerBase(Expr base) => base is Factorial ? '{${exprToLatex(base)}}' : _tight(base);
+
+/// Na gramática do professor, −3! é (−3)! e −2**2 é (−2)**2; 2**3**2 é
+/// (2**3)**2. A fórmula mostra esses parênteses para não confundir.
+String _tight(Expr e) => e is Negate || e is Power ? '\\left( ${exprToLatex(e)} \\right)' : exprToLatex(e);
 
 String _group(GroupKind kind, String inner) => switch (kind) {
   GroupKind.paren => '\\left( $inner \\right)',

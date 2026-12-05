@@ -506,6 +506,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get errUndefinedResult => 'इस गणना से कोई मान्य संख्या नहीं बनती।';
 
   @override
+  String get errProfessorRejected =>
+      'प्रोफ़ेसर का जाँचकर्ता इसे स्वीकार नहीं करता: 32536 तक के पूर्णांक, 9 तक की संख्याओं वाली घात, एक बार में एक ! और पूर्ण मूल ही इस्तेमाल करें।';
+
+  @override
   String get opPlus => 'जोड़';
 
   @override

@@ -516,6 +516,10 @@ class AppLocalizationsDe extends AppLocalizations {
   String get errUndefinedResult => 'Diese Rechnung ergibt keine gültige Zahl.';
 
   @override
+  String get errProfessorRejected =>
+      'Der Prüfer des Professors akzeptiert das nicht: ganze Zahlen bis 32536, Potenzen mit Zahlen bis 9, nur ein ! auf einmal und exakte Wurzeln.';
+
+  @override
   String get opPlus => 'Addition';
 
   @override

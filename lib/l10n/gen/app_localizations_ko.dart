@@ -490,6 +490,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get errUndefinedResult => '이 계산은 올바른 수가 나오지 않아요.';
 
   @override
+  String get errProfessorRejected =>
+      '교수님의 채점기가 이 식을 받아들이지 않습니다: 32536 이하의 정수, 9 이하 수의 거듭제곱, 한 번에 ! 하나, 나누어떨어지는 근만 쓰세요.';
+
+  @override
   String get opPlus => '덧셈';
 
   @override

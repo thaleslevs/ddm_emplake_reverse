@@ -37,33 +37,31 @@ class SideParser {
     return left;
   }
 
+  // A gramática segue o expression_compiler.dart do professor, para que os
+  // valores mostrados batam com o isExprTrue (que dá a palavra final):
+  //   Expr ::= T { ('+' | '-') T }
+  //   T    ::= F { ('*' | '/') F }
+  //   F    ::= G { '**' G }          (associa à esquerda: 2**3**2 = 64)
+  //   G    ::= I { '!' }
+  //   I    ::= { '-' | '√' | '∛' } primário   (−3! = (−3)!, −2**2 = (−2)**2)
   Expr _term() {
-    var left = _unary();
+    var left = _power();
     while (_peek == TokenKind.times || _peek == TokenKind.divide) {
       final at = _here;
       final op = _tokens[_pos++].kind == TokenKind.times ? BinaryOp.multiply : BinaryOp.divide;
-      left = Binary(op, left, _unary(), at);
+      left = Binary(op, left, _power(), at);
     }
     return left;
   }
 
-  Expr _unary() {
-    if (_peek == TokenKind.minus) {
-      final at = _here;
-      _pos++;
-      return Negate(_unary(), at);
-    }
-    return _power();
-  }
-
   Expr _power() {
-    final base = _postfix();
-    if (_peek == TokenKind.power) {
+    var left = _postfix();
+    while (_peek == TokenKind.power) {
       final at = _here;
       _pos++;
-      return Power(base, _unary(), at);
+      left = Power(left, _postfix(), at);
     }
-    return base;
+    return left;
   }
 
   Expr _postfix() {
@@ -77,6 +75,11 @@ class SideParser {
 
   Expr _prefix() {
     final kind = _peek;
+    if (kind == TokenKind.minus) {
+      final at = _here;
+      _pos++;
+      return Negate(_prefix(), at);
+    }
     if (kind == TokenKind.sqrt || kind == TokenKind.cbrt) {
       final at = _here;
       _pos++;
