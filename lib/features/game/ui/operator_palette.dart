@@ -1,6 +1,9 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/game_palette.dart';
+import '../../../core/ui/game_controls.dart' show kMinTouchTarget;
 import '../../../l10n/gen/app_localizations.dart';
 import '../domain/level.dart';
 import '../domain/token.dart';
@@ -43,6 +46,11 @@ class OperatorPalette extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final p = GamePalette.of(context);
+    // Cada peça fica numa célula de pelo menos 48 x 48: o toque pega também a
+    // margem em volta da peça. Se as 8 peças de uma linha não cabem assim,
+    // a linha vira duas de 4.
+    final cell = math.max(size * 1.2, kMinTouchTarget);
+    final rowHeight = math.max(size * 1.24, kMinTouchTarget);
     return Container(
       padding: EdgeInsets.all(size * 0.3),
       decoration: BoxDecoration(
@@ -51,29 +59,36 @@ class OperatorPalette extends StatelessWidget {
         border: Border.all(color: p.border, width: 1.5),
         boxShadow: [BoxShadow(color: p.backgroundDeep, offset: const Offset(0, 4))],
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (final row in _rows.map((r) => r.where(level.operators.contains).toList()))
-            if (row.isNotEmpty)
-              Padding(
-                padding: EdgeInsets.symmetric(vertical: size * 0.12),
-                child: Wrap(
-                  alignment: WrapAlignment.center,
-                  spacing: size * 0.2,
-                  runSpacing: size * 0.24,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final perRow = constraints.maxWidth >= cell * 8 ? 8 : 4;
+          final rows = [
+            for (final row in _rows.map((r) => r.where(level.operators.contains).toList()))
+              for (var i = 0; i < row.length; i += perRow) row.sublist(i, math.min(i + perRow, row.length)),
+          ];
+          return Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (final row in rows)
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     for (final kind in row)
-                      _PaletteButton(
-                        kind: kind,
-                        size: size,
-                        tooltip: l10n.operatorName(kind),
-                        positionKey: keys.palette(kind),
+                      SizedBox(
+                        width: cell,
+                        height: rowHeight,
+                        child: _PaletteButton(
+                          kind: kind,
+                          size: size,
+                          tooltip: l10n.operatorName(kind),
+                          positionKey: keys.palette(kind),
+                        ),
                       ),
                   ],
                 ),
-              ),
-        ],
+            ],
+          );
+        },
       ),
     );
   }
@@ -110,15 +125,23 @@ class _PaletteButtonState extends State<_PaletteButton> {
         feedback: dragFeedback(widget.kind, widget.size),
         onDragStarted: () => setState(() => _hovered = false),
         onDragEnd: (_) => setState(() => _hovered = false),
-        childWhenDragging: Opacity(
-          opacity: 0.4,
-          child: PieceTile(kind: widget.kind, size: widget.size),
+        childWhenDragging: Center(
+          child: Opacity(
+            opacity: 0.4,
+            child: PieceTile(kind: widget.kind, size: widget.size),
+          ),
         ),
         child: MouseRegion(
           cursor: SystemMouseCursors.grab,
           onEnter: (_) => setState(() => _hovered = true),
           onExit: (_) => setState(() => _hovered = false),
-          child: PieceTile(key: widget.positionKey, kind: widget.kind, size: widget.size, hovered: _hovered),
+          // A célula inteira (pelo menos 48 x 48) responde ao toque.
+          child: ColoredBox(
+            color: Colors.transparent,
+            child: Center(
+              child: PieceTile(key: widget.positionKey, kind: widget.kind, size: widget.size, hovered: _hovered),
+            ),
+          ),
         ),
       ),
     );
@@ -137,6 +160,7 @@ class EqualsHolder extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final p = GamePalette.of(context);
 
+    final hit = math.max(size, kMinTouchTarget);
     final slot = AnimatedSwitcher(
       duration: const Duration(milliseconds: 120),
       transitionBuilder: (child, animation) => ScaleTransition(scale: animation, child: child),
@@ -159,7 +183,15 @@ class EqualsHolder extends StatelessWidget {
               childWhenDragging: SizedBox(width: size, height: size),
               child: MouseRegion(
                 cursor: SystemMouseCursors.grab,
-                child: PieceTile(kind: TokenKind.equals, size: size),
+                // Toque com pelo menos 48 x 48, mesmo com a peça menor.
+                child: ColoredBox(
+                  color: Colors.transparent,
+                  child: SizedBox(
+                    width: hit,
+                    height: hit,
+                    child: Center(child: PieceTile(kind: TokenKind.equals, size: size)),
+                  ),
+                ),
               ),
             ),
     );
@@ -167,7 +199,17 @@ class EqualsHolder extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        SizedBox(key: keys.equalsHolder, width: size, height: size, child: slot),
+        SizedBox(
+          width: hit,
+          height: hit,
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              SizedBox(key: keys.equalsHolder, width: size, height: size),
+              slot,
+            ],
+          ),
+        ),
         const SizedBox(width: 14),
         Flexible(
           child: AnimatedOpacity(

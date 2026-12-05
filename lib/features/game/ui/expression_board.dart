@@ -1,8 +1,11 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/game_palette.dart';
+import '../../../core/ui/game_controls.dart' show kMinTouchTarget;
 import '../domain/judge.dart';
 import '../domain/level.dart';
 import '../domain/token.dart';
@@ -252,7 +255,18 @@ class _BoardPiece extends StatelessWidget {
         childWhenDragging: const SizedBox.shrink(),
         onDragStarted: onDragStarted,
         onDragEnd: (details) => onDragEnd(details.wasAccepted),
-        child: MouseRegion(cursor: SystemMouseCursors.grab, child: entering),
+        child: MouseRegion(
+          cursor: SystemMouseCursors.grab,
+          // No celular a peça do tabuleiro pode ter só ~30 px de largura (a conta
+          // inteira precisa caber numa linha); na altura o toque vai até 48 px.
+          child: ColoredBox(
+            color: Colors.transparent,
+            child: Padding(
+              padding: EdgeInsets.symmetric(vertical: math.max(0, (kMinTouchTarget - tile) / 2)),
+              child: entering,
+            ),
+          ),
+        ),
       ),
     );
   }
