@@ -629,4 +629,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get loginOr => 'or';
+
+  @override
+  String get signOutError => 'Couldn\'t sign out. Try again.';
+
+  @override
+  String get loginNoAccount => 'Don\'t have an account?';
+
+  @override
+  String get loginCreateAccount => 'Create account';
+
+  @override
+  String get loginHasAccount => 'Already have an account?';
+
+  @override
+  String get loginSignInInstead => 'Sign in';
 }

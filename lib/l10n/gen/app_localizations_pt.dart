@@ -634,4 +634,19 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get loginOr => 'ou';
+
+  @override
+  String get signOutError => 'Não deu para sair da conta. Tente de novo.';
+
+  @override
+  String get loginNoAccount => 'Não tem uma conta?';
+
+  @override
+  String get loginCreateAccount => 'Criar conta';
+
+  @override
+  String get loginHasAccount => 'Já tem uma conta?';
+
+  @override
+  String get loginSignInInstead => 'Entrar';
 }

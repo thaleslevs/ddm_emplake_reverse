@@ -206,5 +206,10 @@
   "guestSignIn": "Entrar ou criar conta",
   "shopNeedsAccount": "Entre com uma conta para comprar na loja.",
   "close": "Fechar",
-  "loginOr": "ou"
+  "loginOr": "ou",
+  "signOutError": "Não deu para sair da conta. Tente de novo.",
+  "loginNoAccount": "Não tem uma conta?",
+  "loginCreateAccount": "Criar conta",
+  "loginHasAccount": "Já tem uma conta?",
+  "loginSignInInstead": "Entrar"
 }

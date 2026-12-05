@@ -191,5 +191,10 @@
   "guestSignIn": "Sign in or create account",
   "shopNeedsAccount": "Sign in with an account to buy in the shop.",
   "close": "Close",
-  "loginOr": "or"
+  "loginOr": "or",
+  "signOutError": "Couldn't sign out. Try again.",
+  "loginNoAccount": "Don't have an account?",
+  "loginCreateAccount": "Create account",
+  "loginHasAccount": "Already have an account?",
+  "loginSignInInstead": "Sign in"
 }

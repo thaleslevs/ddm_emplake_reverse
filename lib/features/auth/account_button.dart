@@ -1,5 +1,4 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_ui_auth/firebase_ui_auth.dart' show FirebaseUIAuth;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -96,8 +95,10 @@ class AccountDetails extends ConsumerWidget {
               icon: Icons.login_rounded,
               kind: GameButtonKind.primary,
               onPressed: () {
+                // Pega o roteador antes de fechar o diálogo (o contexto some junto).
+                final router = GoRouter.of(context);
                 onDone?.call();
-                context.go('/login');
+                router.go('/login');
               },
             ),
           ),
@@ -118,9 +119,16 @@ class AccountDetails extends ConsumerWidget {
         const SizedBox(height: 16),
         Center(
           child: OutlinedButton.icon(
-            onPressed: () {
+            onPressed: () async {
+              final messenger = ScaffoldMessenger.of(context);
+              final error = l10n.signOutError;
               onDone?.call();
-              FirebaseUIAuth.signOut();
+              try {
+                await signOutUser();
+              } catch (e) {
+                debugPrint('Falha ao sair: $e');
+                messenger.showSnackBar(SnackBar(content: Text(error)));
+              }
             },
             icon: Icon(Icons.logout_rounded, color: p.red),
             label: Text(l10n.signOut, style: TextStyle(color: p.red)),

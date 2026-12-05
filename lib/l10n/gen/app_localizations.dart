@@ -1135,6 +1135,36 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'ou'**
   String get loginOr;
+
+  /// No description provided for @signOutError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não deu para sair da conta. Tente de novo.'**
+  String get signOutError;
+
+  /// No description provided for @loginNoAccount.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não tem uma conta?'**
+  String get loginNoAccount;
+
+  /// No description provided for @loginCreateAccount.
+  ///
+  /// In pt, this message translates to:
+  /// **'Criar conta'**
+  String get loginCreateAccount;
+
+  /// No description provided for @loginHasAccount.
+  ///
+  /// In pt, this message translates to:
+  /// **'Já tem uma conta?'**
+  String get loginHasAccount;
+
+  /// No description provided for @loginSignInInstead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar'**
+  String get loginSignInInstead;
 }
 
 class _AppLocalizationsDelegate
