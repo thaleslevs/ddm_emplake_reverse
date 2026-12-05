@@ -144,9 +144,7 @@ class _GamePageState extends ConsumerState<GamePage> {
               builder: (context, constraints) {
                 final wide = constraints.maxWidth >= 720;
                 final content = constraints.maxWidth.clamp(0.0, 920.0) - (wide ? 64 : 32);
-                // No celular as peças da paleta ficam com 40 px (4 por linha) para
-                // o dedo acertar; em tela larga, 8 por linha como antes.
-                final pieceSize = ((content - 24) / 9.9).clamp(40.0, 56.0);
+                final pieceSize = ((content - 24) / 9.9).clamp(30.0, 56.0);
                 return SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(
                     wide ? 32 : 16,

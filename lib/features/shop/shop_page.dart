@@ -5,7 +5,6 @@ import '../../core/audio/game_sound.dart';
 import '../../core/audio/sounds.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/theme/game_palette.dart';
-import '../../core/ui/game_controls.dart' show kMinTouchTarget;
 import '../../core/ui/page_frame.dart';
 import '../../core/ui/pixel_clown.dart';
 import '../../l10n/gen/app_localizations.dart';
@@ -133,7 +132,6 @@ class _ShopPageState extends ConsumerState<ShopPage> {
                       children: [
                         action(item),
                         TextButton.icon(
-                          style: TextButton.styleFrom(minimumSize: const Size(64, kMinTouchTarget)),
                           onPressed: () => _try(WinEffect.values.byName(item.key)),
                           icon: Icon(Icons.play_arrow_rounded, size: 18, color: p.textMuted),
                           label: Text(l10n.shopTry, style: TextStyle(color: p.textMuted)),
@@ -260,7 +258,7 @@ class _ItemAction extends StatelessWidget {
     if (owned) {
       return OutlinedButton(
         onPressed: onEquip,
-        style: OutlinedButton.styleFrom(side: BorderSide(color: p.gold), minimumSize: const Size(64, kMinTouchTarget)),
+        style: OutlinedButton.styleFrom(side: BorderSide(color: p.gold)),
         child: Text(l10n.shopEquip, style: TextStyle(color: p.gold)),
       );
     }
@@ -269,7 +267,7 @@ class _ItemAction extends StatelessWidget {
       onPressed: missing > 0 ? null : onBuy,
       style: FilledButton.styleFrom(
         padding: const EdgeInsets.symmetric(horizontal: 12),
-        minimumSize: const Size(64, kMinTouchTarget),
+        visualDensity: VisualDensity.compact,
       ),
       icon: const Icon(Icons.star_rounded, size: 16),
       label: FittedBox(

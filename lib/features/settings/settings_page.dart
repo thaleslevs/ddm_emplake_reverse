@@ -7,7 +7,6 @@ import '../../core/audio/sounds.dart';
 import '../../core/settings/app_settings.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/theme/game_palette.dart';
-import '../../core/ui/game_controls.dart' show kMinTouchTarget;
 import '../../core/ui/language_selector.dart';
 import '../../core/ui/page_frame.dart';
 import '../../l10n/gen/app_localizations.dart';
@@ -63,9 +62,8 @@ class SettingsPage extends ConsumerWidget {
         _Section(
           title: l10n.settingsAccent,
           child: Wrap(
-            // Sem espaço extra: a área de toque de 48 px já afasta as bolinhas.
-            spacing: 0,
-            runSpacing: 0,
+            spacing: 10,
+            runSpacing: 10,
             children: [
               for (final accent in AccentOption.values)
                 _AccentSwatch(
@@ -351,8 +349,6 @@ class _ThemeChip extends StatelessWidget {
             borderRadius: BorderRadius.circular(10),
             border: Border.all(color: selected ? p.gold : palette.border, width: selected ? 2 : 1),
           ),
-          // Pelo menos 48 px de altura, bom para o dedo.
-          constraints: const BoxConstraints(minHeight: kMinTouchTarget),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -403,10 +399,9 @@ class _AccentSwatch extends StatelessWidget {
           customBorder: const CircleBorder(),
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 150),
-            // 48 x 48 para o dedo; o círculo de cor continua do mesmo tamanho.
-            width: kMinTouchTarget,
-            height: kMinTouchTarget,
-            padding: const EdgeInsets.all(7),
+            width: 40,
+            height: 40,
+            padding: const EdgeInsets.all(3),
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               border: Border.all(color: selected ? p.text : Colors.transparent, width: 2),

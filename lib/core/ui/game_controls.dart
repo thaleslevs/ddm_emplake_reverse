@@ -59,9 +59,6 @@ class _Ornament extends StatelessWidget {
   }
 }
 
-/// Área mínima de toque recomendada pelo Material/Android (48 x 48).
-const kMinTouchTarget = 48.0;
-
 class GameTabs<T> extends StatelessWidget {
   const GameTabs({
     super.key,
@@ -76,45 +73,23 @@ class GameTabs<T> extends StatelessWidget {
   final String Function(T) label;
   final ValueChanged<T>? onSelected;
 
-  static const _labelSize = 24.0;
-  // Padding da aba (18 + 18), borda (1,5 + 1,5) e espaço entre abas (4 + 4).
-  static const _chrome = 36.0 + 3 + 8;
-
   @override
   Widget build(BuildContext context) {
-    // Cada aba ocupa uma fração da largura proporcional ao seu tamanho natural.
-    // Num celular estreito o desenho encolhe junto, mas a área de toque
-    // continua com 48 px de altura (antes o FittedBox encolhia o toque junto,
-    // para ~29 px).
-    final style = GameType.display(_labelSize, GamePalette.of(context).text);
-    final scaler = MediaQuery.textScalerOf(context);
-    final widths = [
-      for (final value in values)
-        (TextPainter(
-              text: TextSpan(text: label(value).toUpperCase(), style: style),
-              textScaler: scaler,
-              textDirection: TextDirection.ltr,
-              maxLines: 1,
-            )..layout()).width +
-            _chrome,
-    ];
-    final natural = widths.fold(0.0, (a, b) => a + b);
-    return Center(
-      child: ConstrainedBox(
-        constraints: BoxConstraints(maxWidth: natural),
-        child: Row(
-          children: [
-            for (var i = 0; i < values.length; i++)
-              Expanded(
-                flex: (widths[i] * 10).round(),
-                child: _GameTab(
-                  label: label(values[i]),
-                  selected: values[i] == selected,
-                  onTap: onSelected == null ? null : () => onSelected!(values[i]),
-                ),
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final value in values)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: _GameTab(
+                label: label(value),
+                selected: value == selected,
+                onTap: onSelected == null ? null : () => onSelected!(value),
               ),
-          ],
-        ),
+            ),
+        ],
       ),
     );
   }
@@ -141,32 +116,16 @@ class _GameTab extends StatelessWidget {
             : selected
             ? p.gold
             : (state.hovered ? p.borderStrong : p.border);
-        return ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: kMinTouchTarget),
-          child: Center(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 4),
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                child: _Bevel(
-                  face: face,
-                  edge: edge,
-                  border: border,
-                  pressed: state.pressed || selected,
-                  radius: 4,
-                  padding: const EdgeInsets.fromLTRB(18, 8, 18, 8),
-                  child: Text(
-                    label.toUpperCase(),
-                    maxLines: 1,
-                    softWrap: false,
-                    style: GameType.display(
-                      GameTabs._labelSize,
-                      selected ? p.ink : (state.hovered ? p.text : p.textMuted),
-                    ),
-                  ),
-                ),
-              ),
-            ),
+        return _Bevel(
+          face: face,
+          edge: edge,
+          border: border,
+          pressed: state.pressed || selected,
+          radius: 4,
+          padding: const EdgeInsets.fromLTRB(18, 8, 18, 8),
+          child: Text(
+            label.toUpperCase(),
+            style: GameType.display(24, selected ? p.ink : (state.hovered ? p.text : p.textMuted)),
           ),
         );
       },
@@ -268,8 +227,6 @@ class _PressableState extends State<_Pressable> {
         },
         actions: {ActivateIntent: CallbackAction<ActivateIntent>(onInvoke: (_) => widget.onTap?.call())},
         child: GestureDetector(
-          // O toque vale também na margem transparente em volta do botão.
-          behavior: HitTestBehavior.opaque,
           onTapDown: _enabled ? (_) => setState(() => _pressed = true) : null,
           onTapUp: _enabled ? (_) => setState(() => _pressed = false) : null,
           onTapCancel: () => setState(() => _pressed = false),
