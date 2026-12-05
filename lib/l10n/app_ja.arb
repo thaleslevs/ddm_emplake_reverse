@@ -258,5 +258,25 @@
   "loginNoAccount": "アカウントをお持ちでないですか？",
   "loginCreateAccount": "アカウント作成",
   "loginHasAccount": "アカウントをお持ちですか？",
-  "loginSignInInstead": "ログイン"
+  "loginSignInInstead": "ログイン",
+  "tutorialTitle": "はじめての1問",
+  "tutorialStep": "ステップ {step} / {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "パレットの演算子を2つの数字の間にドラッグします。ここでは 1 と 5 の間に +、2 と 3 の間に × を置きます。",
+  "tutorialEquals": "= を式が左右に分かれる場所にドラッグします：1 + 5 = 2 × 3。",
+  "tutorialCheck": "「チェック」をタップ。両辺が同じ値なら正解！ピースを外すには、外へドラッグするかダブルタップします。",
+  "tutorialSkip": "スキップ",
+  "tutorialNext": "次へ",
+  "tutorialPlay": "プレイ！",
+  "tutorialBack": "戻る",
+  "helpShowTutorial": "チュートリアルを見る"
 }

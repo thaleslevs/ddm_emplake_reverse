@@ -680,4 +680,39 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'Permainan pertama';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Langkah $step dari $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Seret operator dari palet ke celah di antara dua digit. Di sini: + di antara 1 dan 5, dan × di antara 2 dan 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Seret = ke tempat persamaan terbagi menjadi dua sisi: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Ketuk Periksa. Jika kedua sisi bernilai sama, kamu benar! Untuk melepas kepingan, seret keluar atau ketuk dua kali.';
+
+  @override
+  String get tutorialSkip => 'Lewati';
+
+  @override
+  String get tutorialNext => 'Berikutnya';
+
+  @override
+  String get tutorialPlay => 'Main!';
+
+  @override
+  String get tutorialBack => 'Kembali';
+
+  @override
+  String get helpShowTutorial => 'Lihat tutorial';
 }

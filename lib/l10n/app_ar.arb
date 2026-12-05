@@ -258,5 +258,25 @@
   "loginNoAccount": "ليس لديك حساب؟",
   "loginCreateAccount": "إنشاء حساب",
   "loginHasAccount": "لديك حساب بالفعل؟",
-  "loginSignInInstead": "تسجيل الدخول"
+  "loginSignInInstead": "تسجيل الدخول",
+  "tutorialTitle": "أول لعبة",
+  "tutorialStep": "الخطوة {step} من {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "اسحب عاملًا من اللوحة إلى المسافة بين رقمين. هنا: + بين 1 و5، و× بين 2 و3.",
+  "tutorialEquals": "اسحب = إلى حيث تنقسم المساواة إلى طرفين: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "اضغط تحقّق. إذا كان للطرفين القيمة نفسها فقد أصبت! لإزالة قطعة، اسحبها إلى الخارج أو انقر عليها مرتين.",
+  "tutorialSkip": "تخطَّ",
+  "tutorialNext": "التالي",
+  "tutorialPlay": "العب!",
+  "tutorialBack": "رجوع",
+  "helpShowTutorial": "عرض الشرح"
 }

@@ -683,4 +683,39 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'أول لعبة';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'الخطوة $step من $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'اسحب عاملًا من اللوحة إلى المسافة بين رقمين. هنا: + بين 1 و5، و× بين 2 و3.';
+
+  @override
+  String get tutorialEquals =>
+      'اسحب = إلى حيث تنقسم المساواة إلى طرفين: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'اضغط تحقّق. إذا كان للطرفين القيمة نفسها فقد أصبت! لإزالة قطعة، اسحبها إلى الخارج أو انقر عليها مرتين.';
+
+  @override
+  String get tutorialSkip => 'تخطَّ';
+
+  @override
+  String get tutorialNext => 'التالي';
+
+  @override
+  String get tutorialPlay => 'العب!';
+
+  @override
+  String get tutorialBack => 'رجوع';
+
+  @override
+  String get helpShowTutorial => 'عرض الشرح';
 }

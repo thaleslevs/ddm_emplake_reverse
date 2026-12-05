@@ -675,4 +675,39 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'کجھ غلط ہو گیا۔ فیر کوشش کرو۔';
+
+  @override
+  String get tutorialTitle => 'پہلی کھیڈ';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'قدم $step وچوں $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'پیلیٹ توں کوئی آپریٹر دو ہندسیاں وچکار خالی تھاں وچ کھچو۔ ایتھے: 1 تے 5 وچکار +، تے 2 تے 3 وچکار ×۔';
+
+  @override
+  String get tutorialEquals =>
+      '= نوں اوتھے کھچو جتھے مساوات دو پاسیاں وچ ونڈی جاندی اے: 1 + 5 = 2 × 3۔';
+
+  @override
+  String get tutorialCheck =>
+      'جانچو تے ٹھپو۔ جے دوویں پاسیاں دا مُل اکو جیہا ہووے تے تسیں ٹھیک او! کوئی ٹکڑا ہٹان لئی اوہنوں باہر کھچو یا دو وار ٹھپو۔';
+
+  @override
+  String get tutorialSkip => 'چھڈو';
+
+  @override
+  String get tutorialNext => 'اگلا';
+
+  @override
+  String get tutorialPlay => 'کھیڈو!';
+
+  @override
+  String get tutorialBack => 'پچھے';
+
+  @override
+  String get helpShowTutorial => 'سکھلائی ویکھو';
 }

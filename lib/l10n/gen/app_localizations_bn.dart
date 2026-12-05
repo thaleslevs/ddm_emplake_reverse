@@ -673,4 +673,39 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।';
+
+  @override
+  String get tutorialTitle => 'প্রথম খেলা';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'ধাপ $step / $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'প্যালেট থেকে একটি অপারেটর দুটি অঙ্কের মাঝের ফাঁকে টেনে আনুন। এখানে: 1 আর 5-এর মাঝে +, আর 2 আর 3-এর মাঝে ×।';
+
+  @override
+  String get tutorialEquals =>
+      '= চিহ্নটি সেখানে টেনে আনুন যেখানে সমীকরণ দুই পক্ষে ভাগ হয়: 1 + 5 = 2 × 3।';
+
+  @override
+  String get tutorialCheck =>
+      'যাচাই করুন চাপুন। দুই পক্ষের মান সমান হলে আপনি ঠিক! কোনো টুকরো সরাতে সেটি বাইরে টেনে নিন বা দুবার ট্যাপ করুন।';
+
+  @override
+  String get tutorialSkip => 'এড়িয়ে যান';
+
+  @override
+  String get tutorialNext => 'পরের ধাপ';
+
+  @override
+  String get tutorialPlay => 'খেলুন!';
+
+  @override
+  String get tutorialBack => 'ফিরে যান';
+
+  @override
+  String get helpShowTutorial => 'টিউটোরিয়াল দেখুন';
 }

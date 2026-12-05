@@ -675,4 +675,39 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔';
+
+  @override
+  String get tutorialTitle => 'پہلا کھیل';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'مرحلہ $step از $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'پیلیٹ سے کوئی آپریٹر دو ہندسوں کے درمیان خالی جگہ میں گھسیٹیں۔ یہاں: 1 اور 5 کے درمیان +، اور 2 اور 3 کے درمیان ×۔';
+
+  @override
+  String get tutorialEquals =>
+      '= کو وہاں گھسیٹیں جہاں مساوات دو طرفوں میں بٹتی ہے: 1 + 5 = 2 × 3۔';
+
+  @override
+  String get tutorialCheck =>
+      'جانچیں پر ٹیپ کریں۔ اگر دونوں طرف کی قدر ایک جیسی ہو تو آپ درست ہیں! کوئی ٹکڑا ہٹانے کے لیے اسے باہر گھسیٹیں یا دو بار تھپتھپائیں۔';
+
+  @override
+  String get tutorialSkip => 'چھوڑیں';
+
+  @override
+  String get tutorialNext => 'اگلا';
+
+  @override
+  String get tutorialPlay => 'کھیلیں!';
+
+  @override
+  String get tutorialBack => 'واپس';
+
+  @override
+  String get helpShowTutorial => 'ٹیوٹوریل دیکھیں';
 }

@@ -682,4 +682,39 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'ஏதோ தவறு நடந்தது. மீண்டும் முயலுங்கள்.';
+
+  @override
+  String get tutorialTitle => 'முதல் ஆட்டம்';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'படி $step / $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'தட்டிலிருந்து ஒரு செயலியை இரண்டு இலக்கங்களுக்கு இடையிலான இடத்திற்கு இழுங்கள். இங்கே: 1, 5 இடையே +, 2, 3 இடையே ×.';
+
+  @override
+  String get tutorialEquals =>
+      'சமன்பாடு இரு பக்கங்களாகப் பிரியும் இடத்திற்கு = ஐ இழுங்கள்: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'சரிபார் என்பதைத் தட்டுங்கள். இரு பக்கமும் ஒரே மதிப்பு என்றால் சரி! ஒரு துண்டை நீக்க, அதை வெளியே இழுக்கவும் அல்லது இருமுறை தட்டவும்.';
+
+  @override
+  String get tutorialSkip => 'தவிர்';
+
+  @override
+  String get tutorialNext => 'அடுத்து';
+
+  @override
+  String get tutorialPlay => 'விளையாடு!';
+
+  @override
+  String get tutorialBack => 'பின்செல்';
+
+  @override
+  String get helpShowTutorial => 'பயிற்சியைக் காட்டு';
 }

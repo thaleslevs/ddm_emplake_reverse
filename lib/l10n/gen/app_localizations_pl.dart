@@ -690,4 +690,39 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'Pierwsza gra';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Krok $step z $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Przeciągnij operator z palety w miejsce między dwiema cyframi. Tutaj: + między 1 a 5 oraz × między 2 a 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Przeciągnij = tam, gdzie równanie dzieli się na dwie strony: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Dotknij Sprawdź. Jeśli obie strony mają tę samą wartość, udało się! Aby usunąć element, wyciągnij go na zewnątrz lub dotknij go dwa razy.';
+
+  @override
+  String get tutorialSkip => 'Pomiń';
+
+  @override
+  String get tutorialNext => 'Dalej';
+
+  @override
+  String get tutorialPlay => 'Graj!';
+
+  @override
+  String get tutorialBack => 'Wstecz';
+
+  @override
+  String get helpShowTutorial => 'Pokaż samouczek';
 }

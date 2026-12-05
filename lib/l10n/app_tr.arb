@@ -258,5 +258,25 @@
   "loginNoAccount": "Hesabın yok mu?",
   "loginCreateAccount": "Hesap oluştur",
   "loginHasAccount": "Zaten hesabın var mı?",
-  "loginSignInInstead": "Giriş yap"
+  "loginSignInInstead": "Giriş yap",
+  "tutorialTitle": "İlk oyun",
+  "tutorialStep": "Adım {step}/{total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Paletten bir operatörü iki rakamın arasındaki boşluğa sürükleyin. Burada: 1 ile 5 arasına +, 2 ile 3 arasına ×.",
+  "tutorialEquals": "= işaretini eşitliğin iki tarafa ayrıldığı yere sürükleyin: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Kontrol et düğmesine dokunun. İki taraf aynı değerdeyse doğru bildiniz! Bir parçayı kaldırmak için dışarı sürükleyin veya iki kez dokunun.",
+  "tutorialSkip": "Geç",
+  "tutorialNext": "İleri",
+  "tutorialPlay": "Oyna!",
+  "tutorialBack": "Geri",
+  "helpShowTutorial": "Öğreticiyi göster"
 }

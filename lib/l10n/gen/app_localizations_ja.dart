@@ -655,4 +655,38 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'はじめての1問';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'ステップ $step / $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'パレットの演算子を2つの数字の間にドラッグします。ここでは 1 と 5 の間に +、2 と 3 の間に × を置きます。';
+
+  @override
+  String get tutorialEquals => '= を式が左右に分かれる場所にドラッグします：1 + 5 = 2 × 3。';
+
+  @override
+  String get tutorialCheck =>
+      '「チェック」をタップ。両辺が同じ値なら正解！ピースを外すには、外へドラッグするかダブルタップします。';
+
+  @override
+  String get tutorialSkip => 'スキップ';
+
+  @override
+  String get tutorialNext => '次へ';
+
+  @override
+  String get tutorialPlay => 'プレイ！';
+
+  @override
+  String get tutorialBack => '戻る';
+
+  @override
+  String get helpShowTutorial => 'チュートリアルを見る';
 }

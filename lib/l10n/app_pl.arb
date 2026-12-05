@@ -258,5 +258,25 @@
   "loginNoAccount": "Nie masz konta?",
   "loginCreateAccount": "Załóż konto",
   "loginHasAccount": "Masz już konto?",
-  "loginSignInInstead": "Zaloguj się"
+  "loginSignInInstead": "Zaloguj się",
+  "tutorialTitle": "Pierwsza gra",
+  "tutorialStep": "Krok {step} z {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Przeciągnij operator z palety w miejsce między dwiema cyframi. Tutaj: + między 1 a 5 oraz × między 2 a 3.",
+  "tutorialEquals": "Przeciągnij = tam, gdzie równanie dzieli się na dwie strony: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Dotknij Sprawdź. Jeśli obie strony mają tę samą wartość, udało się! Aby usunąć element, wyciągnij go na zewnątrz lub dotknij go dwa razy.",
+  "tutorialSkip": "Pomiń",
+  "tutorialNext": "Dalej",
+  "tutorialPlay": "Graj!",
+  "tutorialBack": "Wstecz",
+  "helpShowTutorial": "Pokaż samouczek"
 }

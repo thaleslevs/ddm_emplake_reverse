@@ -258,5 +258,25 @@
   "loginNoAccount": "还没有账号？",
   "loginCreateAccount": "创建账号",
   "loginHasAccount": "已有账号？",
-  "loginSignInInstead": "登录"
+  "loginSignInInstead": "登录",
+  "tutorialTitle": "第一局",
+  "tutorialStep": "第 {step} 步，共 {total} 步",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "把调色板里的运算符拖到两个数字之间的空位。这里：在 1 和 5 之间放 +，在 2 和 3 之间放 ×。",
+  "tutorialEquals": "把 = 拖到等式分成左右两边的地方：1 + 5 = 2 × 3。",
+  "tutorialCheck": "点“检查”。如果两边的值相同，你就答对了！要拿掉一块，把它拖出去或双击它。",
+  "tutorialSkip": "跳过",
+  "tutorialNext": "下一步",
+  "tutorialPlay": "开始玩！",
+  "tutorialBack": "返回",
+  "helpShowTutorial": "查看教程"
 }

@@ -2,12 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../core/theme/app_theme.dart';
 import '../core/theme/game_palette.dart';
+import '../features/game/ui/tutorial.dart';
 import '../l10n/gen/app_localizations.dart';
 
 /// Regras do jogo, abertas pelo botão de Ajuda da navbar.
-Future<void> showHelpDialog(BuildContext context) {
+Future<void> showHelpDialog(BuildContext outerContext) {
   return showDialog<void>(
-    context: context,
+    context: outerContext,
     builder: (context) {
       final l10n = AppLocalizations.of(context);
       final p = GamePalette.of(context);
@@ -55,6 +56,14 @@ Future<void> showHelpDialog(BuildContext context) {
           ),
         ),
         actions: [
+          TextButton.icon(
+            icon: Icon(Icons.play_circle_outline_rounded, color: p.textMuted),
+            onPressed: () {
+              Navigator.of(context).pop();
+              if (outerContext.mounted) showTutorial(outerContext);
+            },
+            label: Text(l10n.helpShowTutorial, style: TextStyle(color: p.textMuted)),
+          ),
           TextButton(
             onPressed: () => Navigator.of(context).pop(),
             child: Text(l10n.helpClose, style: TextStyle(color: p.gold, fontWeight: FontWeight.w600)),

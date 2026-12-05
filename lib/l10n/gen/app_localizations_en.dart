@@ -684,4 +684,39 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Something went wrong. Try again.';
+
+  @override
+  String get tutorialTitle => 'First game';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Step $step of $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Drag an operator from the palette into the space between two digits. Here: + between 1 and 5, and × between 2 and 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Drag the = to where the equation splits into two sides: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Tap Check. If both sides have the same value, you got it! To remove a piece, drag it out or double-tap it.';
+
+  @override
+  String get tutorialSkip => 'Skip';
+
+  @override
+  String get tutorialNext => 'Next';
+
+  @override
+  String get tutorialPlay => 'Play!';
+
+  @override
+  String get tutorialBack => 'Back';
+
+  @override
+  String get helpShowTutorial => 'Show tutorial';
 }

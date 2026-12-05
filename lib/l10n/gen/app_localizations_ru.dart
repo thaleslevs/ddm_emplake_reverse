@@ -689,4 +689,39 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'Первая игра';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Шаг $step из $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Перетащите оператор с палитры в промежуток между двумя цифрами. Здесь: + между 1 и 5 и × между 2 и 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Перетащите = туда, где равенство делится на две части: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Нажмите «Проверить». Если обе части равны, вы угадали! Чтобы убрать фишку, вытащите её наружу или коснитесь её дважды.';
+
+  @override
+  String get tutorialSkip => 'Пропустить';
+
+  @override
+  String get tutorialNext => 'Далее';
+
+  @override
+  String get tutorialPlay => 'Играть!';
+
+  @override
+  String get tutorialBack => 'Назад';
+
+  @override
+  String get helpShowTutorial => 'Показать обучение';
 }

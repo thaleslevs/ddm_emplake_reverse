@@ -280,5 +280,21 @@
   "fuiUserNotFound": "Não existe conta com este e-mail",
   "fuiEmailTaken": "Já existe uma conta com este e-mail",
   "fuiWeakPassword": "A senha precisa ter pelo menos 6 caracteres",
-  "fuiUnknownError": "Algo deu errado. Tente de novo."
+  "fuiUnknownError": "Algo deu errado. Tente de novo.",
+  "tutorialTitle": "Primeira partida",
+  "tutorialStep": "Passo {step} de {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "tutorialDrag": "Arraste um operador da paleta para o espaço entre dois dígitos. Aqui: + entre 1 e 5, e × entre 2 e 3.",
+  "tutorialEquals": "Arraste o = para onde a igualdade se divide em dois lados: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Toque em Verificar. Se os dois lados derem o mesmo valor, você acertou! Para tirar uma peça, arraste-a para fora ou toque nela duas vezes.",
+  "tutorialSkip": "Pular",
+  "tutorialNext": "Próximo",
+  "tutorialPlay": "Jogar!",
+  "tutorialBack": "Voltar",
+  "helpShowTutorial": "Ver tutorial"
 }

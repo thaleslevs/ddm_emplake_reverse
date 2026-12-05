@@ -681,4 +681,39 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'May nangyaring mali. Subukan ulit.';
+
+  @override
+  String get tutorialTitle => 'Unang laro';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Hakbang $step sa $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'I-drag ang isang operator mula sa palette papunta sa puwang sa pagitan ng dalawang digit. Dito: + sa pagitan ng 1 at 5, at × sa pagitan ng 2 at 3.';
+
+  @override
+  String get tutorialEquals =>
+      'I-drag ang = kung saan nahahati sa dalawang panig ang pagkakapantay: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'I-tap ang Suriin. Kapag pareho ang halaga ng dalawang panig, tama ka! Para alisin ang piyesa, i-drag ito palabas o i-double tap.';
+
+  @override
+  String get tutorialSkip => 'Laktawan';
+
+  @override
+  String get tutorialNext => 'Susunod';
+
+  @override
+  String get tutorialPlay => 'Maglaro!';
+
+  @override
+  String get tutorialBack => 'Bumalik';
+
+  @override
+  String get helpShowTutorial => 'Ipakita ang tutorial';
 }

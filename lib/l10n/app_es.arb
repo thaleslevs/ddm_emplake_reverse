@@ -258,5 +258,25 @@
   "loginNoAccount": "¿No tienes cuenta?",
   "loginCreateAccount": "Crear cuenta",
   "loginHasAccount": "¿Ya tienes cuenta?",
-  "loginSignInInstead": "Iniciar sesión"
+  "loginSignInInstead": "Iniciar sesión",
+  "tutorialTitle": "Primera partida",
+  "tutorialStep": "Paso {step} de {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Arrastra un operador de la paleta al espacio entre dos dígitos. Aquí: + entre 1 y 5, y × entre 2 y 3.",
+  "tutorialEquals": "Arrastra el = al lugar donde la igualdad se divide en dos lados: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Toca Comprobar. Si los dos lados valen lo mismo, ¡acertaste! Para quitar una pieza, arrástrala fuera o tócala dos veces.",
+  "tutorialSkip": "Saltar",
+  "tutorialNext": "Siguiente",
+  "tutorialPlay": "¡Jugar!",
+  "tutorialBack": "Atrás",
+  "helpShowTutorial": "Ver tutorial"
 }

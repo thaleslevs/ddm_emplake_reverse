@@ -671,4 +671,39 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'İlk oyun';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Adım $step/$total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Paletten bir operatörü iki rakamın arasındaki boşluğa sürükleyin. Burada: 1 ile 5 arasına +, 2 ile 3 arasına ×.';
+
+  @override
+  String get tutorialEquals =>
+      '= işaretini eşitliğin iki tarafa ayrıldığı yere sürükleyin: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Kontrol et düğmesine dokunun. İki taraf aynı değerdeyse doğru bildiniz! Bir parçayı kaldırmak için dışarı sürükleyin veya iki kez dokunun.';
+
+  @override
+  String get tutorialSkip => 'Geç';
+
+  @override
+  String get tutorialNext => 'İleri';
+
+  @override
+  String get tutorialPlay => 'Oyna!';
+
+  @override
+  String get tutorialBack => 'Geri';
+
+  @override
+  String get helpShowTutorial => 'Öğreticiyi göster';
 }

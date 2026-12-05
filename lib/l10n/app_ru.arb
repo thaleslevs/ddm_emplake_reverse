@@ -258,5 +258,25 @@
   "loginNoAccount": "Нет аккаунта?",
   "loginCreateAccount": "Создать аккаунт",
   "loginHasAccount": "Уже есть аккаунт?",
-  "loginSignInInstead": "Войти"
+  "loginSignInInstead": "Войти",
+  "tutorialTitle": "Первая игра",
+  "tutorialStep": "Шаг {step} из {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Перетащите оператор с палитры в промежуток между двумя цифрами. Здесь: + между 1 и 5 и × между 2 и 3.",
+  "tutorialEquals": "Перетащите = туда, где равенство делится на две части: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Нажмите «Проверить». Если обе части равны, вы угадали! Чтобы убрать фишку, вытащите её наружу или коснитесь её дважды.",
+  "tutorialSkip": "Пропустить",
+  "tutorialNext": "Далее",
+  "tutorialPlay": "Играть!",
+  "tutorialBack": "Назад",
+  "helpShowTutorial": "Показать обучение"
 }

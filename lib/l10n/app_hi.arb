@@ -258,5 +258,25 @@
   "loginNoAccount": "खाता नहीं है?",
   "loginCreateAccount": "खाता बनाएँ",
   "loginHasAccount": "पहले से खाता है?",
-  "loginSignInInstead": "साइन इन करें"
+  "loginSignInInstead": "साइन इन करें",
+  "tutorialTitle": "पहला खेल",
+  "tutorialStep": "चरण {step} / {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "पैलेट से किसी ऑपरेटर को दो अंकों के बीच की जगह में खींचें। यहाँ: 1 और 5 के बीच +, और 2 और 3 के बीच ×।",
+  "tutorialEquals": "= को वहाँ खींचें जहाँ समीकरण दो पक्षों में बँटता है: 1 + 5 = 2 × 3।",
+  "tutorialCheck": "जाँचें पर टैप करें। अगर दोनों पक्षों का मान बराबर है, तो आप सही हैं! किसी टुकड़े को हटाने के लिए उसे बाहर खींचें या दो बार टैप करें।",
+  "tutorialSkip": "छोड़ें",
+  "tutorialNext": "आगे",
+  "tutorialPlay": "खेलें!",
+  "tutorialBack": "पीछे",
+  "helpShowTutorial": "ट्यूटोरियल देखें"
 }

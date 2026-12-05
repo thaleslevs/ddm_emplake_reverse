@@ -678,4 +678,39 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'എന്തോ പിഴവ് സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക.';
+
+  @override
+  String get tutorialTitle => 'ആദ്യ കളി';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'ഘട്ടം $step / $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'പാലറ്റിൽ നിന്ന് ഒരു ക്രിയാചിഹ്നം രണ്ട് അക്കങ്ങൾക്കിടയിലെ വിടവിലേക്ക് വലിച്ചിടുക. ഇവിടെ: 1-നും 5-നും ഇടയിൽ +, 2-നും 3-നും ഇടയിൽ ×.';
+
+  @override
+  String get tutorialEquals =>
+      'സമവാക്യം രണ്ട് വശങ്ങളായി പിരിയുന്നിടത്തേക്ക് = വലിച്ചിടുക: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'പരിശോധിക്കുക ടാപ്പ് ചെയ്യുക. രണ്ടു വശത്തിനും ഒരേ മൂല്യമാണെങ്കിൽ ശരി! ഒരു കഷണം നീക്കാൻ പുറത്തേക്ക് വലിക്കുക അല്ലെങ്കിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക.';
+
+  @override
+  String get tutorialSkip => 'ഒഴിവാക്കുക';
+
+  @override
+  String get tutorialNext => 'അടുത്തത്';
+
+  @override
+  String get tutorialPlay => 'കളിക്കൂ!';
+
+  @override
+  String get tutorialBack => 'തിരികെ';
+
+  @override
+  String get helpShowTutorial => 'ട്യൂട്ടോറിയൽ കാണുക';
 }

@@ -280,5 +280,25 @@
   "fuiUserNotFound": "اس ای میل کا کوئی اکاؤنٹ نہیں",
   "fuiEmailTaken": "اس ای میل کا اکاؤنٹ پہلے سے موجود ہے",
   "fuiWeakPassword": "پاس ورڈ میں کم از کم 6 حروف ہونے چاہئیں",
-  "fuiUnknownError": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔"
+  "fuiUnknownError": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔",
+  "tutorialTitle": "پہلا کھیل",
+  "tutorialStep": "مرحلہ {step} از {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "پیلیٹ سے کوئی آپریٹر دو ہندسوں کے درمیان خالی جگہ میں گھسیٹیں۔ یہاں: 1 اور 5 کے درمیان +، اور 2 اور 3 کے درمیان ×۔",
+  "tutorialEquals": "= کو وہاں گھسیٹیں جہاں مساوات دو طرفوں میں بٹتی ہے: 1 + 5 = 2 × 3۔",
+  "tutorialCheck": "جانچیں پر ٹیپ کریں۔ اگر دونوں طرف کی قدر ایک جیسی ہو تو آپ درست ہیں! کوئی ٹکڑا ہٹانے کے لیے اسے باہر گھسیٹیں یا دو بار تھپتھپائیں۔",
+  "tutorialSkip": "چھوڑیں",
+  "tutorialNext": "اگلا",
+  "tutorialPlay": "کھیلیں!",
+  "tutorialBack": "واپس",
+  "helpShowTutorial": "ٹیوٹوریل دیکھیں"
 }

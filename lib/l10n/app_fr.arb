@@ -258,5 +258,25 @@
   "loginNoAccount": "Pas encore de compte ?",
   "loginCreateAccount": "Créer un compte",
   "loginHasAccount": "Tu as déjà un compte ?",
-  "loginSignInInstead": "Se connecter"
+  "loginSignInInstead": "Se connecter",
+  "tutorialTitle": "Première partie",
+  "tutorialStep": "Étape {step} sur {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Fais glisser un opérateur de la palette dans l'espace entre deux chiffres. Ici : + entre 1 et 5, et × entre 2 et 3.",
+  "tutorialEquals": "Fais glisser le = là où l'égalité se sépare en deux côtés : 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Touche Vérifier. Si les deux côtés ont la même valeur, c'est gagné ! Pour retirer une pièce, fais-la glisser dehors ou touche-la deux fois.",
+  "tutorialSkip": "Passer",
+  "tutorialNext": "Suivant",
+  "tutorialPlay": "Jouer !",
+  "tutorialBack": "Retour",
+  "helpShowTutorial": "Voir le tutoriel"
 }

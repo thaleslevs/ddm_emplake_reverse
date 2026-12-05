@@ -657,4 +657,38 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => '첫 게임';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return '$total단계 중 $step단계';
+  }
+
+  @override
+  String get tutorialDrag =>
+      '팔레트의 연산자를 두 숫자 사이의 빈칸으로 끌어다 놓으세요. 여기서는 1과 5 사이에 +, 2와 3 사이에 ×.';
+
+  @override
+  String get tutorialEquals => '= 를 등식이 양쪽으로 나뉘는 곳으로 끌어다 놓으세요: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      '확인을 누르세요. 양쪽 값이 같으면 정답! 조각을 빼려면 밖으로 끌어내거나 두 번 탭하세요.';
+
+  @override
+  String get tutorialSkip => '건너뛰기';
+
+  @override
+  String get tutorialNext => '다음';
+
+  @override
+  String get tutorialPlay => '시작!';
+
+  @override
+  String get tutorialBack => '뒤로';
+
+  @override
+  String get helpShowTutorial => '튜토리얼 보기';
 }

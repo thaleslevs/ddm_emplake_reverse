@@ -280,5 +280,25 @@
   "fuiUserNotFound": "Ora ana akun nganggo email iki",
   "fuiEmailTaken": "Wis ana akun nganggo email iki",
   "fuiWeakPassword": "Tembung sandi kudu paling sethithik 6 aksara",
-  "fuiUnknownError": "Ana sing salah. Jajal manèh."
+  "fuiUnknownError": "Ana sing salah. Jajal manèh.",
+  "tutorialTitle": "Dolanan kapisan",
+  "tutorialStep": "Langkah {step} saka {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Seret operator saka palet menyang longkangan ing antarané rong digit. Ing kéné: + ing antarané 1 lan 5, lan × ing antarané 2 lan 3.",
+  "tutorialEquals": "Seret = menyang panggonan persamaan kapérang dadi rong sisih: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Tutul Priksa. Yèn loro-loroné regané padha, kowé bener! Kanggo mbuwang kepingan, seret metu utawa tutul kaping pindho.",
+  "tutorialSkip": "Liwati",
+  "tutorialNext": "Sabanjuré",
+  "tutorialPlay": "Dolanan!",
+  "tutorialBack": "Bali",
+  "helpShowTutorial": "Deleng tutorial"
 }

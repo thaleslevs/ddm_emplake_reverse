@@ -674,4 +674,39 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'पहला खेल';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'चरण $step / $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'पैलेट से किसी ऑपरेटर को दो अंकों के बीच की जगह में खींचें। यहाँ: 1 और 5 के बीच +, और 2 और 3 के बीच ×।';
+
+  @override
+  String get tutorialEquals =>
+      '= को वहाँ खींचें जहाँ समीकरण दो पक्षों में बँटता है: 1 + 5 = 2 × 3।';
+
+  @override
+  String get tutorialCheck =>
+      'जाँचें पर टैप करें। अगर दोनों पक्षों का मान बराबर है, तो आप सही हैं! किसी टुकड़े को हटाने के लिए उसे बाहर खींचें या दो बार टैप करें।';
+
+  @override
+  String get tutorialSkip => 'छोड़ें';
+
+  @override
+  String get tutorialNext => 'आगे';
+
+  @override
+  String get tutorialPlay => 'खेलें!';
+
+  @override
+  String get tutorialBack => 'पीछे';
+
+  @override
+  String get helpShowTutorial => 'ट्यूटोरियल देखें';
 }

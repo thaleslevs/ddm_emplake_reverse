@@ -687,4 +687,39 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => 'Primeira partida';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Passo $step de $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Arraste um operador da paleta para o espaço entre dois dígitos. Aqui: + entre 1 e 5, e × entre 2 e 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Arraste o = para onde a igualdade se divide em dois lados: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Toque em Verificar. Se os dois lados derem o mesmo valor, você acertou! Para tirar uma peça, arraste-a para fora ou toque nela duas vezes.';
+
+  @override
+  String get tutorialSkip => 'Pular';
+
+  @override
+  String get tutorialNext => 'Próximo';
+
+  @override
+  String get tutorialPlay => 'Jogar!';
+
+  @override
+  String get tutorialBack => 'Voltar';
+
+  @override
+  String get helpShowTutorial => 'Ver tutorial';
 }

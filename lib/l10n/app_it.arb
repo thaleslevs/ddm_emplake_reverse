@@ -258,5 +258,25 @@
   "loginNoAccount": "Non hai un account?",
   "loginCreateAccount": "Crea account",
   "loginHasAccount": "Hai già un account?",
-  "loginSignInInstead": "Accedi"
+  "loginSignInInstead": "Accedi",
+  "tutorialTitle": "Prima partita",
+  "tutorialStep": "Passo {step} di {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Trascina un operatore dalla tavolozza nello spazio tra due cifre. Qui: + tra 1 e 5, e × tra 2 e 3.",
+  "tutorialEquals": "Trascina l'= dove l'uguaglianza si divide in due lati: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Tocca Verifica. Se i due lati hanno lo stesso valore, hai indovinato! Per togliere un pezzo, trascinalo fuori o toccalo due volte.",
+  "tutorialSkip": "Salta",
+  "tutorialNext": "Avanti",
+  "tutorialPlay": "Gioca!",
+  "tutorialBack": "Indietro",
+  "helpShowTutorial": "Vedi tutorial"
 }

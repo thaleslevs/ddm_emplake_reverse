@@ -676,4 +676,39 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Ana sing salah. Jajal manèh.';
+
+  @override
+  String get tutorialTitle => 'Dolanan kapisan';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Langkah $step saka $total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Seret operator saka palet menyang longkangan ing antarané rong digit. Ing kéné: + ing antarané 1 lan 5, lan × ing antarané 2 lan 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Seret = menyang panggonan persamaan kapérang dadi rong sisih: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Tutul Priksa. Yèn loro-loroné regané padha, kowé bener! Kanggo mbuwang kepingan, seret metu utawa tutul kaping pindho.';
+
+  @override
+  String get tutorialSkip => 'Liwati';
+
+  @override
+  String get tutorialNext => 'Sabanjuré';
+
+  @override
+  String get tutorialPlay => 'Dolanan!';
+
+  @override
+  String get tutorialBack => 'Bali';
+
+  @override
+  String get helpShowTutorial => 'Deleng tutorial';
 }

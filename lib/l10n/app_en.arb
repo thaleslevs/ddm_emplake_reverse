@@ -193,5 +193,15 @@
   "fuiUserNotFound": "There is no account with this email",
   "fuiEmailTaken": "An account with this email already exists",
   "fuiWeakPassword": "The password must have at least 6 characters",
-  "fuiUnknownError": "Something went wrong. Try again."
+  "fuiUnknownError": "Something went wrong. Try again.",
+  "tutorialTitle": "First game",
+  "tutorialStep": "Step {step} of {total}",
+  "tutorialDrag": "Drag an operator from the palette into the space between two digits. Here: + between 1 and 5, and × between 2 and 3.",
+  "tutorialEquals": "Drag the = to where the equation splits into two sides: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Tap Check. If both sides have the same value, you got it! To remove a piece, drag it out or double-tap it.",
+  "tutorialSkip": "Skip",
+  "tutorialNext": "Next",
+  "tutorialPlay": "Play!",
+  "tutorialBack": "Back",
+  "helpShowTutorial": "Show tutorial"
 }

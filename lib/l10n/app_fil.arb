@@ -280,5 +280,25 @@
   "fuiUserNotFound": "Walang account na may ganitong email",
   "fuiEmailTaken": "May account na gamit ang email na ito",
   "fuiWeakPassword": "Dapat may hindi bababa sa 6 na character ang password",
-  "fuiUnknownError": "May nangyaring mali. Subukan ulit."
+  "fuiUnknownError": "May nangyaring mali. Subukan ulit.",
+  "tutorialTitle": "Unang laro",
+  "tutorialStep": "Hakbang {step} sa {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "I-drag ang isang operator mula sa palette papunta sa puwang sa pagitan ng dalawang digit. Dito: + sa pagitan ng 1 at 5, at × sa pagitan ng 2 at 3.",
+  "tutorialEquals": "I-drag ang = kung saan nahahati sa dalawang panig ang pagkakapantay: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "I-tap ang Suriin. Kapag pareho ang halaga ng dalawang panig, tama ka! Para alisin ang piyesa, i-drag ito palabas o i-double tap.",
+  "tutorialSkip": "Laktawan",
+  "tutorialNext": "Susunod",
+  "tutorialPlay": "Maglaro!",
+  "tutorialBack": "Bumalik",
+  "helpShowTutorial": "Ipakita ang tutorial"
 }

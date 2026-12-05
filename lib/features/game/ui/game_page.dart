@@ -24,6 +24,7 @@ import 'latex_preview.dart';
 import 'operator_palette.dart';
 import 'score_badge.dart';
 import 'solved_dialog.dart';
+import 'tutorial.dart';
 import 'verdict_banner.dart';
 
 class GamePage extends ConsumerStatefulWidget {
@@ -51,6 +52,15 @@ class _GamePageState extends ConsumerState<GamePage> {
   bool _celebrating = false;
 
   GameController get _controller => ref.read(gameControllerProvider(_level).notifier);
+
+  @override
+  void initState() {
+    super.initState();
+    // Primeira vez no jogo: abre a primeira partida guiada.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) showTutorialOnFirstVisit(context, ref);
+    });
+  }
 
   @override
   void dispose() {

@@ -258,5 +258,25 @@
   "loginNoAccount": "Belum punya akun?",
   "loginCreateAccount": "Buat akun",
   "loginHasAccount": "Sudah punya akun?",
-  "loginSignInInstead": "Masuk"
+  "loginSignInInstead": "Masuk",
+  "tutorialTitle": "Permainan pertama",
+  "tutorialStep": "Langkah {step} dari {total}",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "Seret operator dari palet ke celah di antara dua digit. Di sini: + di antara 1 dan 5, dan × di antara 2 dan 3.",
+  "tutorialEquals": "Seret = ke tempat persamaan terbagi menjadi dua sisi: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "Ketuk Periksa. Jika kedua sisi bernilai sama, kamu benar! Untuk melepas kepingan, seret keluar atau ketuk dua kali.",
+  "tutorialSkip": "Lewati",
+  "tutorialNext": "Berikutnya",
+  "tutorialPlay": "Main!",
+  "tutorialBack": "Kembali",
+  "helpShowTutorial": "Lihat tutorial"
 }

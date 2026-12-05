@@ -258,5 +258,25 @@
   "loginNoAccount": "계정이 없나요?",
   "loginCreateAccount": "계정 만들기",
   "loginHasAccount": "이미 계정이 있나요?",
-  "loginSignInInstead": "로그인"
+  "loginSignInInstead": "로그인",
+  "tutorialTitle": "첫 게임",
+  "tutorialStep": "{total}단계 중 {step}단계",
+  "@tutorialStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialDrag": "팔레트의 연산자를 두 숫자 사이의 빈칸으로 끌어다 놓으세요. 여기서는 1과 5 사이에 +, 2와 3 사이에 ×.",
+  "tutorialEquals": "= 를 등식이 양쪽으로 나뉘는 곳으로 끌어다 놓으세요: 1 + 5 = 2 × 3.",
+  "tutorialCheck": "확인을 누르세요. 양쪽 값이 같으면 정답! 조각을 빼려면 밖으로 끌어내거나 두 번 탭하세요.",
+  "tutorialSkip": "건너뛰기",
+  "tutorialNext": "다음",
+  "tutorialPlay": "시작!",
+  "tutorialBack": "뒤로",
+  "helpShowTutorial": "튜토리얼 보기"
 }

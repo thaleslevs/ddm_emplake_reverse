@@ -1303,6 +1303,66 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Algo deu errado. Tente de novo.'**
   String get fuiUnknownError;
+
+  /// No description provided for @tutorialTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Primeira partida'**
+  String get tutorialTitle;
+
+  /// No description provided for @tutorialStep.
+  ///
+  /// In pt, this message translates to:
+  /// **'Passo {step} de {total}'**
+  String tutorialStep(int step, int total);
+
+  /// No description provided for @tutorialDrag.
+  ///
+  /// In pt, this message translates to:
+  /// **'Arraste um operador da paleta para o espaço entre dois dígitos. Aqui: + entre 1 e 5, e × entre 2 e 3.'**
+  String get tutorialDrag;
+
+  /// No description provided for @tutorialEquals.
+  ///
+  /// In pt, this message translates to:
+  /// **'Arraste o = para onde a igualdade se divide em dois lados: 1 + 5 = 2 × 3.'**
+  String get tutorialEquals;
+
+  /// No description provided for @tutorialCheck.
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque em Verificar. Se os dois lados derem o mesmo valor, você acertou! Para tirar uma peça, arraste-a para fora ou toque nela duas vezes.'**
+  String get tutorialCheck;
+
+  /// No description provided for @tutorialSkip.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pular'**
+  String get tutorialSkip;
+
+  /// No description provided for @tutorialNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'Próximo'**
+  String get tutorialNext;
+
+  /// No description provided for @tutorialPlay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jogar!'**
+  String get tutorialPlay;
+
+  /// No description provided for @tutorialBack.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar'**
+  String get tutorialBack;
+
+  /// No description provided for @helpShowTutorial.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver tutorial'**
+  String get helpShowTutorial;
 }
 
 class _AppLocalizationsDelegate

@@ -671,4 +671,39 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Đã xảy ra lỗi. Hãy thử lại.';
+
+  @override
+  String get tutorialTitle => 'Ván đầu tiên';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return 'Bước $step/$total';
+  }
+
+  @override
+  String get tutorialDrag =>
+      'Kéo một phép toán từ bảng vào khoảng trống giữa hai chữ số. Ở đây: + giữa 1 và 5, và × giữa 2 và 3.';
+
+  @override
+  String get tutorialEquals =>
+      'Kéo dấu = đến chỗ đẳng thức tách thành hai vế: 1 + 5 = 2 × 3.';
+
+  @override
+  String get tutorialCheck =>
+      'Chạm Kiểm tra. Nếu hai vế bằng nhau là bạn đúng! Để bỏ một mảnh, kéo nó ra ngoài hoặc chạm hai lần.';
+
+  @override
+  String get tutorialSkip => 'Bỏ qua';
+
+  @override
+  String get tutorialNext => 'Tiếp';
+
+  @override
+  String get tutorialPlay => 'Chơi!';
+
+  @override
+  String get tutorialBack => 'Quay lại';
+
+  @override
+  String get helpShowTutorial => 'Xem hướng dẫn';
 }

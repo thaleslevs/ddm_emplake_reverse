@@ -649,4 +649,37 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
+
+  @override
+  String get tutorialTitle => '第一局';
+
+  @override
+  String tutorialStep(int step, int total) {
+    return '第 $step 步，共 $total 步';
+  }
+
+  @override
+  String get tutorialDrag =>
+      '把调色板里的运算符拖到两个数字之间的空位。这里：在 1 和 5 之间放 +，在 2 和 3 之间放 ×。';
+
+  @override
+  String get tutorialEquals => '把 = 拖到等式分成左右两边的地方：1 + 5 = 2 × 3。';
+
+  @override
+  String get tutorialCheck => '点“检查”。如果两边的值相同，你就答对了！要拿掉一块，把它拖出去或双击它。';
+
+  @override
+  String get tutorialSkip => '跳过';
+
+  @override
+  String get tutorialNext => '下一步';
+
+  @override
+  String get tutorialPlay => '开始玩！';
+
+  @override
+  String get tutorialBack => '返回';
+
+  @override
+  String get helpShowTutorial => '查看教程';
 }
