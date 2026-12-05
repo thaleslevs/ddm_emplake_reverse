@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
 
+import '../../core/l10n/app_languages.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/theme/game_palette.dart';
 import '../../core/ui/page_frame.dart';
@@ -80,7 +81,7 @@ class _EntryTile extends StatelessWidget {
     final p = GamePalette.of(context);
     final text = Theme.of(context).textTheme;
     final locale = Localizations.localeOf(context).toLanguageTag();
-    final when = entry.solvedAt == null ? null : DateFormat.yMd(locale).add_Hm().format(entry.solvedAt!);
+    final when = entry.solvedAt == null ? null : DateFormat.yMd(intlDateLocale(locale)).add_Hm().format(entry.solvedAt!);
     return GamePanel(
       child: Row(
         children: [

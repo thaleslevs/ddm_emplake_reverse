@@ -1,0 +1,261 @@
+{
+  "@@locale": "ko",
+  "appTitle": "Emplake",
+  "loginSubtitle": "로그인하면 푼 숫자를 저장할 수 있어요.",
+  "registerSubtitle": "계정을 만들어 푼 숫자를 저장하세요.",
+  "loginTeam": "만든 사람",
+  "signOut": "로그아웃",
+  "loadingSolved": "숫자를 불러오는 중…",
+  "solvedLoadError": "푼 숫자를 불러오지 못했어요. 새로 푼 숫자는 계속 저장돼요.",
+  "navPlay": "플레이",
+  "navHelp": "도움말",
+  "navSettings": "설정",
+  "helpTitle": "게임 방법",
+  "helpRuleGoal": "숫자의 네 자리를 나온 순서대로 써서 참인 등식을 만드세요.",
+  "helpRuleDrag": "연산자를 자리 앞, 사이, 뒤로 끌어다 놓으세요. 조각을 빼려면 밖으로 끌어내거나 두 번 탭하세요.",
+  "helpRuleEquals": "= 기호는 조각 하나예요. 등식이 양쪽으로 나뉘는 곳에 놓으세요.",
+  "helpRuleNoJoin": "자리는 붙지 않아요. 2 3은 23이 아니에요. 두 자리 사이에는 항상 연산자가 있어야 해요.",
+  "helpRuleLevels": "어려운 단계일수록 연산자가 적어요. 나누어떨어지지 않는 나눗셈은 쉬움 단계에서만 돼요.",
+  "helpRuleSolved": "푼 숫자는 계정에 저장되고 그 단계에서는 다시 나오지 않아요. 막히면 건너뛰기를 쓰세요.",
+  "helpClose": "알겠어요",
+  "helpRuleScore": "푼 숫자는 단계별로 점수가 있어요: 쉬움 1, 보통 2, 고급 3, 어려움 5. 점수는 계정에 저장돼요.",
+  "helpRuleShop": "상점에서 포인트로 광대 의상과 정답 효과를 사세요. 랭킹은 쓴 포인트까지 포함해 지금까지 얻은 모든 포인트로 정해져요.",
+  "navScores": "점수",
+  "navShop": "상점",
+  "cancel": "취소",
+  "save": "저장",
+  "earnedLabel": "{points, plural, other{{points}점 획득}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{잔액: {points}점}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "점수",
+  "scoresRanking": "전체 랭킹",
+  "scoresMine": "내 숫자",
+  "rankingNickname": "내 닉네임: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "변경",
+  "rankingNote": "랭킹은 각 플레이어가 지금까지 얻은 모든 포인트로 정해져요. 상점에서 써도 순위는 내려가지 않아요.",
+  "rankingLoadError": "랭킹을 불러오지 못했어요.",
+  "rankingEmpty": "아직 아무도 점수를 얻지 못했어요. 첫 번째가 되어 보세요!",
+  "rankingYou": "나",
+  "rankingPosition": "{position}위",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "랭킹 닉네임",
+  "nicknameHint": "1~20자",
+  "shopTitle": "상점",
+  "shopSkins": "광대 의상",
+  "shopEffects": "정답 효과",
+  "shopEffectsHint": "숫자를 맞혔을 때 화면에 나오는 효과예요. 체험을 눌러 보세요.",
+  "shopBuy": "{price, plural, =0{무료} other{구매 · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{{points} 부족}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "사용",
+  "shopEquipped": "사용 중",
+  "shopTry": "체험",
+  "shopBought": "구매 완료! 지금 사용 중이에요.",
+  "shopNotEnough": "포인트가 부족해요.",
+  "shopBuyError": "구매를 마치지 못했어요. 다시 시도하세요.",
+  "skinClassic": "클래식",
+  "skinWizard": "마법사",
+  "skinRobot": "로봇",
+  "skinPirate": "해적",
+  "skinNinja": "닌자",
+  "skinAstronaut": "우주비행사",
+  "skinSkeleton": "해골",
+  "effectClowns": "광대",
+  "effectConfetti": "색종이",
+  "effectStars": "별",
+  "effectCoins": "동전 비",
+  "effectFireworks": "불꽃놀이",
+  "musicVolume": "음악 음량",
+  "soundVolume": "효과음 음량",
+  "scoreTitle": "점수",
+  "historySolvedCount": "{count, plural, =0{아직 푼 숫자가 없어요} other{숫자 {count}개를 풀었어요}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points}점}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "아직 푼 숫자가 없어요. 푼 숫자는 여기에 나와요.",
+  "historyLoadError": "기록을 불러오지 못했어요.",
+  "settingsTitle": "설정",
+  "settingsTheme": "테마",
+  "settingsLanguage": "언어",
+  "settingsAccount": "계정",
+  "settingsMode": "화면 모드",
+  "modeSystem": "시스템",
+  "modeLight": "라이트",
+  "modeDark": "다크",
+  "settingsAccent": "강조 색",
+  "accentTheme": "테마 색",
+  "accentCoral": "코랄",
+  "accentSky": "하늘",
+  "accentMint": "민트",
+  "accentViolet": "바이올렛",
+  "accentRose": "로즈",
+  "settingsFont": "글꼴",
+  "settingsTextSize": "글자 크기",
+  "sizeSmall": "작게",
+  "sizeMedium": "보통",
+  "sizeLarge": "크게",
+  "sizeExtraLarge": "아주 크게",
+  "settingsPreview": "게임 글자는 이렇게 보여요.",
+  "settingsSound": "소리",
+  "soundTurnOn": "소리 켜기",
+  "soundTurnOff": "소리 끄기",
+  "musicTurnOn": "음악 켜기",
+  "musicTurnOff": "음악 끄기",
+  "music": "음악",
+  "musicHint": "게임이 직접 연주하는 오리지널 음악이에요. 처음에는 꺼져 있어요.",
+  "themeToLight": "라이트 모드로 전환",
+  "themeToDark": "다크 모드로 전환",
+  "soundEffects": "효과음",
+  "soundEffectsHint": "정답, 오답, 조각, 건너뛰기 소리예요. 처음에는 꺼져 있어요.",
+  "settingsSignedInAs": "{email}(으)로 로그인됨",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "펠트",
+  "themeCosmic": "우주",
+  "themeMinimal": "미니멀",
+  "levelEasy": "쉬움",
+  "levelIntermediate": "보통",
+  "levelAdvanced": "고급",
+  "levelHard": "어려움",
+  "gameInstructions": "조각을 끌어서 네 자리로 참인 등식을 만드세요.",
+  "gameRemoveHint": "조각을 빼려면 식 밖으로 끌어내거나 두 번 탭하세요.",
+  "gameEqualsHolder": "= 기호를 식으로 끌어오세요",
+  "gamePreviewEmpty": "식을 만들면 여기에 수식이 나와요.",
+  "gameCheck": "확인",
+  "gameClear": "지우기",
+  "gameSkip": "건너뛰기",
+  "gameNext": "다음 숫자",
+  "solvedDialogTitle": "정답!",
+  "verdictCorrect": "정답이에요! 양쪽 모두 {value}예요.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "아직 아니에요: 왼쪽은 {left}, 오른쪽은 {right}예요.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "풀었어요!",
+  "errMissingEquals": "식에 = 기호를 놓으세요.",
+  "errMultipleEquals": "= 기호는 하나만 쓰세요.",
+  "errEmptyLeft": "= 왼쪽에 뭔가 빠졌어요.",
+  "errEmptyRight": "= 오른쪽에 뭔가 빠졌어요.",
+  "errDigitsMismatch": "네 자리는 원래 순서를 지켜야 해요.",
+  "errOperatorNotAllowed": "이 단계에서는 이 연산자를 쓸 수 없어요.",
+  "errMissingOperator": "여기에 연산자가 빠졌어요. 자리는 붙지 않아요: 2 3은 23이 아니에요.",
+  "errMissingOperand": "이 연산자 옆에 숫자나 식이 빠졌어요.",
+  "errUnclosedGroup": "이 괄호는 열렸지만 닫히지 않았어요.",
+  "errUnexpectedCloser": "이 닫는 괄호와 맞는 여는 괄호가 없어요.",
+  "errMisplacedFactorial": "! 는 숫자나 괄호 바로 뒤에 와야 해요.",
+  "errDivisionByZero": "0으로 나눌 수 없어요.",
+  "errNonIntegerDivision": "이 단계에서는 나눗셈 결과가 정수여야 해요.",
+  "errNegativeSqrt": "음수에는 제곱근이 없어요.",
+  "errInvalidFactorial": "팩토리얼은 0 이상의 정수에만 있어요.",
+  "errFactorialTooLarge": "팩토리얼이 너무 커요(최대 {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "이 계산은 올바른 수가 나오지 않아요.",
+  "opPlus": "덧셈",
+  "opMinus": "뺄셈 또는 음수 기호",
+  "opTimes": "곱셈",
+  "opDivide": "나눗셈",
+  "opPower": "거듭제곱",
+  "opSqrt": "제곱근",
+  "opCbrt": "세제곱근",
+  "opFactorial": "팩토리얼",
+  "opParenOpen": "여는 괄호",
+  "opParenClose": "닫는 괄호",
+  "opAbsOpen": "절댓값 열기",
+  "opAbsClose": "절댓값 닫기",
+  "opFloorOpen": "내림 열기",
+  "opFloorClose": "내림 닫기",
+  "opCeilOpen": "올림 열기",
+  "opCeilClose": "올림 닫기",
+  "opEquals": "등호",
+  "loginGuest": "로그인 없이 플레이",
+  "loginGuestHint": "계정이 없으면 진행 상황은 이 기기에만 남아요.",
+  "accountTitle": "계정",
+  "accountButton": "계정",
+  "guestTitle": "게스트로 플레이 중이에요",
+  "guestPrompt": "로그인하거나 계정을 만들면 숫자를 클라우드에 저장하고, 랭킹에 오르고, 상점에서 살 수 있어요.",
+  "guestSignIn": "로그인 또는 계정 만들기",
+  "shopNeedsAccount": "상점에서 사려면 계정으로 로그인하세요.",
+  "close": "닫기",
+  "loginOr": "또는",
+  "signOutError": "로그아웃하지 못했어요. 다시 시도하세요.",
+  "loginNoAccount": "계정이 없나요?",
+  "loginCreateAccount": "계정 만들기",
+  "loginHasAccount": "이미 계정이 있나요?",
+  "loginSignInInstead": "로그인"
+}

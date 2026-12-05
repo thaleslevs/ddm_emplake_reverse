@@ -24,12 +24,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get loginTeam => 'Desenvolvido por';
 
   @override
-  String get languagePortuguese => 'Português';
-
-  @override
-  String get languageEnglish => 'English';
-
-  @override
   String get signOut => 'Sair';
 
   @override
@@ -41,9 +35,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get navPlay => 'Jogar';
-
-  @override
-  String get navHistory => 'Histórico';
 
   @override
   String get navHelp => 'Ajuda';
@@ -266,18 +257,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get scoreTitle => 'Pontos';
 
   @override
-  String scoreLabel(int score) {
-    String _temp0 = intl.Intl.pluralLogic(
-      score,
-      locale: localeName,
-      other: '$score pontos',
-      one: '1 ponto',
-      zero: '0 pontos',
-    );
-    return '$_temp0';
-  }
-
-  @override
   String historySolvedCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -300,9 +279,6 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get historyTitle => 'Histórico';
 
   @override
   String get historyEmpty =>
@@ -418,11 +394,6 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String themeTooltip(String name) {
-    return 'Trocar tema (atual: $name)';
-  }
-
-  @override
   String get themeFelt => 'Feltro';
 
   @override
@@ -471,11 +442,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get solvedDialogTitle => 'Acertou!';
-
-  @override
-  String gameNumberLabel(String number) {
-    return 'Número $number';
-  }
 
   @override
   String verdictCorrect(String value) {
@@ -649,4 +615,72 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get loginSignInInstead => 'Entrar';
+
+  @override
+  String get fuiSignIn => 'Entrar';
+
+  @override
+  String get fuiRegister => 'Criar conta';
+
+  @override
+  String get fuiEmail => 'E-mail';
+
+  @override
+  String get fuiPassword => 'Senha';
+
+  @override
+  String get fuiConfirmPassword => 'Confirme a senha';
+
+  @override
+  String get fuiForgotPassword => 'Esqueceu a senha?';
+
+  @override
+  String get fuiForgotPasswordTitle => 'Esqueceu a senha';
+
+  @override
+  String get fuiForgotPasswordHint =>
+      'Informe seu e-mail e enviaremos um link para redefinir a senha.';
+
+  @override
+  String get fuiResetPassword => 'Redefinir senha';
+
+  @override
+  String get fuiGoBack => 'Voltar';
+
+  @override
+  String get fuiResetEmailSent =>
+      'Enviamos um e-mail com o link para redefinir a senha. Confira sua caixa de entrada.';
+
+  @override
+  String get fuiSignInWithGoogle => 'Entrar com o Google';
+
+  @override
+  String get fuiEmailRequired => 'Informe o e-mail';
+
+  @override
+  String get fuiEmailInvalid => 'Este não é um e-mail válido';
+
+  @override
+  String get fuiPasswordRequired => 'Informe a senha';
+
+  @override
+  String get fuiConfirmPasswordRequired => 'Confirme a senha';
+
+  @override
+  String get fuiPasswordsDontMatch => 'As senhas não são iguais';
+
+  @override
+  String get fuiWrongPassword => 'Senha errada ou conta sem senha';
+
+  @override
+  String get fuiUserNotFound => 'Não existe conta com este e-mail';
+
+  @override
+  String get fuiEmailTaken => 'Já existe uma conta com este e-mail';
+
+  @override
+  String get fuiWeakPassword => 'A senha precisa ter pelo menos 6 caracteres';
+
+  @override
+  String get fuiUnknownError => 'Algo deu errado. Tente de novo.';
 }

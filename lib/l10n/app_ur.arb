@@ -1,0 +1,283 @@
+{
+  "@@locale": "ur",
+  "appTitle": "Emplake",
+  "loginSubtitle": "حل کیے ہوئے نمبر محفوظ رکھنے کے لیے سائن ان کریں۔",
+  "registerSubtitle": "جو نمبر آپ حل کریں انہیں محفوظ رکھنے کے لیے اکاؤنٹ بنائیں۔",
+  "loginTeam": "تخلیق کار",
+  "signOut": "سائن آؤٹ",
+  "loadingSolved": "آپ کے نمبر لوڈ ہو رہے ہیں…",
+  "solvedLoadError": "حل کیے ہوئے نمبر لوڈ نہیں ہو سکے۔ نئے حل پھر بھی محفوظ ہوں گے۔",
+  "navPlay": "کھیلیں",
+  "navHelp": "مدد",
+  "navSettings": "ترتیبات",
+  "helpTitle": "کیسے کھیلیں",
+  "helpRuleGoal": "نمبر کے 4 ہندسوں کو اسی ترتیب میں استعمال کرتے ہوئے ایک درست مساوات بنائیں۔",
+  "helpRuleDrag": "آپریٹرز کو ہندسوں سے پہلے، درمیان یا بعد میں گھسیٹیں۔ کوئی ٹکڑا ہٹانے کے لیے اسے باہر گھسیٹیں یا دو بار تھپتھپائیں۔",
+  "helpRuleEquals": "= کا نشان ایک ہی ٹکڑا ہے: اسے وہاں رکھیں جہاں مساوات دو حصوں میں بٹتی ہے۔",
+  "helpRuleNoJoin": "ہندسے آپس میں نہیں جڑتے: 2 3 کا مطلب 23 نہیں۔ دو ہندسوں کے درمیان ہمیشہ ایک آپریٹر ہونا چاہیے۔",
+  "helpRuleLevels": "سطح جتنی مشکل، آپریٹر اتنے کم۔ صرف آسان سطح پر ایسی تقسیم چلتی ہے جس کا جواب پورا عدد نہ ہو۔",
+  "helpRuleSolved": "آپ کا حل کیا ہر نمبر آپ کے اکاؤنٹ میں محفوظ ہوتا ہے اور اس سطح پر دوبارہ نہیں آتا۔ اٹک جائیں تو چھوڑیں دبائیں۔",
+  "helpClose": "سمجھ گیا",
+  "helpRuleScore": "ہر حل شدہ نمبر سطح کے مطابق پوائنٹس دیتا ہے: آسان 1، درمیانہ 2، اعلیٰ 3 اور مشکل 5۔ آپ کا اسکور اکاؤنٹ میں محفوظ ہوتا ہے۔",
+  "helpRuleShop": "دکان میں پوائنٹس خرچ کر کے مسخرے کے لباس اور جیت کے اثرات خریدیں۔ درجہ بندی آپ کے کمائے ہوئے تمام پوائنٹس گنتی ہے، خرچ شدہ بھی۔",
+  "navScores": "اسکور",
+  "navShop": "دکان",
+  "cancel": "منسوخ کریں",
+  "save": "محفوظ کریں",
+  "earnedLabel": "{points, plural, other{{points} پوائنٹس حاصل کیے}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{بیلنس: {points} پوائنٹس}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "اسکور",
+  "scoresRanking": "مجموعی درجہ بندی",
+  "scoresMine": "میرے نمبر",
+  "rankingNickname": "آپ کا عرفی نام: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "تبدیل کریں",
+  "rankingNote": "درجہ بندی ہر کھلاڑی کے کمائے ہوئے تمام پوائنٹس سے ہوتی ہے؛ دکان میں خرچ کرنے سے کسی کا مقام کم نہیں ہوتا۔",
+  "rankingLoadError": "درجہ بندی لوڈ نہیں ہو سکی۔",
+  "rankingEmpty": "ابھی تک کسی نے پوائنٹس نہیں کمائے۔ پہلے آپ بنیں!",
+  "rankingYou": "آپ",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "درجہ بندی میں آپ کا عرفی نام",
+  "nicknameHint": "1 سے 20 حروف",
+  "shopTitle": "دکان",
+  "shopSkins": "مسخرے کے لباس",
+  "shopEffects": "جیت کا اثر",
+  "shopEffectsHint": "جب آپ نمبر حل کرتے ہیں تو اسکرین پر یہ نظر آتا ہے۔ دیکھنے کے لیے آزمائیں دبائیں۔",
+  "shopBuy": "{price, plural, =0{مفت} other{خریدیں · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{مزید {points} درکار}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "استعمال کریں",
+  "shopEquipped": "زیرِ استعمال",
+  "shopTry": "آزمائیں",
+  "shopBought": "خرید لیا! اب زیرِ استعمال ہے۔",
+  "shopNotEnough": "پوائنٹس کافی نہیں۔",
+  "shopBuyError": "خریداری مکمل نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
+  "skinClassic": "کلاسک",
+  "skinWizard": "جادوگر",
+  "skinRobot": "روبوٹ",
+  "skinPirate": "بحری قزاق",
+  "skinNinja": "ننجا",
+  "skinAstronaut": "خلا باز",
+  "skinSkeleton": "ڈھانچا",
+  "effectClowns": "مسخرے",
+  "effectConfetti": "رنگین کاغذ",
+  "effectStars": "ستارے",
+  "effectCoins": "سکوں کی بارش",
+  "effectFireworks": "آتش بازی",
+  "musicVolume": "موسیقی کی آواز",
+  "soundVolume": "اثرات کی آواز",
+  "scoreTitle": "پوائنٹس",
+  "historySolvedCount": "{count, plural, =0{ابھی کوئی نمبر حل نہیں ہوا} other{{count} نمبر حل ہوئے}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} پوائنٹس}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "آپ نے ابھی تک کوئی نمبر حل نہیں کیا۔ آپ کے حل یہاں نظر آئیں گے۔",
+  "historyLoadError": "تاریخچہ لوڈ نہیں ہو سکا۔",
+  "settingsTitle": "ترتیبات",
+  "settingsTheme": "تھیم",
+  "settingsLanguage": "زبان",
+  "settingsAccount": "اکاؤنٹ",
+  "settingsMode": "ظاہری شکل",
+  "modeSystem": "سسٹم",
+  "modeLight": "روشن",
+  "modeDark": "تاریک",
+  "settingsAccent": "نمایاں رنگ",
+  "accentTheme": "تھیم کا",
+  "accentCoral": "مرجانی",
+  "accentSky": "آسمانی",
+  "accentMint": "پودینہ",
+  "accentViolet": "بنفشی",
+  "accentRose": "گلابی",
+  "settingsFont": "تحریر کا فونٹ",
+  "settingsTextSize": "تحریر کا سائز",
+  "sizeSmall": "چھوٹا",
+  "sizeMedium": "درمیانہ",
+  "sizeLarge": "بڑا",
+  "sizeExtraLarge": "بہت بڑا",
+  "settingsPreview": "کھیل کی تحریر ایسی نظر آئے گی۔",
+  "settingsSound": "آواز",
+  "soundTurnOn": "آواز چلائیں",
+  "soundTurnOff": "آواز بند کریں",
+  "musicTurnOn": "موسیقی چلائیں",
+  "musicTurnOff": "موسیقی بند کریں",
+  "music": "موسیقی",
+  "musicHint": "اصل موسیقی جو کھیل خود بجاتا ہے۔ شروع میں بند ہوتی ہے۔",
+  "themeToLight": "روشن موڈ پر جائیں",
+  "themeToDark": "تاریک موڈ پر جائیں",
+  "soundEffects": "صوتی اثرات",
+  "soundEffectsHint": "درست، غلط، ٹکڑوں اور چھوڑنے کی آوازیں۔ شروع میں بند ہوتی ہیں۔",
+  "settingsSignedInAs": "{email} کے طور پر سائن ان",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "فیلٹ",
+  "themeCosmic": "کائناتی",
+  "themeMinimal": "سادہ",
+  "levelEasy": "آسان",
+  "levelIntermediate": "درمیانہ",
+  "levelAdvanced": "اعلیٰ",
+  "levelHard": "مشکل",
+  "gameInstructions": "4 ہندسوں سے درست مساوات بنانے کے لیے ٹکڑے گھسیٹیں۔",
+  "gameRemoveHint": "کوئی ٹکڑا ہٹانے کے لیے اسے عبارت سے باہر گھسیٹیں یا دو بار تھپتھپائیں۔",
+  "gameEqualsHolder": "= کو عبارت میں گھسیٹیں",
+  "gamePreviewEmpty": "جیسے جیسے آپ بنائیں گے، فارمولا یہاں نظر آئے گا۔",
+  "gameCheck": "جانچیں",
+  "gameClear": "صاف کریں",
+  "gameSkip": "چھوڑیں",
+  "gameNext": "اگلا نمبر",
+  "solvedDialogTitle": "درست!",
+  "verdictCorrect": "درست! دونوں طرف {value} ہے۔",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "ابھی نہیں: بایاں طرف {left} اور دایاں طرف {right} ہے۔",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "حل ہو گیا!",
+  "errMissingEquals": "عبارت میں = کا نشان لگائیں۔",
+  "errMultipleEquals": "صرف ایک = کا نشان استعمال کریں۔",
+  "errEmptyLeft": "= کے بائیں طرف کچھ کمی ہے۔",
+  "errEmptyRight": "= کے دائیں طرف کچھ کمی ہے۔",
+  "errDigitsMismatch": "چاروں ہندسے اپنی اصل ترتیب میں رہنے چاہئیں۔",
+  "errOperatorNotAllowed": "یہ آپریٹر اس سطح پر دستیاب نہیں۔",
+  "errMissingOperator": "یہاں ایک آپریٹر کم ہے۔ ہندسے آپس میں نہیں جڑتے: 2 3 کا مطلب 23 نہیں۔",
+  "errMissingOperand": "اس آپریٹر کے ساتھ کوئی نمبر یا عبارت کم ہے۔",
+  "errUnclosedGroup": "یہ گروپ کھولا گیا مگر بند نہیں کیا گیا۔",
+  "errUnexpectedCloser": "یہ بندش کسی کھلنے سے میل نہیں کھاتی۔",
+  "errMisplacedFactorial": "! کا نشان کسی نمبر یا گروپ کے فوراً بعد آنا چاہیے۔",
+  "errDivisionByZero": "صفر سے تقسیم نہیں ہو سکتی۔",
+  "errNonIntegerDivision": "اس سطح پر تقسیم کا جواب پورا عدد ہونا چاہیے۔",
+  "errNegativeSqrt": "منفی اعداد کا جذر المربع نہیں ہوتا۔",
+  "errInvalidFactorial": "فیکٹوریل صرف غیر منفی پورے اعداد کا ہوتا ہے۔",
+  "errFactorialTooLarge": "فیکٹوریل بہت بڑا ہے (زیادہ سے زیادہ {max}!)۔",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "اس حساب سے کوئی درست نمبر نہیں نکلتا۔",
+  "opPlus": "جمع",
+  "opMinus": "تفریق یا منفی کا نشان",
+  "opTimes": "ضرب",
+  "opDivide": "تقسیم",
+  "opPower": "قوت",
+  "opSqrt": "جذر المربع",
+  "opCbrt": "جذر المکعب",
+  "opFactorial": "فیکٹوریل",
+  "opParenOpen": "قوس کھولیں",
+  "opParenClose": "قوس بند کریں",
+  "opAbsOpen": "مطلق قدر کھولیں",
+  "opAbsClose": "مطلق قدر بند کریں",
+  "opFloorOpen": "نیچے کی طرف گول کرنا کھولیں",
+  "opFloorClose": "نیچے کی طرف گول کرنا بند کریں",
+  "opCeilOpen": "اوپر کی طرف گول کرنا کھولیں",
+  "opCeilClose": "اوپر کی طرف گول کرنا بند کریں",
+  "opEquals": "برابر",
+  "loginGuest": "سائن ان کیے بغیر کھیلیں",
+  "loginGuestHint": "اکاؤنٹ کے بغیر آپ کی پیش رفت صرف اسی ڈیوائس پر رہے گی۔",
+  "accountTitle": "اکاؤنٹ",
+  "accountButton": "اکاؤنٹ",
+  "guestTitle": "آپ مہمان کے طور پر کھیل رہے ہیں",
+  "guestPrompt": "اپنے نمبر کلاؤڈ میں محفوظ کرنے، درجہ بندی میں شامل ہونے اور دکان سے خریدنے کے لیے سائن ان کریں یا اکاؤنٹ بنائیں۔",
+  "guestSignIn": "سائن ان کریں یا اکاؤنٹ بنائیں",
+  "shopNeedsAccount": "دکان سے خریدنے کے لیے اکاؤنٹ میں سائن ان کریں۔",
+  "close": "بند کریں",
+  "loginOr": "یا",
+  "signOutError": "سائن آؤٹ نہیں ہو سکا۔ دوبارہ کوشش کریں۔",
+  "loginNoAccount": "اکاؤنٹ نہیں ہے؟",
+  "loginCreateAccount": "اکاؤنٹ بنائیں",
+  "loginHasAccount": "پہلے سے اکاؤنٹ ہے؟",
+  "loginSignInInstead": "سائن ان",
+  "fuiSignIn": "سائن ان",
+  "fuiRegister": "اکاؤنٹ بنائیں",
+  "fuiEmail": "ای میل",
+  "fuiPassword": "پاس ورڈ",
+  "fuiConfirmPassword": "پاس ورڈ کی تصدیق کریں",
+  "fuiForgotPassword": "پاس ورڈ بھول گئے؟",
+  "fuiForgotPasswordTitle": "پاس ورڈ بھول گئے",
+  "fuiForgotPasswordHint": "اپنا ای میل درج کریں، ہم پاس ورڈ ری سیٹ کرنے کا لنک بھیجیں گے۔",
+  "fuiResetPassword": "پاس ورڈ ری سیٹ کریں",
+  "fuiGoBack": "واپس جائیں",
+  "fuiResetEmailSent": "ہم نے پاس ورڈ ری سیٹ کرنے کے لنک کے ساتھ ای میل بھیج دی ہے۔ اپنا ان باکس دیکھیں۔",
+  "fuiSignInWithGoogle": "Google کے ساتھ سائن ان کریں",
+  "fuiEmailRequired": "ای میل ضروری ہے",
+  "fuiEmailInvalid": "یہ درست ای میل نہیں",
+  "fuiPasswordRequired": "پاس ورڈ ضروری ہے",
+  "fuiConfirmPasswordRequired": "پاس ورڈ کی تصدیق کریں",
+  "fuiPasswordsDontMatch": "پاس ورڈ میل نہیں کھاتے",
+  "fuiWrongPassword": "غلط پاس ورڈ، یا اکاؤنٹ کا کوئی پاس ورڈ نہیں",
+  "fuiUserNotFound": "اس ای میل کا کوئی اکاؤنٹ نہیں",
+  "fuiEmailTaken": "اس ای میل کا اکاؤنٹ پہلے سے موجود ہے",
+  "fuiWeakPassword": "پاس ورڈ میں کم از کم 6 حروف ہونے چاہئیں",
+  "fuiUnknownError": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔"
+}

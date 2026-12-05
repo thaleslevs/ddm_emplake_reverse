@@ -1,0 +1,261 @@
+{
+  "@@locale": "hi",
+  "appTitle": "Emplake",
+  "loginSubtitle": "हल की गई संख्याएँ सहेजने के लिए साइन इन करें।",
+  "registerSubtitle": "हल की गई संख्याएँ सहेजने के लिए खाता बनाएँ।",
+  "loginTeam": "निर्माता",
+  "signOut": "साइन आउट",
+  "loadingSolved": "आपकी संख्याएँ लोड हो रही हैं…",
+  "solvedLoadError": "हल की गई संख्याएँ लोड नहीं हो सकीं। नए हल फिर भी सहेजे जाएँगे।",
+  "navPlay": "खेलें",
+  "navHelp": "मदद",
+  "navSettings": "सेटिंग्स",
+  "helpTitle": "कैसे खेलें",
+  "helpRuleGoal": "संख्या के 4 अंकों को उसी क्रम में इस्तेमाल करके एक सही समीकरण बनाएँ।",
+  "helpRuleDrag": "संक्रियाओं को अंकों के पहले, बीच में या बाद में खींचें। किसी टुकड़े को हटाने के लिए उसे बाहर खींचें या दो बार टैप करें।",
+  "helpRuleEquals": "= चिह्न एक ही टुकड़ा है: इसे वहाँ रखें जहाँ समीकरण दो भागों में बँटता है।",
+  "helpRuleNoJoin": "अंक आपस में नहीं जुड़ते: 2 3 का मतलब 23 नहीं है। दो अंकों के बीच हमेशा एक संक्रिया होनी चाहिए।",
+  "helpRuleLevels": "स्तर जितना कठिन, संक्रियाएँ उतनी कम। केवल आसान स्तर में ऐसा भाग चलता है जिसका उत्तर पूर्ण संख्या न हो।",
+  "helpRuleSolved": "हल की गई हर संख्या आपके खाते में सहेजी जाती है और उस स्तर में दोबारा नहीं आती। अटक जाएँ तो छोड़ें दबाएँ।",
+  "helpClose": "समझ गया",
+  "helpRuleScore": "हर हल की गई संख्या स्तर के अनुसार अंक देती है: आसान 1, मध्यम 2, उन्नत 3 और कठिन 5। आपका स्कोर खाते में सहेजा जाता है।",
+  "helpRuleShop": "दुकान में अंक खर्च करके जोकरों की पोशाकें और जीत के इफ़ेक्ट लें। रैंकिंग आपके कमाए सभी अंक गिनती है, खर्च किए गए भी।",
+  "navScores": "स्कोर",
+  "navShop": "दुकान",
+  "cancel": "रद्द करें",
+  "save": "सहेजें",
+  "earnedLabel": "{points, plural, =1{{points} अंक कमाया} other{{points} अंक कमाए}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{शेष: {points} अंक}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "स्कोर",
+  "scoresRanking": "कुल रैंकिंग",
+  "scoresMine": "मेरी संख्याएँ",
+  "rankingNickname": "आपका उपनाम: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "बदलें",
+  "rankingNote": "रैंकिंग हर खिलाड़ी के कमाए सभी अंकों से बनती है; दुकान में खर्च करने से किसी का स्थान नहीं गिरता।",
+  "rankingLoadError": "रैंकिंग लोड नहीं हो सकी।",
+  "rankingEmpty": "अभी तक किसी ने अंक नहीं बनाए। पहले बनिए!",
+  "rankingYou": "आप",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "रैंकिंग में आपका उपनाम",
+  "nicknameHint": "1 से 20 अक्षर",
+  "shopTitle": "दुकान",
+  "shopSkins": "जोकरों की पोशाकें",
+  "shopEffects": "जीत का इफ़ेक्ट",
+  "shopEffectsHint": "संख्या हल करने पर स्क्रीन पर क्या दिखता है। देखने के लिए आज़माएँ पर टैप करें।",
+  "shopBuy": "{price, plural, =0{मुफ़्त} other{खरीदें · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{{points} और चाहिए}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "इस्तेमाल करें",
+  "shopEquipped": "इस्तेमाल में",
+  "shopTry": "आज़माएँ",
+  "shopBought": "खरीद लिया! अब इस्तेमाल में है।",
+  "shopNotEnough": "पर्याप्त अंक नहीं हैं।",
+  "shopBuyError": "खरीदारी पूरी नहीं हो सकी। फिर कोशिश करें।",
+  "skinClassic": "क्लासिक",
+  "skinWizard": "जादूगर",
+  "skinRobot": "रोबोट",
+  "skinPirate": "समुद्री डाकू",
+  "skinNinja": "निंजा",
+  "skinAstronaut": "अंतरिक्ष यात्री",
+  "skinSkeleton": "कंकाल",
+  "effectClowns": "जोकर",
+  "effectConfetti": "रंगीन कागज़",
+  "effectStars": "तारे",
+  "effectCoins": "सिक्कों की बारिश",
+  "effectFireworks": "आतिशबाज़ी",
+  "musicVolume": "संगीत की आवाज़",
+  "soundVolume": "इफ़ेक्ट की आवाज़",
+  "scoreTitle": "अंक",
+  "historySolvedCount": "{count, plural, =0{अभी तक कोई संख्या हल नहीं हुई} other{{count} संख्याएँ हल कीं}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} अंक}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "आपने अभी तक कोई संख्या हल नहीं की है। आपके हल यहाँ दिखेंगे।",
+  "historyLoadError": "इतिहास लोड नहीं हो सका।",
+  "settingsTitle": "सेटिंग्स",
+  "settingsTheme": "थीम",
+  "settingsLanguage": "भाषा",
+  "settingsAccount": "खाता",
+  "settingsMode": "रूप",
+  "modeSystem": "सिस्टम",
+  "modeLight": "हल्का",
+  "modeDark": "गहरा",
+  "settingsAccent": "मुख्य रंग",
+  "accentTheme": "थीम का",
+  "accentCoral": "मूँगा",
+  "accentSky": "आसमानी",
+  "accentMint": "पुदीना",
+  "accentViolet": "बैंगनी",
+  "accentRose": "गुलाबी",
+  "settingsFont": "अक्षरों का फ़ॉन्ट",
+  "settingsTextSize": "अक्षरों का आकार",
+  "sizeSmall": "छोटा",
+  "sizeMedium": "मध्यम",
+  "sizeLarge": "बड़ा",
+  "sizeExtraLarge": "बहुत बड़ा",
+  "settingsPreview": "खेल का टेक्स्ट ऐसा दिखता है।",
+  "settingsSound": "आवाज़",
+  "soundTurnOn": "आवाज़ चालू करें",
+  "soundTurnOff": "आवाज़ बंद करें",
+  "musicTurnOn": "संगीत चालू करें",
+  "musicTurnOff": "संगीत बंद करें",
+  "music": "संगीत",
+  "musicHint": "खेल खुद बजाता है यह मूल संगीत। शुरुआत में बंद रहता है।",
+  "themeToLight": "हल्के मोड पर जाएँ",
+  "themeToDark": "गहरे मोड पर जाएँ",
+  "soundEffects": "साउंड इफ़ेक्ट",
+  "soundEffectsHint": "हल, गलती, टुकड़ों और छोड़ने की आवाज़ें। शुरुआत में बंद रहती हैं।",
+  "settingsSignedInAs": "{email} के रूप में साइन इन",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "फ़ेल्ट",
+  "themeCosmic": "ब्रह्मांड",
+  "themeMinimal": "सादा",
+  "levelEasy": "आसान",
+  "levelIntermediate": "मध्यम",
+  "levelAdvanced": "उन्नत",
+  "levelHard": "कठिन",
+  "gameInstructions": "टुकड़ों को खींचकर 4 अंकों से एक सही समीकरण बनाएँ।",
+  "gameRemoveHint": "किसी टुकड़े को हटाने के लिए उसे व्यंजक से बाहर खींचें या दो बार टैप करें।",
+  "gameEqualsHolder": "= को व्यंजक में खींचें",
+  "gamePreviewEmpty": "जैसे-जैसे आप बनाएँगे, सूत्र यहाँ दिखेगा।",
+  "gameCheck": "जाँचें",
+  "gameClear": "साफ़ करें",
+  "gameSkip": "छोड़ें",
+  "gameNext": "अगली संख्या",
+  "solvedDialogTitle": "सही जवाब!",
+  "verdictCorrect": "सही! दोनों पक्ष {value} के बराबर हैं।",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "अभी नहीं: बायाँ पक्ष {left} है और दायाँ पक्ष {right} है।",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "हल हो गया!",
+  "errMissingEquals": "व्यंजक में = चिह्न रखें।",
+  "errMultipleEquals": "केवल एक = चिह्न इस्तेमाल करें।",
+  "errEmptyLeft": "= के बाईं ओर कुछ कमी है।",
+  "errEmptyRight": "= के दाईं ओर कुछ कमी है।",
+  "errDigitsMismatch": "चारों अंक अपने मूल क्रम में ही रहने चाहिए।",
+  "errOperatorNotAllowed": "यह संक्रिया इस स्तर में उपलब्ध नहीं है।",
+  "errMissingOperator": "यहाँ एक संक्रिया कम है। अंक आपस में नहीं जुड़ते: 2 3 का मतलब 23 नहीं है।",
+  "errMissingOperand": "इस संक्रिया के पास कोई संख्या या व्यंजक कम है।",
+  "errUnclosedGroup": "यह समूह खोला गया पर बंद नहीं हुआ।",
+  "errUnexpectedCloser": "यह बंद करने वाला टुकड़ा किसी खोलने वाले से मेल नहीं खाता।",
+  "errMisplacedFactorial": "! किसी संख्या या समूह के ठीक बाद आना चाहिए।",
+  "errDivisionByZero": "शून्य से भाग नहीं दिया जा सकता।",
+  "errNonIntegerDivision": "इस स्तर में भाग का उत्तर पूर्ण संख्या होना चाहिए।",
+  "errNegativeSqrt": "ऋणात्मक संख्याओं का वर्गमूल नहीं होता।",
+  "errInvalidFactorial": "क्रमगुणित केवल अऋणात्मक पूर्णांकों का होता है।",
+  "errFactorialTooLarge": "क्रमगुणित बहुत बड़ा है (अधिकतम {max}!)।",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "इस गणना से कोई मान्य संख्या नहीं बनती।",
+  "opPlus": "जोड़",
+  "opMinus": "घटाव या ऋण चिह्न",
+  "opTimes": "गुणा",
+  "opDivide": "भाग",
+  "opPower": "घात",
+  "opSqrt": "वर्गमूल",
+  "opCbrt": "घनमूल",
+  "opFactorial": "क्रमगुणित",
+  "opParenOpen": "कोष्ठक खोलें",
+  "opParenClose": "कोष्ठक बंद करें",
+  "opAbsOpen": "निरपेक्ष मान खोलें",
+  "opAbsClose": "निरपेक्ष मान बंद करें",
+  "opFloorOpen": "नीचे की ओर पूर्णांकन खोलें",
+  "opFloorClose": "नीचे की ओर पूर्णांकन बंद करें",
+  "opCeilOpen": "ऊपर की ओर पूर्णांकन खोलें",
+  "opCeilClose": "ऊपर की ओर पूर्णांकन बंद करें",
+  "opEquals": "बराबर",
+  "loginGuest": "बिना साइन इन खेलें",
+  "loginGuestHint": "खाते के बिना आपकी प्रगति केवल इसी डिवाइस पर रहती है।",
+  "accountTitle": "खाता",
+  "accountButton": "खाता",
+  "guestTitle": "आप मेहमान के रूप में खेल रहे हैं",
+  "guestPrompt": "अपनी संख्याएँ क्लाउड में सहेजने, रैंकिंग में आने और दुकान से खरीदने के लिए साइन इन करें या खाता बनाएँ।",
+  "guestSignIn": "साइन इन करें या खाता बनाएँ",
+  "shopNeedsAccount": "दुकान से खरीदने के लिए खाते से साइन इन करें।",
+  "close": "बंद करें",
+  "loginOr": "या",
+  "signOutError": "साइन आउट नहीं हो सका। फिर कोशिश करें।",
+  "loginNoAccount": "खाता नहीं है?",
+  "loginCreateAccount": "खाता बनाएँ",
+  "loginHasAccount": "पहले से खाता है?",
+  "loginSignInInstead": "साइन इन करें"
+}

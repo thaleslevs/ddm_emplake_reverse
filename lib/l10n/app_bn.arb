@@ -1,0 +1,283 @@
+{
+  "@@locale": "bn",
+  "appTitle": "Emplake",
+  "loginSubtitle": "সমাধান করা সংখ্যাগুলো সংরক্ষণ করতে সাইন ইন করুন।",
+  "registerSubtitle": "যে সংখ্যাগুলো সমাধান করবেন সেগুলো সংরক্ষণ করতে একটি অ্যাকাউন্ট খুলুন।",
+  "loginTeam": "নির্মাতা",
+  "signOut": "সাইন আউট",
+  "loadingSolved": "আপনার সংখ্যাগুলো লোড হচ্ছে…",
+  "solvedLoadError": "সমাধান করা সংখ্যাগুলো লোড করা যায়নি। নতুন সমাধান তবুও সংরক্ষিত হবে।",
+  "navPlay": "খেলুন",
+  "navHelp": "সাহায্য",
+  "navSettings": "সেটিংস",
+  "helpTitle": "কীভাবে খেলবেন",
+  "helpRuleGoal": "সংখ্যাটির ৪টি অঙ্ক যে ক্রমে আছে সেই ক্রমেই ব্যবহার করে একটি সত্য সমীকরণ তৈরি করুন।",
+  "helpRuleDrag": "অপারেটরগুলো অঙ্কের আগে, মাঝে বা পরে টেনে আনুন। কোনো টুকরো সরাতে সেটি বাইরে টেনে নিন বা দুবার ট্যাপ করুন।",
+  "helpRuleEquals": "= চিহ্ন একটিই টুকরো: সমীকরণ যেখানে দুই ভাগ হয় সেখানে রাখুন।",
+  "helpRuleNoJoin": "অঙ্কগুলো জোড়া লাগে না: 2 3 মানে 23 নয়। দুটি অঙ্কের মাঝে সবসময় একটি অপারেটর থাকতে হবে।",
+  "helpRuleLevels": "স্তর যত কঠিন, অপারেটর তত কম। শুধু সহজ স্তরে এমন ভাগ চলে যার ফল পূর্ণসংখ্যা নয়।",
+  "helpRuleSolved": "প্রতিটি সমাধান করা সংখ্যা আপনার অ্যাকাউন্টে সংরক্ষিত হয় এবং সেই স্তরে আর আসে না। আটকে গেলে এড়িয়ে যান চাপুন।",
+  "helpClose": "বুঝেছি",
+  "helpRuleScore": "প্রতিটি সমাধান করা সংখ্যা স্তর অনুযায়ী পয়েন্ট দেয়: সহজ 1, মাঝারি 2, উন্নত 3 এবং কঠিন 5। আপনার স্কোর অ্যাকাউন্টে সংরক্ষিত হয়।",
+  "helpRuleShop": "দোকানে পয়েন্ট খরচ করে ভাঁড়ের পোশাক ও জয়ের ইফেক্ট কিনুন। র‍্যাঙ্কিং আপনার অর্জিত সব পয়েন্ট গোনে, খরচ করা পয়েন্টও।",
+  "navScores": "স্কোর",
+  "navShop": "দোকান",
+  "cancel": "বাতিল",
+  "save": "সংরক্ষণ",
+  "earnedLabel": "{points, plural, other{{points} পয়েন্ট অর্জিত}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{ব্যালেন্স: {points} পয়েন্ট}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "স্কোর",
+  "scoresRanking": "সামগ্রিক র‍্যাঙ্কিং",
+  "scoresMine": "আমার সংখ্যা",
+  "rankingNickname": "আপনার ডাকনাম: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "পরিবর্তন",
+  "rankingNote": "র‍্যাঙ্কিং প্রত্যেক খেলোয়াড়ের অর্জিত সব পয়েন্ট দিয়ে হয়; দোকানে খরচ করলে কারও স্থান নামে না।",
+  "rankingLoadError": "র‍্যাঙ্কিং লোড করা যায়নি।",
+  "rankingEmpty": "এখনও কেউ পয়েন্ট পায়নি। আপনিই প্রথম হোন!",
+  "rankingYou": "আপনি",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "র‍্যাঙ্কিংয়ে আপনার ডাকনাম",
+  "nicknameHint": "1 থেকে 20 অক্ষর",
+  "shopTitle": "দোকান",
+  "shopSkins": "ভাঁড়ের পোশাক",
+  "shopEffects": "জয়ের ইফেক্ট",
+  "shopEffectsHint": "সংখ্যা সমাধান করলে পর্দায় যা দেখা যায়। দেখতে চেষ্টা করুন চাপুন।",
+  "shopBuy": "{price, plural, =0{বিনামূল্যে} other{কিনুন · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{আরও {points} দরকার}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "ব্যবহার করুন",
+  "shopEquipped": "ব্যবহৃত হচ্ছে",
+  "shopTry": "চেষ্টা করুন",
+  "shopBought": "কেনা হয়েছে! এখন ব্যবহৃত হচ্ছে।",
+  "shopNotEnough": "যথেষ্ট পয়েন্ট নেই।",
+  "shopBuyError": "কেনা সম্পূর্ণ হয়নি। আবার চেষ্টা করুন।",
+  "skinClassic": "ক্লাসিক",
+  "skinWizard": "জাদুকর",
+  "skinRobot": "রোবট",
+  "skinPirate": "জলদস্যু",
+  "skinNinja": "নিনজা",
+  "skinAstronaut": "নভোচারী",
+  "skinSkeleton": "কঙ্কাল",
+  "effectClowns": "ভাঁড়",
+  "effectConfetti": "রঙিন কাগজ",
+  "effectStars": "তারা",
+  "effectCoins": "মুদ্রার বৃষ্টি",
+  "effectFireworks": "আতশবাজি",
+  "musicVolume": "সংগীতের ভলিউম",
+  "soundVolume": "ইফেক্টের ভলিউম",
+  "scoreTitle": "পয়েন্ট",
+  "historySolvedCount": "{count, plural, =0{এখনও কোনো সংখ্যা সমাধান হয়নি} other{{count}টি সংখ্যা সমাধান হয়েছে}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} পয়েন্ট}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "আপনি এখনও কোনো সংখ্যা সমাধান করেননি। আপনার সমাধানগুলো এখানে দেখা যাবে।",
+  "historyLoadError": "ইতিহাস লোড করা যায়নি।",
+  "settingsTitle": "সেটিংস",
+  "settingsTheme": "থিম",
+  "settingsLanguage": "ভাষা",
+  "settingsAccount": "অ্যাকাউন্ট",
+  "settingsMode": "চেহারা",
+  "modeSystem": "সিস্টেম",
+  "modeLight": "হালকা",
+  "modeDark": "গাঢ়",
+  "settingsAccent": "প্রধান রং",
+  "accentTheme": "থিমের",
+  "accentCoral": "প্রবাল",
+  "accentSky": "আকাশি",
+  "accentMint": "পুদিনা",
+  "accentViolet": "বেগুনি",
+  "accentRose": "গোলাপি",
+  "settingsFont": "লেখার ফন্ট",
+  "settingsTextSize": "লেখার আকার",
+  "sizeSmall": "ছোট",
+  "sizeMedium": "মাঝারি",
+  "sizeLarge": "বড়",
+  "sizeExtraLarge": "খুব বড়",
+  "settingsPreview": "খেলার লেখা দেখতে এমন হবে।",
+  "settingsSound": "শব্দ",
+  "soundTurnOn": "শব্দ চালু করুন",
+  "soundTurnOff": "শব্দ বন্ধ করুন",
+  "musicTurnOn": "সংগীত চালু করুন",
+  "musicTurnOff": "সংগীত বন্ধ করুন",
+  "music": "সংগীত",
+  "musicHint": "খেলা নিজেই বাজায় এমন মৌলিক সংগীত। শুরুতে বন্ধ থাকে।",
+  "themeToLight": "হালকা মোডে যান",
+  "themeToDark": "গাঢ় মোডে যান",
+  "soundEffects": "সাউন্ড ইফেক্ট",
+  "soundEffectsHint": "সঠিক, ভুল, টুকরো ও এড়িয়ে যাওয়ার শব্দ। শুরুতে বন্ধ থাকে।",
+  "settingsSignedInAs": "{email} হিসেবে সাইন ইন করা",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "ফেল্ট",
+  "themeCosmic": "মহাজাগতিক",
+  "themeMinimal": "সাদামাটা",
+  "levelEasy": "সহজ",
+  "levelIntermediate": "মাঝারি",
+  "levelAdvanced": "উন্নত",
+  "levelHard": "কঠিন",
+  "gameInstructions": "৪টি অঙ্ক দিয়ে একটি সত্য সমীকরণ বানাতে টুকরোগুলো টেনে আনুন।",
+  "gameRemoveHint": "কোনো টুকরো সরাতে সেটি রাশির বাইরে টেনে নিন বা দুবার ট্যাপ করুন।",
+  "gameEqualsHolder": "= চিহ্নটি রাশিতে টেনে আনুন",
+  "gamePreviewEmpty": "বানাতে বানাতে সূত্রটি এখানে দেখা যাবে।",
+  "gameCheck": "যাচাই করুন",
+  "gameClear": "মুছুন",
+  "gameSkip": "এড়িয়ে যান",
+  "gameNext": "পরের সংখ্যা",
+  "solvedDialogTitle": "সঠিক!",
+  "verdictCorrect": "সঠিক! দুই পক্ষই {value}।",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "এখনও হয়নি: বাম পক্ষ {left} এবং ডান পক্ষ {right}।",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "সমাধান হয়েছে!",
+  "errMissingEquals": "রাশিতে = চিহ্ন বসান।",
+  "errMultipleEquals": "শুধু একটি = চিহ্ন ব্যবহার করুন।",
+  "errEmptyLeft": "= এর বাঁ দিকে কিছু নেই।",
+  "errEmptyRight": "= এর ডান দিকে কিছু নেই।",
+  "errDigitsMismatch": "চারটি অঙ্ক তাদের আসল ক্রমেই থাকতে হবে।",
+  "errOperatorNotAllowed": "এই স্তরে এই অপারেটর পাওয়া যায় না।",
+  "errMissingOperator": "এখানে একটি অপারেটর নেই। অঙ্কগুলো জোড়া লাগে না: 2 3 মানে 23 নয়।",
+  "errMissingOperand": "এই অপারেটরের পাশে একটি সংখ্যা বা রাশি নেই।",
+  "errUnclosedGroup": "এই দলটি খোলা হয়েছে কিন্তু বন্ধ হয়নি।",
+  "errUnexpectedCloser": "এই বন্ধনী কোনো খোলার সাথে মেলে না।",
+  "errMisplacedFactorial": "! চিহ্নটি ঠিক কোনো সংখ্যা বা দলের পরে আসতে হবে।",
+  "errDivisionByZero": "শূন্য দিয়ে ভাগ করা যায় না।",
+  "errNonIntegerDivision": "এই স্তরে ভাগের ফল পূর্ণসংখ্যা হতে হবে।",
+  "errNegativeSqrt": "ঋণাত্মক সংখ্যার বর্গমূল নেই।",
+  "errInvalidFactorial": "ফ্যাক্টোরিয়াল শুধু অঋণাত্মক পূর্ণসংখ্যার হয়।",
+  "errFactorialTooLarge": "ফ্যাক্টোরিয়াল খুব বড় (সর্বোচ্চ {max}!)।",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "এই হিসাবে কোনো বৈধ সংখ্যা আসে না।",
+  "opPlus": "যোগ",
+  "opMinus": "বিয়োগ বা ঋণ চিহ্ন",
+  "opTimes": "গুণ",
+  "opDivide": "ভাগ",
+  "opPower": "ঘাত",
+  "opSqrt": "বর্গমূল",
+  "opCbrt": "ঘনমূল",
+  "opFactorial": "ফ্যাক্টোরিয়াল",
+  "opParenOpen": "বন্ধনী খুলুন",
+  "opParenClose": "বন্ধনী বন্ধ করুন",
+  "opAbsOpen": "পরম মান খুলুন",
+  "opAbsClose": "পরম মান বন্ধ করুন",
+  "opFloorOpen": "নিচের দিকে পূর্ণকরণ খুলুন",
+  "opFloorClose": "নিচের দিকে পূর্ণকরণ বন্ধ করুন",
+  "opCeilOpen": "উপরের দিকে পূর্ণকরণ খুলুন",
+  "opCeilClose": "উপরের দিকে পূর্ণকরণ বন্ধ করুন",
+  "opEquals": "সমান",
+  "loginGuest": "সাইন ইন না করে খেলুন",
+  "loginGuestHint": "অ্যাকাউন্ট ছাড়া আপনার অগ্রগতি শুধু এই ডিভাইসে থাকবে।",
+  "accountTitle": "অ্যাকাউন্ট",
+  "accountButton": "অ্যাকাউন্ট",
+  "guestTitle": "আপনি অতিথি হিসেবে খেলছেন",
+  "guestPrompt": "আপনার সংখ্যাগুলো ক্লাউডে রাখতে, র‍্যাঙ্কিংয়ে আসতে ও দোকান থেকে কিনতে সাইন ইন করুন বা অ্যাকাউন্ট খুলুন।",
+  "guestSignIn": "সাইন ইন বা অ্যাকাউন্ট খুলুন",
+  "shopNeedsAccount": "দোকান থেকে কিনতে অ্যাকাউন্টে সাইন ইন করুন।",
+  "close": "বন্ধ করুন",
+  "loginOr": "অথবা",
+  "signOutError": "সাইন আউট করা যায়নি। আবার চেষ্টা করুন।",
+  "loginNoAccount": "অ্যাকাউন্ট নেই?",
+  "loginCreateAccount": "অ্যাকাউন্ট খুলুন",
+  "loginHasAccount": "আগে থেকেই অ্যাকাউন্ট আছে?",
+  "loginSignInInstead": "সাইন ইন",
+  "fuiSignIn": "সাইন ইন",
+  "fuiRegister": "অ্যাকাউন্ট খুলুন",
+  "fuiEmail": "ইমেল",
+  "fuiPassword": "পাসওয়ার্ড",
+  "fuiConfirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+  "fuiForgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+  "fuiForgotPasswordTitle": "পাসওয়ার্ড ভুলে গেছেন",
+  "fuiForgotPasswordHint": "আপনার ইমেল দিন, পাসওয়ার্ড রিসেট করার লিংক পাঠানো হবে।",
+  "fuiResetPassword": "পাসওয়ার্ড রিসেট করুন",
+  "fuiGoBack": "ফিরে যান",
+  "fuiResetEmailSent": "পাসওয়ার্ড রিসেটের লিংকসহ একটি ইমেল পাঠানো হয়েছে। আপনার ইনবক্স দেখুন।",
+  "fuiSignInWithGoogle": "Google দিয়ে সাইন ইন করুন",
+  "fuiEmailRequired": "ইমেল দিতে হবে",
+  "fuiEmailInvalid": "এটি বৈধ ইমেল নয়",
+  "fuiPasswordRequired": "পাসওয়ার্ড দিতে হবে",
+  "fuiConfirmPasswordRequired": "পাসওয়ার্ড নিশ্চিত করুন",
+  "fuiPasswordsDontMatch": "পাসওয়ার্ড মেলেনি",
+  "fuiWrongPassword": "ভুল পাসওয়ার্ড, বা অ্যাকাউন্টে পাসওয়ার্ড নেই",
+  "fuiUserNotFound": "এই ইমেলে কোনো অ্যাকাউন্ট নেই",
+  "fuiEmailTaken": "এই ইমেলে আগেই একটি অ্যাকাউন্ট আছে",
+  "fuiWeakPassword": "পাসওয়ার্ডে অন্তত 6টি অক্ষর থাকতে হবে",
+  "fuiUnknownError": "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।"
+}

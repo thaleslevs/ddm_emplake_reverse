@@ -1,0 +1,261 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Çözdüğün sayıları kaydetmek için giriş yap.",
+  "registerSubtitle": "Çözdüğün sayıları kaydetmek için bir hesap oluştur.",
+  "loginTeam": "Geliştirenler",
+  "signOut": "Çıkış yap",
+  "loadingSolved": "Sayıların yükleniyor…",
+  "solvedLoadError": "Çözdüğün sayılar yüklenemedi. Yeni çözümler yine de kaydedilecek.",
+  "navPlay": "Oyna",
+  "navHelp": "Yardım",
+  "navSettings": "Ayarlar",
+  "helpTitle": "Nasıl oynanır",
+  "helpRuleGoal": "Sayının 4 rakamını göründükleri sırayla kullanarak doğru bir eşitlik kur.",
+  "helpRuleDrag": "Operatörleri rakamların önüne, arasına ya da arkasına sürükle. Bir parçayı kaldırmak için dışarı sürükle ya da iki kez dokun.",
+  "helpRuleEquals": "= işareti tek bir parçadır: eşitliğin ikiye ayrıldığı yere koy.",
+  "helpRuleNoJoin": "Rakamlar birleşmez: 2 3, 23 değildir. İki rakam arasında her zaman bir operatör olmalı.",
+  "helpRuleLevels": "Seviye zorlaştıkça operatör azalır. Yalnızca Kolay seviye tam sayı vermeyen bölmeleri kabul eder.",
+  "helpRuleSolved": "Çözdüğün her sayı hesabına kaydedilir ve o seviyede bir daha çıkmaz. Takılırsan Geç'i kullan.",
+  "helpClose": "Anladım",
+  "helpRuleScore": "Her çözülen sayı seviyeye göre puan verir: Kolay 1, Orta 2, İleri 3 ve Zor 5. Puanın hesabına kaydedilir.",
+  "helpRuleShop": "Puanlarını Mağaza'da palyaço kostümlerine ve kazanma efektlerine harca. Sıralama, harcadıkların dahil kazandığın tüm puanları sayar.",
+  "navScores": "Puanlar",
+  "navShop": "Mağaza",
+  "cancel": "İptal",
+  "save": "Kaydet",
+  "earnedLabel": "{points, plural, other{{points} puan kazanıldı}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{Bakiye: {points} puan}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Puanlar",
+  "scoresRanking": "Genel sıralama",
+  "scoresMine": "Sayılarım",
+  "rankingNickname": "Takma adın: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Değiştir",
+  "rankingNote": "Sıralama, her oyuncunun kazandığı tüm puanları sayar; mağazada harcamak kimseyi geriye düşürmez.",
+  "rankingLoadError": "Sıralama yüklenemedi.",
+  "rankingEmpty": "Henüz kimse puan almadı. İlk sen ol!",
+  "rankingYou": "sen",
+  "rankingPosition": "{position}.",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Sıralamadaki takma adın",
+  "nicknameHint": "1 ile 20 karakter arası",
+  "shopTitle": "Mağaza",
+  "shopSkins": "Palyaço kostümleri",
+  "shopEffects": "Kazanma efekti",
+  "shopEffectsHint": "Bir sayıyı çözdüğünde ekranda görünen şey. Görmek için Dene'ye dokun.",
+  "shopBuy": "{price, plural, =0{Ücretsiz} other{Satın al · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{{points} eksik}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Kullan",
+  "shopEquipped": "Kullanımda",
+  "shopTry": "Dene",
+  "shopBought": "Satın alındı! Artık kullanımda.",
+  "shopNotEnough": "Yeterli puan yok.",
+  "shopBuyError": "Satın alma tamamlanamadı. Tekrar dene.",
+  "skinClassic": "Klasik",
+  "skinWizard": "Büyücü",
+  "skinRobot": "Robot",
+  "skinPirate": "Korsan",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Astronot",
+  "skinSkeleton": "İskelet",
+  "effectClowns": "Palyaçolar",
+  "effectConfetti": "Konfeti",
+  "effectStars": "Yıldızlar",
+  "effectCoins": "Para yağmuru",
+  "effectFireworks": "Havai fişek",
+  "musicVolume": "Müzik sesi",
+  "soundVolume": "Efekt sesi",
+  "scoreTitle": "Puan",
+  "historySolvedCount": "{count, plural, =0{Henüz çözülen sayı yok} other{{count} sayı çözüldü}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} puan}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Henüz hiç sayı çözmedin. Çözümlerin burada görünür.",
+  "historyLoadError": "Geçmiş yüklenemedi.",
+  "settingsTitle": "Ayarlar",
+  "settingsTheme": "Tema",
+  "settingsLanguage": "Dil",
+  "settingsAccount": "Hesap",
+  "settingsMode": "Görünüm",
+  "modeSystem": "Sistem",
+  "modeLight": "Açık",
+  "modeDark": "Koyu",
+  "settingsAccent": "Vurgu rengi",
+  "accentTheme": "Temanın",
+  "accentCoral": "Mercan",
+  "accentSky": "Gök",
+  "accentMint": "Nane",
+  "accentViolet": "Mor",
+  "accentRose": "Pembe",
+  "settingsFont": "Yazı tipi",
+  "settingsTextSize": "Yazı boyutu",
+  "sizeSmall": "Küçük",
+  "sizeMedium": "Orta",
+  "sizeLarge": "Büyük",
+  "sizeExtraLarge": "Çok büyük",
+  "settingsPreview": "Oyun yazısı böyle görünür.",
+  "settingsSound": "Ses",
+  "soundTurnOn": "Sesi aç",
+  "soundTurnOff": "Sesi kapat",
+  "musicTurnOn": "Müziği aç",
+  "musicTurnOff": "Müziği kapat",
+  "music": "Müzik",
+  "musicHint": "Oyunun kendi çaldığı özgün müzik. Başta kapalı.",
+  "themeToLight": "Açık moda geç",
+  "themeToDark": "Koyu moda geç",
+  "soundEffects": "Ses efektleri",
+  "soundEffectsHint": "Çözme, hata, parça ve geçme sesleri. Başta kapalı.",
+  "settingsSignedInAs": "{email} olarak giriş yapıldı",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Keçe",
+  "themeCosmic": "Kozmik",
+  "themeMinimal": "Sade",
+  "levelEasy": "Kolay",
+  "levelIntermediate": "Orta",
+  "levelAdvanced": "İleri",
+  "levelHard": "Zor",
+  "gameInstructions": "4 rakamla doğru bir eşitlik kurmak için parçaları sürükle.",
+  "gameRemoveHint": "Bir parçayı kaldırmak için ifadenin dışına sürükle ya da iki kez dokun.",
+  "gameEqualsHolder": "= işaretini ifadeye sürükle",
+  "gamePreviewEmpty": "Kurdukça formül burada görünür.",
+  "gameCheck": "Kontrol et",
+  "gameClear": "Temizle",
+  "gameSkip": "Geç",
+  "gameNext": "Sonraki sayı",
+  "solvedDialogTitle": "Bildin!",
+  "verdictCorrect": "Doğru! İki taraf da {value} ediyor.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Henüz değil: sol taraf {left}, sağ taraf {right} ediyor.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Çözüldü!",
+  "errMissingEquals": "= işaretini ifadeye koy.",
+  "errMultipleEquals": "Yalnızca bir = işareti kullan.",
+  "errEmptyLeft": "= işaretinin solunda bir şey eksik.",
+  "errEmptyRight": "= işaretinin sağında bir şey eksik.",
+  "errDigitsMismatch": "Dört rakam ilk sıralarında kalmalı.",
+  "errOperatorNotAllowed": "Bu operatör bu seviyede kullanılamaz.",
+  "errMissingOperator": "Burada bir operatör eksik. Rakamlar birleşmez: 2 3, 23 değildir.",
+  "errMissingOperand": "Bu operatörün yanında bir sayı ya da ifade eksik.",
+  "errUnclosedGroup": "Bu grup açıldı ama kapatılmadı.",
+  "errUnexpectedCloser": "Bu kapanış hiçbir açılışla eşleşmiyor.",
+  "errMisplacedFactorial": "! işareti bir sayının ya da grubun hemen ardından gelmeli.",
+  "errDivisionByZero": "Sıfıra bölünemez.",
+  "errNonIntegerDivision": "Bu seviyede bölmeler tam sayı vermeli.",
+  "errNegativeSqrt": "Negatif sayıların karekökü yoktur.",
+  "errInvalidFactorial": "Faktöriyel yalnızca negatif olmayan tam sayılar için vardır.",
+  "errFactorialTooLarge": "Faktöriyel çok büyük (en fazla {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Bu işlem geçerli bir sayı vermiyor.",
+  "opPlus": "Toplama",
+  "opMinus": "Çıkarma veya eksi işareti",
+  "opTimes": "Çarpma",
+  "opDivide": "Bölme",
+  "opPower": "Üs",
+  "opSqrt": "Karekök",
+  "opCbrt": "Küpkök",
+  "opFactorial": "Faktöriyel",
+  "opParenOpen": "Parantez aç",
+  "opParenClose": "Parantez kapat",
+  "opAbsOpen": "Mutlak değer aç",
+  "opAbsClose": "Mutlak değer kapat",
+  "opFloorOpen": "Aşağı yuvarlama aç",
+  "opFloorClose": "Aşağı yuvarlama kapat",
+  "opCeilOpen": "Yukarı yuvarlama aç",
+  "opCeilClose": "Yukarı yuvarlama kapat",
+  "opEquals": "Eşittir",
+  "loginGuest": "Giriş yapmadan oyna",
+  "loginGuestHint": "Hesap olmadan ilerlemen yalnızca bu cihazda kalır.",
+  "accountTitle": "Hesap",
+  "accountButton": "Hesap",
+  "guestTitle": "Misafir olarak oynuyorsun",
+  "guestPrompt": "Sayılarını bulutta saklamak, sıralamaya girmek ve mağazadan almak için giriş yap ya da hesap oluştur.",
+  "guestSignIn": "Giriş yap veya hesap oluştur",
+  "shopNeedsAccount": "Mağazadan almak için bir hesapla giriş yap.",
+  "close": "Kapat",
+  "loginOr": "veya",
+  "signOutError": "Çıkış yapılamadı. Tekrar dene.",
+  "loginNoAccount": "Hesabın yok mu?",
+  "loginCreateAccount": "Hesap oluştur",
+  "loginHasAccount": "Zaten hesabın var mı?",
+  "loginSignInInstead": "Giriş yap"
+}

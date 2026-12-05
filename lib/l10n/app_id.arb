@@ -1,0 +1,261 @@
+{
+  "@@locale": "id",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Masuk untuk menyimpan angka yang sudah kamu pecahkan.",
+  "registerSubtitle": "Buat akun untuk menyimpan angka yang kamu pecahkan.",
+  "loginTeam": "Dibuat oleh",
+  "signOut": "Keluar",
+  "loadingSolved": "Memuat angkamu…",
+  "solvedLoadError": "Angka yang sudah dipecahkan tidak bisa dimuat. Jawaban baru tetap akan disimpan.",
+  "navPlay": "Main",
+  "navHelp": "Bantuan",
+  "navSettings": "Pengaturan",
+  "helpTitle": "Cara bermain",
+  "helpRuleGoal": "Buat persamaan yang benar memakai 4 digit angka itu, sesuai urutan kemunculannya.",
+  "helpRuleDrag": "Seret operator ke depan, di antara, atau di belakang digit. Untuk membuang keping, seret keluar atau ketuk dua kali.",
+  "helpRuleEquals": "Tanda = adalah satu keping: letakkan di tempat persamaan terbagi dua.",
+  "helpRuleNoJoin": "Digit tidak bisa digabung: 2 3 bukan 23. Di antara dua digit harus selalu ada operator.",
+  "helpRuleLevels": "Makin sulit levelnya, makin sedikit operatornya. Hanya level Mudah yang menerima pembagian yang tidak menghasilkan bilangan bulat.",
+  "helpRuleSolved": "Setiap angka yang kamu pecahkan disimpan di akunmu dan tidak muncul lagi di level itu. Kalau buntu, pakai Lewati.",
+  "helpClose": "Mengerti",
+  "helpRuleScore": "Setiap angka yang dipecahkan bernilai poin sesuai level: Mudah 1, Menengah 2, Mahir 3, dan Sulit 5. Skormu disimpan di akun.",
+  "helpRuleShop": "Belanjakan poin di Toko untuk kostum badut dan efek kemenangan. Peringkat menghitung semua poin yang pernah kamu dapat, termasuk yang sudah dibelanjakan.",
+  "navScores": "Skor",
+  "navShop": "Toko",
+  "cancel": "Batal",
+  "save": "Simpan",
+  "earnedLabel": "{points, plural, other{{points} poin didapat}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{Saldo: {points} poin}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Skor",
+  "scoresRanking": "Peringkat umum",
+  "scoresMine": "Angkaku",
+  "rankingNickname": "Nama panggilanmu: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Ubah",
+  "rankingNote": "Peringkat memakai semua poin yang pernah didapat setiap pemain; belanja di toko tidak menurunkan posisi siapa pun.",
+  "rankingLoadError": "Peringkat tidak bisa dimuat.",
+  "rankingEmpty": "Belum ada yang mencetak poin. Jadilah yang pertama!",
+  "rankingYou": "kamu",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Nama panggilanmu di peringkat",
+  "nicknameHint": "1 sampai 20 karakter",
+  "shopTitle": "Toko",
+  "shopSkins": "Kostum badut",
+  "shopEffects": "Efek kemenangan",
+  "shopEffectsHint": "Yang muncul di layar saat kamu memecahkan angka. Ketuk Coba untuk melihatnya.",
+  "shopBuy": "{price, plural, =0{Gratis} other{Beli · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{Kurang {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Pakai",
+  "shopEquipped": "Dipakai",
+  "shopTry": "Coba",
+  "shopBought": "Terbeli! Sekarang sedang dipakai.",
+  "shopNotEnough": "Poin tidak cukup.",
+  "shopBuyError": "Pembelian tidak bisa diselesaikan. Coba lagi.",
+  "skinClassic": "Klasik",
+  "skinWizard": "Penyihir",
+  "skinRobot": "Robot",
+  "skinPirate": "Bajak laut",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Astronaut",
+  "skinSkeleton": "Tengkorak",
+  "effectClowns": "Badut",
+  "effectConfetti": "Konfeti",
+  "effectStars": "Bintang",
+  "effectCoins": "Hujan koin",
+  "effectFireworks": "Kembang api",
+  "musicVolume": "Volume musik",
+  "soundVolume": "Volume efek",
+  "scoreTitle": "Poin",
+  "historySolvedCount": "{count, plural, =0{Belum ada angka yang dipecahkan} other{{count} angka dipecahkan}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} poin}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Kamu belum memecahkan angka apa pun. Jawabanmu akan muncul di sini.",
+  "historyLoadError": "Riwayat tidak bisa dimuat.",
+  "settingsTitle": "Pengaturan",
+  "settingsTheme": "Tema",
+  "settingsLanguage": "Bahasa",
+  "settingsAccount": "Akun",
+  "settingsMode": "Tampilan",
+  "modeSystem": "Sistem",
+  "modeLight": "Terang",
+  "modeDark": "Gelap",
+  "settingsAccent": "Warna aksen",
+  "accentTheme": "Dari tema",
+  "accentCoral": "Koral",
+  "accentSky": "Langit",
+  "accentMint": "Mint",
+  "accentViolet": "Ungu",
+  "accentRose": "Mawar",
+  "settingsFont": "Fon teks",
+  "settingsTextSize": "Ukuran teks",
+  "sizeSmall": "Kecil",
+  "sizeMedium": "Sedang",
+  "sizeLarge": "Besar",
+  "sizeExtraLarge": "Sangat besar",
+  "settingsPreview": "Beginilah teks permainan terlihat.",
+  "settingsSound": "Suara",
+  "soundTurnOn": "Nyalakan suara",
+  "soundTurnOff": "Matikan suara",
+  "musicTurnOn": "Nyalakan musik",
+  "musicTurnOff": "Matikan musik",
+  "music": "Musik",
+  "musicHint": "Lagu orisinal yang dimainkan oleh game ini sendiri. Awalnya mati.",
+  "themeToLight": "Beralih ke mode terang",
+  "themeToDark": "Beralih ke mode gelap",
+  "soundEffects": "Efek suara",
+  "soundEffectsHint": "Suara saat benar, salah, keping, dan melewati. Awalnya mati.",
+  "settingsSignedInAs": "Masuk sebagai {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Flanel",
+  "themeCosmic": "Kosmik",
+  "themeMinimal": "Minimalis",
+  "levelEasy": "Mudah",
+  "levelIntermediate": "Menengah",
+  "levelAdvanced": "Mahir",
+  "levelHard": "Sulit",
+  "gameInstructions": "Seret keping untuk membuat persamaan yang benar dengan 4 digit.",
+  "gameRemoveHint": "Untuk membuang keping, seret keluar dari ekspresi atau ketuk dua kali.",
+  "gameEqualsHolder": "Seret = ke dalam ekspresi",
+  "gamePreviewEmpty": "Rumusnya muncul di sini saat kamu menyusunnya.",
+  "gameCheck": "Periksa",
+  "gameClear": "Hapus",
+  "gameSkip": "Lewati",
+  "gameNext": "Angka berikutnya",
+  "solvedDialogTitle": "Benar!",
+  "verdictCorrect": "Benar! Kedua sisi bernilai {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Belum: sisi kiri bernilai {left} dan sisi kanan bernilai {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Terpecahkan!",
+  "errMissingEquals": "Letakkan tanda = di ekspresi.",
+  "errMultipleEquals": "Pakai satu tanda = saja.",
+  "errEmptyLeft": "Ada yang kurang di kiri tanda =.",
+  "errEmptyRight": "Ada yang kurang di kanan tanda =.",
+  "errDigitsMismatch": "Keempat digit harus tetap pada urutan aslinya.",
+  "errOperatorNotAllowed": "Operator ini tidak tersedia di level ini.",
+  "errMissingOperator": "Di sini kurang operator. Digit tidak bisa digabung: 2 3 bukan 23.",
+  "errMissingOperand": "Di samping operator ini kurang angka atau ekspresi.",
+  "errUnclosedGroup": "Kelompok ini dibuka tetapi tidak ditutup.",
+  "errUnexpectedCloser": "Penutup ini tidak cocok dengan pembuka mana pun.",
+  "errMisplacedFactorial": "Tanda ! harus tepat setelah angka atau kelompok.",
+  "errDivisionByZero": "Tidak bisa membagi dengan nol.",
+  "errNonIntegerDivision": "Di level ini, pembagian harus menghasilkan bilangan bulat.",
+  "errNegativeSqrt": "Bilangan negatif tidak punya akar kuadrat.",
+  "errInvalidFactorial": "Faktorial hanya ada untuk bilangan bulat tidak negatif.",
+  "errFactorialTooLarge": "Faktorial terlalu besar (maksimum {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Perhitungan ini tidak menghasilkan angka yang sah.",
+  "opPlus": "Penjumlahan",
+  "opMinus": "Pengurangan atau tanda negatif",
+  "opTimes": "Perkalian",
+  "opDivide": "Pembagian",
+  "opPower": "Pangkat",
+  "opSqrt": "Akar kuadrat",
+  "opCbrt": "Akar pangkat tiga",
+  "opFactorial": "Faktorial",
+  "opParenOpen": "Buka kurung",
+  "opParenClose": "Tutup kurung",
+  "opAbsOpen": "Buka nilai mutlak",
+  "opAbsClose": "Tutup nilai mutlak",
+  "opFloorOpen": "Buka pembulatan ke bawah",
+  "opFloorClose": "Tutup pembulatan ke bawah",
+  "opCeilOpen": "Buka pembulatan ke atas",
+  "opCeilClose": "Tutup pembulatan ke atas",
+  "opEquals": "Sama dengan",
+  "loginGuest": "Main tanpa masuk",
+  "loginGuestHint": "Tanpa akun, kemajuanmu hanya tersimpan di perangkat ini.",
+  "accountTitle": "Akun",
+  "accountButton": "Akun",
+  "guestTitle": "Kamu bermain sebagai tamu",
+  "guestPrompt": "Masuk atau buat akun untuk menyimpan angkamu di cloud, masuk peringkat, dan belanja di toko.",
+  "guestSignIn": "Masuk atau buat akun",
+  "shopNeedsAccount": "Masuk dengan akun untuk belanja di toko.",
+  "close": "Tutup",
+  "loginOr": "atau",
+  "signOutError": "Tidak bisa keluar. Coba lagi.",
+  "loginNoAccount": "Belum punya akun?",
+  "loginCreateAccount": "Buat akun",
+  "loginHasAccount": "Sudah punya akun?",
+  "loginSignInInstead": "Masuk"
+}

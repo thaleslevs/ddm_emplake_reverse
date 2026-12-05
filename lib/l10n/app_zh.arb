@@ -1,0 +1,261 @@
+{
+  "@@locale": "zh",
+  "appTitle": "Emplake",
+  "loginSubtitle": "登录后即可保存你已解出的数字。",
+  "registerSubtitle": "创建账号，保存你解出的数字。",
+  "loginTeam": "制作者",
+  "signOut": "退出登录",
+  "loadingSolved": "正在加载你的数字…",
+  "solvedLoadError": "无法加载已解出的数字。新的解答仍会被保存。",
+  "navPlay": "开始",
+  "navHelp": "帮助",
+  "navSettings": "设置",
+  "helpTitle": "玩法",
+  "helpRuleGoal": "按出现顺序使用这个数的 4 个数字，组成一个成立的等式。",
+  "helpRuleDrag": "把运算符拖到数字之前、之间或之后。要移除一个块，把它拖出去或双击它。",
+  "helpRuleEquals": "= 号是一个单独的块：把它放在等式分成两边的位置。",
+  "helpRuleNoJoin": "数字不能连在一起：2 3 不是 23。两个数字之间必须有运算符。",
+  "helpRuleLevels": "难度越高，可用的运算符越少。只有“简单”允许除不尽的除法。",
+  "helpRuleSolved": "每个解出的数字都会保存在你的账号里，在该难度下不会再出现。卡住时可以点“跳过”。",
+  "helpClose": "知道了",
+  "helpRuleScore": "每解出一个数字按难度得分：简单 1、中等 2、进阶 3、困难 5。分数保存在你的账号里。",
+  "helpRuleShop": "在商店里用积分购买小丑服装和答对特效。排行榜计算你获得过的所有积分，包括已经花掉的。",
+  "navScores": "积分",
+  "navShop": "商店",
+  "cancel": "取消",
+  "save": "保存",
+  "earnedLabel": "{points, plural, other{已获得 {points} 分}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{余额：{points} 分}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "积分",
+  "scoresRanking": "总排行榜",
+  "scoresMine": "我的数字",
+  "rankingNickname": "你的昵称：{name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "修改",
+  "rankingNote": "排行榜按每位玩家获得过的全部积分排名；在商店消费不会让任何人掉名次。",
+  "rankingLoadError": "无法加载排行榜。",
+  "rankingEmpty": "还没有人得分。来当第一名吧！",
+  "rankingYou": "你",
+  "rankingPosition": "第 {position} 名",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "你在排行榜上的昵称",
+  "nicknameHint": "1 到 20 个字符",
+  "shopTitle": "商店",
+  "shopSkins": "小丑服装",
+  "shopEffects": "答对特效",
+  "shopEffectsHint": "答对时屏幕上出现的效果。点“试试”看看。",
+  "shopBuy": "{price, plural, =0{免费} other{购买 · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{还差 {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "使用",
+  "shopEquipped": "使用中",
+  "shopTry": "试试",
+  "shopBought": "已购买！现已使用。",
+  "shopNotEnough": "积分不足。",
+  "shopBuyError": "购买未完成，请重试。",
+  "skinClassic": "经典",
+  "skinWizard": "巫师",
+  "skinRobot": "机器人",
+  "skinPirate": "海盗",
+  "skinNinja": "忍者",
+  "skinAstronaut": "宇航员",
+  "skinSkeleton": "骷髅",
+  "effectClowns": "小丑",
+  "effectConfetti": "彩纸",
+  "effectStars": "星星",
+  "effectCoins": "金币雨",
+  "effectFireworks": "烟花",
+  "musicVolume": "音乐音量",
+  "soundVolume": "音效音量",
+  "scoreTitle": "积分",
+  "historySolvedCount": "{count, plural, =0{还没有解出的数字} other{已解出 {count} 个数字}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} 分}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "你还没有解出任何数字。解出的数字会显示在这里。",
+  "historyLoadError": "无法加载历史记录。",
+  "settingsTitle": "设置",
+  "settingsTheme": "主题",
+  "settingsLanguage": "语言",
+  "settingsAccount": "账号",
+  "settingsMode": "外观",
+  "modeSystem": "跟随系统",
+  "modeLight": "浅色",
+  "modeDark": "深色",
+  "settingsAccent": "强调色",
+  "accentTheme": "主题默认",
+  "accentCoral": "珊瑚",
+  "accentSky": "天蓝",
+  "accentMint": "薄荷",
+  "accentViolet": "紫罗兰",
+  "accentRose": "玫瑰",
+  "settingsFont": "文字字体",
+  "settingsTextSize": "文字大小",
+  "sizeSmall": "小",
+  "sizeMedium": "中",
+  "sizeLarge": "大",
+  "sizeExtraLarge": "特大",
+  "settingsPreview": "游戏文字会是这个样子。",
+  "settingsSound": "声音",
+  "soundTurnOn": "打开声音",
+  "soundTurnOff": "关闭声音",
+  "musicTurnOn": "打开音乐",
+  "musicTurnOff": "关闭音乐",
+  "music": "音乐",
+  "musicHint": "由游戏自己演奏的原创配乐。默认关闭。",
+  "themeToLight": "切换到浅色模式",
+  "themeToDark": "切换到深色模式",
+  "soundEffects": "音效",
+  "soundEffectsHint": "答对、出错、放置块和跳过时的声音。默认关闭。",
+  "settingsSignedInAs": "已登录：{email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "绒布",
+  "themeCosmic": "宇宙",
+  "themeMinimal": "极简",
+  "levelEasy": "简单",
+  "levelIntermediate": "中等",
+  "levelAdvanced": "进阶",
+  "levelHard": "困难",
+  "gameInstructions": "拖动块，用这 4 个数字组成一个成立的等式。",
+  "gameRemoveHint": "要移除一个块，把它拖出算式或双击它。",
+  "gameEqualsHolder": "把 = 拖进算式",
+  "gamePreviewEmpty": "你搭建时，公式会显示在这里。",
+  "gameCheck": "检查",
+  "gameClear": "清除",
+  "gameSkip": "跳过",
+  "gameNext": "下一个数字",
+  "solvedDialogTitle": "答对了！",
+  "verdictCorrect": "正确！两边都等于 {value}。",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "还不对：左边等于 {left}，右边等于 {right}。",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "已解出！",
+  "errMissingEquals": "请在算式中放入 = 号。",
+  "errMultipleEquals": "只能用一个 = 号。",
+  "errEmptyLeft": "= 号左边缺少内容。",
+  "errEmptyRight": "= 号右边缺少内容。",
+  "errDigitsMismatch": "四个数字必须保持原来的顺序。",
+  "errOperatorNotAllowed": "这个难度不能用这个运算符。",
+  "errMissingOperator": "这里缺少运算符。数字不能连在一起：2 3 不是 23。",
+  "errMissingOperand": "这个运算符旁边缺少数字或算式。",
+  "errUnclosedGroup": "这个括号打开了但没有关闭。",
+  "errUnexpectedCloser": "这个右括号没有对应的左括号。",
+  "errMisplacedFactorial": "! 必须紧跟在数字或括号后面。",
+  "errDivisionByZero": "不能除以零。",
+  "errNonIntegerDivision": "这个难度下，除法结果必须是整数。",
+  "errNegativeSqrt": "负数没有平方根。",
+  "errInvalidFactorial": "只有非负整数才有阶乘。",
+  "errFactorialTooLarge": "阶乘太大（最大为 {max}!）。",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "这个计算得不到有效的数字。",
+  "opPlus": "加法",
+  "opMinus": "减法或负号",
+  "opTimes": "乘法",
+  "opDivide": "除法",
+  "opPower": "乘方",
+  "opSqrt": "平方根",
+  "opCbrt": "立方根",
+  "opFactorial": "阶乘",
+  "opParenOpen": "左括号",
+  "opParenClose": "右括号",
+  "opAbsOpen": "左绝对值符号",
+  "opAbsClose": "右绝对值符号",
+  "opFloorOpen": "左向下取整符号",
+  "opFloorClose": "右向下取整符号",
+  "opCeilOpen": "左向上取整符号",
+  "opCeilClose": "右向上取整符号",
+  "opEquals": "等号",
+  "loginGuest": "不登录直接玩",
+  "loginGuestHint": "没有账号时，进度只保存在这台设备上。",
+  "accountTitle": "账号",
+  "accountButton": "账号",
+  "guestTitle": "你正在以访客身份游戏",
+  "guestPrompt": "登录或创建账号，即可把数字保存到云端、进入排行榜并在商店购买。",
+  "guestSignIn": "登录或创建账号",
+  "shopNeedsAccount": "请登录账号后再在商店购买。",
+  "close": "关闭",
+  "loginOr": "或",
+  "signOutError": "无法退出登录，请重试。",
+  "loginNoAccount": "还没有账号？",
+  "loginCreateAccount": "创建账号",
+  "loginHasAccount": "已有账号？",
+  "loginSignInInstead": "登录"
+}

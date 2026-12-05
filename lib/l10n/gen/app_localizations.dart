@@ -5,8 +5,29 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_ar.dart';
+import 'app_localizations_bn.dart';
+import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
+import 'app_localizations_es.dart';
+import 'app_localizations_fil.dart';
+import 'app_localizations_fr.dart';
+import 'app_localizations_hi.dart';
+import 'app_localizations_id.dart';
+import 'app_localizations_it.dart';
+import 'app_localizations_ja.dart';
+import 'app_localizations_jv.dart';
+import 'app_localizations_ko.dart';
+import 'app_localizations_ml.dart';
+import 'app_localizations_pa.dart';
+import 'app_localizations_pl.dart';
 import 'app_localizations_pt.dart';
+import 'app_localizations_ru.dart';
+import 'app_localizations_ta.dart';
+import 'app_localizations_tr.dart';
+import 'app_localizations_ur.dart';
+import 'app_localizations_vi.dart';
+import 'app_localizations_zh.dart';
 
 // ignore_for_file: type=lint
 
@@ -94,8 +115,29 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('ar'),
+    Locale('bn'),
+    Locale('de'),
     Locale('en'),
+    Locale('es'),
+    Locale('fil'),
+    Locale('fr'),
+    Locale('hi'),
+    Locale('id'),
+    Locale('it'),
+    Locale('ja'),
+    Locale('jv'),
+    Locale('ko'),
+    Locale('ml'),
+    Locale('pa'),
+    Locale('pl'),
     Locale('pt'),
+    Locale('ru'),
+    Locale('ta'),
+    Locale('tr'),
+    Locale('ur'),
+    Locale('vi'),
+    Locale('zh'),
   ];
 
   /// No description provided for @appTitle.
@@ -122,18 +164,6 @@ abstract class AppLocalizations {
   /// **'Desenvolvido por'**
   String get loginTeam;
 
-  /// No description provided for @languagePortuguese.
-  ///
-  /// In pt, this message translates to:
-  /// **'Português'**
-  String get languagePortuguese;
-
-  /// No description provided for @languageEnglish.
-  ///
-  /// In pt, this message translates to:
-  /// **'English'**
-  String get languageEnglish;
-
   /// No description provided for @signOut.
   ///
   /// In pt, this message translates to:
@@ -157,12 +187,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Jogar'**
   String get navPlay;
-
-  /// No description provided for @navHistory.
-  ///
-  /// In pt, this message translates to:
-  /// **'Histórico'**
-  String get navHistory;
 
   /// No description provided for @navHelp.
   ///
@@ -506,12 +530,6 @@ abstract class AppLocalizations {
   /// **'Pontos'**
   String get scoreTitle;
 
-  /// No description provided for @scoreLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'{score, plural, =0{0 pontos} =1{1 ponto} other{{score} pontos}}'**
-  String scoreLabel(int score);
-
   /// No description provided for @historySolvedCount.
   ///
   /// In pt, this message translates to:
@@ -523,12 +541,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{points, plural, =0{+0 pontos} =1{+1 ponto} other{+{points} pontos}}'**
   String pointsGained(int points);
-
-  /// No description provided for @historyTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Histórico'**
-  String get historyTitle;
 
   /// No description provided for @historyEmpty.
   ///
@@ -746,12 +758,6 @@ abstract class AppLocalizations {
   /// **'Conectado como {email}'**
   String settingsSignedInAs(String email);
 
-  /// No description provided for @themeTooltip.
-  ///
-  /// In pt, this message translates to:
-  /// **'Trocar tema (atual: {name})'**
-  String themeTooltip(String name);
-
   /// No description provided for @themeFelt.
   ///
   /// In pt, this message translates to:
@@ -847,12 +853,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Acertou!'**
   String get solvedDialogTitle;
-
-  /// No description provided for @gameNumberLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'Número {number}'**
-  String gameNumberLabel(String number);
 
   /// No description provided for @verdictCorrect.
   ///
@@ -1165,6 +1165,138 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Entrar'**
   String get loginSignInInstead;
+
+  /// No description provided for @fuiSignIn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar'**
+  String get fuiSignIn;
+
+  /// No description provided for @fuiRegister.
+  ///
+  /// In pt, this message translates to:
+  /// **'Criar conta'**
+  String get fuiRegister;
+
+  /// No description provided for @fuiEmail.
+  ///
+  /// In pt, this message translates to:
+  /// **'E-mail'**
+  String get fuiEmail;
+
+  /// No description provided for @fuiPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'Senha'**
+  String get fuiPassword;
+
+  /// No description provided for @fuiConfirmPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'Confirme a senha'**
+  String get fuiConfirmPassword;
+
+  /// No description provided for @fuiForgotPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esqueceu a senha?'**
+  String get fuiForgotPassword;
+
+  /// No description provided for @fuiForgotPasswordTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esqueceu a senha'**
+  String get fuiForgotPasswordTitle;
+
+  /// No description provided for @fuiForgotPasswordHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Informe seu e-mail e enviaremos um link para redefinir a senha.'**
+  String get fuiForgotPasswordHint;
+
+  /// No description provided for @fuiResetPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'Redefinir senha'**
+  String get fuiResetPassword;
+
+  /// No description provided for @fuiGoBack.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar'**
+  String get fuiGoBack;
+
+  /// No description provided for @fuiResetEmailSent.
+  ///
+  /// In pt, this message translates to:
+  /// **'Enviamos um e-mail com o link para redefinir a senha. Confira sua caixa de entrada.'**
+  String get fuiResetEmailSent;
+
+  /// No description provided for @fuiSignInWithGoogle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar com o Google'**
+  String get fuiSignInWithGoogle;
+
+  /// No description provided for @fuiEmailRequired.
+  ///
+  /// In pt, this message translates to:
+  /// **'Informe o e-mail'**
+  String get fuiEmailRequired;
+
+  /// No description provided for @fuiEmailInvalid.
+  ///
+  /// In pt, this message translates to:
+  /// **'Este não é um e-mail válido'**
+  String get fuiEmailInvalid;
+
+  /// No description provided for @fuiPasswordRequired.
+  ///
+  /// In pt, this message translates to:
+  /// **'Informe a senha'**
+  String get fuiPasswordRequired;
+
+  /// No description provided for @fuiConfirmPasswordRequired.
+  ///
+  /// In pt, this message translates to:
+  /// **'Confirme a senha'**
+  String get fuiConfirmPasswordRequired;
+
+  /// No description provided for @fuiPasswordsDontMatch.
+  ///
+  /// In pt, this message translates to:
+  /// **'As senhas não são iguais'**
+  String get fuiPasswordsDontMatch;
+
+  /// No description provided for @fuiWrongPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'Senha errada ou conta sem senha'**
+  String get fuiWrongPassword;
+
+  /// No description provided for @fuiUserNotFound.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não existe conta com este e-mail'**
+  String get fuiUserNotFound;
+
+  /// No description provided for @fuiEmailTaken.
+  ///
+  /// In pt, this message translates to:
+  /// **'Já existe uma conta com este e-mail'**
+  String get fuiEmailTaken;
+
+  /// No description provided for @fuiWeakPassword.
+  ///
+  /// In pt, this message translates to:
+  /// **'A senha precisa ter pelo menos 6 caracteres'**
+  String get fuiWeakPassword;
+
+  /// No description provided for @fuiUnknownError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Algo deu errado. Tente de novo.'**
+  String get fuiUnknownError;
 }
 
 class _AppLocalizationsDelegate
@@ -1177,8 +1309,31 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['en', 'pt'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+    'ar',
+    'bn',
+    'de',
+    'en',
+    'es',
+    'fil',
+    'fr',
+    'hi',
+    'id',
+    'it',
+    'ja',
+    'jv',
+    'ko',
+    'ml',
+    'pa',
+    'pl',
+    'pt',
+    'ru',
+    'ta',
+    'tr',
+    'ur',
+    'vi',
+    'zh',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1187,10 +1342,52 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
+    case 'bn':
+      return AppLocalizationsBn();
+    case 'de':
+      return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
+    case 'es':
+      return AppLocalizationsEs();
+    case 'fil':
+      return AppLocalizationsFil();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'hi':
+      return AppLocalizationsHi();
+    case 'id':
+      return AppLocalizationsId();
+    case 'it':
+      return AppLocalizationsIt();
+    case 'ja':
+      return AppLocalizationsJa();
+    case 'jv':
+      return AppLocalizationsJv();
+    case 'ko':
+      return AppLocalizationsKo();
+    case 'ml':
+      return AppLocalizationsMl();
+    case 'pa':
+      return AppLocalizationsPa();
+    case 'pl':
+      return AppLocalizationsPl();
     case 'pt':
       return AppLocalizationsPt();
+    case 'ru':
+      return AppLocalizationsRu();
+    case 'ta':
+      return AppLocalizationsTa();
+    case 'tr':
+      return AppLocalizationsTr();
+    case 'ur':
+      return AppLocalizationsUr();
+    case 'vi':
+      return AppLocalizationsVi();
+    case 'zh':
+      return AppLocalizationsZh();
   }
 
   throw FlutterError(

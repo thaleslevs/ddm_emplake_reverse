@@ -1,5 +1,6 @@
 import 'package:intl/intl.dart';
 
+import '../../../core/l10n/app_languages.dart';
 import '../../../core/theme/game_palette.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../domain/errors.dart';
@@ -63,7 +64,7 @@ extension GameTexts on AppLocalizations {
   };
 
   String formatValue(double value) {
-    final format = NumberFormat.decimalPattern(localeName)..maximumFractionDigits = 4;
+    final format = NumberFormat.decimalPattern(intlNumberLocale(localeName))..maximumFractionDigits = 4;
     return format.format(Evaluator.snap(value));
   }
 }

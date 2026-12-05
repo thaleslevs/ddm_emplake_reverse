@@ -146,7 +146,7 @@ class SettingsPage extends ConsumerWidget {
         ),
         _Section(
           title: l10n.settingsLanguage,
-          child: const Align(alignment: Alignment.centerLeft, child: LanguageSelector()),
+          child: const LanguageGrid(),
         ),
         _Section(
           title: l10n.settingsAccount,

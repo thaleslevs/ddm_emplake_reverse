@@ -1,7 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart' hide EmailAuthProvider;
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_ui_auth/firebase_ui_auth.dart';
-import 'package:firebase_ui_localizations/firebase_ui_localizations.dart';
 import 'package:firebase_ui_oauth_google/firebase_ui_oauth_google.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -10,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app/router.dart';
 import 'core/audio/music.dart';
 import 'core/config.dart';
+import 'core/l10n/app_languages.dart';
 import 'core/l10n/locale_controller.dart';
 import 'core/settings/app_settings.dart';
 import 'core/theme/app_theme.dart';
@@ -65,11 +65,8 @@ class EmplakeApp extends ConsumerWidget {
         );
       },
       locale: ref.watch(localeProvider),
-      localizationsDelegates: [
-        ...AppLocalizations.localizationsDelegates,
-        // Traduz as telas do firebase_ui_auth (login, cadastro, erros).
-        FirebaseUILocalizations.delegate,
-      ],
+      // Inclui os textos do firebase_ui_auth e os idiomas que o Flutter não traz.
+      localizationsDelegates: appLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       routerConfig: ref.watch(routerProvider),
     );

@@ -1,0 +1,261 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Войди, чтобы сохранять решённые числа.",
+  "registerSubtitle": "Создай аккаунт, чтобы сохранять числа, которые решишь.",
+  "loginTeam": "Авторы",
+  "signOut": "Выйти",
+  "loadingSolved": "Загружаем твои числа…",
+  "solvedLoadError": "Не удалось загрузить решённые числа. Новые решения всё равно сохранятся.",
+  "navPlay": "Играть",
+  "navHelp": "Помощь",
+  "navSettings": "Настройки",
+  "helpTitle": "Как играть",
+  "helpRuleGoal": "Составь верное равенство из 4 цифр числа в том порядке, в котором они стоят.",
+  "helpRuleDrag": "Перетаскивай операторы перед цифрами, между ними или после них. Чтобы убрать фишку, вытащи её наружу или дважды коснись её.",
+  "helpRuleEquals": "Знак = — одна фишка: поставь её туда, где равенство делится на две части.",
+  "helpRuleNoJoin": "Цифры не склеиваются: 2 3 — это не 23. Между двумя цифрами всегда должен быть оператор.",
+  "helpRuleLevels": "Чем сложнее уровень, тем меньше операторов. Только на Лёгком можно делить с остатком.",
+  "helpRuleSolved": "Каждое решённое число сохраняется в аккаунте и больше не выпадает на этом уровне. Если застрял, нажми «Пропустить».",
+  "helpClose": "Понятно",
+  "helpRuleScore": "Каждое решённое число приносит очки по уровню: Лёгкий 1, Средний 2, Продвинутый 3 и Сложный 5. Счёт сохраняется в аккаунте.",
+  "helpRuleShop": "Трать очки в Магазине на костюмы клоунов и эффекты победы. Рейтинг учитывает все заработанные очки, даже потраченные.",
+  "navScores": "Очки",
+  "navShop": "Магазин",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "earnedLabel": "{points, plural, one{Заработано {points} очко} few{Заработано {points} очка} many{Заработано {points} очков} other{Заработано {points} очка}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, one{Баланс: {points} очко} few{Баланс: {points} очка} many{Баланс: {points} очков} other{Баланс: {points} очка}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Очки",
+  "scoresRanking": "Общий рейтинг",
+  "scoresMine": "Мои числа",
+  "rankingNickname": "Твой ник: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Изменить",
+  "rankingNote": "Рейтинг учитывает все очки, которые игрок когда-либо заработал; покупки в магазине ни у кого не отнимают место.",
+  "rankingLoadError": "Не удалось загрузить рейтинг.",
+  "rankingEmpty": "Пока никто не набрал очков. Будь первым!",
+  "rankingYou": "ты",
+  "rankingPosition": "{position}-е",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Твой ник в рейтинге",
+  "nicknameHint": "От 1 до 20 символов",
+  "shopTitle": "Магазин",
+  "shopSkins": "Костюмы клоунов",
+  "shopEffects": "Эффект победы",
+  "shopEffectsHint": "Что появляется на экране, когда ты решаешь число. Нажми «Попробовать», чтобы увидеть.",
+  "shopBuy": "{price, plural, =0{Бесплатно} other{Купить · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{Не хватает {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Надеть",
+  "shopEquipped": "Используется",
+  "shopTry": "Попробовать",
+  "shopBought": "Куплено! Уже используется.",
+  "shopNotEnough": "Недостаточно очков.",
+  "shopBuyError": "Не удалось завершить покупку. Попробуй ещё раз.",
+  "skinClassic": "Классика",
+  "skinWizard": "Волшебник",
+  "skinRobot": "Робот",
+  "skinPirate": "Пират",
+  "skinNinja": "Ниндзя",
+  "skinAstronaut": "Космонавт",
+  "skinSkeleton": "Скелет",
+  "effectClowns": "Клоуны",
+  "effectConfetti": "Конфетти",
+  "effectStars": "Звёзды",
+  "effectCoins": "Дождь из монет",
+  "effectFireworks": "Фейерверк",
+  "musicVolume": "Громкость музыки",
+  "soundVolume": "Громкость эффектов",
+  "scoreTitle": "Очки",
+  "historySolvedCount": "{count, plural, =0{Пока нет решённых чисел} one{Решено {count} число} few{Решено {count} числа} many{Решено {count} чисел} other{Решено {count} числа}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, one{+{points} очко} few{+{points} очка} many{+{points} очков} other{+{points} очка}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Ты ещё не решил ни одного числа. Здесь появятся твои решения.",
+  "historyLoadError": "Не удалось загрузить историю.",
+  "settingsTitle": "Настройки",
+  "settingsTheme": "Тема",
+  "settingsLanguage": "Язык",
+  "settingsAccount": "Аккаунт",
+  "settingsMode": "Оформление",
+  "modeSystem": "Как в системе",
+  "modeLight": "Светлое",
+  "modeDark": "Тёмное",
+  "settingsAccent": "Акцентный цвет",
+  "accentTheme": "Из темы",
+  "accentCoral": "Коралловый",
+  "accentSky": "Небесный",
+  "accentMint": "Мятный",
+  "accentViolet": "Фиолетовый",
+  "accentRose": "Розовый",
+  "settingsFont": "Шрифт текста",
+  "settingsTextSize": "Размер текста",
+  "sizeSmall": "Маленький",
+  "sizeMedium": "Средний",
+  "sizeLarge": "Большой",
+  "sizeExtraLarge": "Очень большой",
+  "settingsPreview": "Так выглядит текст игры.",
+  "settingsSound": "Звук",
+  "soundTurnOn": "Включить звук",
+  "soundTurnOff": "Выключить звук",
+  "musicTurnOn": "Включить музыку",
+  "musicTurnOff": "Выключить музыку",
+  "music": "Музыка",
+  "musicHint": "Оригинальный саундтрек, который играет сама игра. По умолчанию выключен.",
+  "themeToLight": "Перейти на светлую тему",
+  "themeToDark": "Перейти на тёмную тему",
+  "soundEffects": "Звуковые эффекты",
+  "soundEffectsHint": "Звуки решения, ошибки, фишек и пропуска. По умолчанию выключены.",
+  "settingsSignedInAs": "Вход выполнен: {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Сукно",
+  "themeCosmic": "Космос",
+  "themeMinimal": "Минимализм",
+  "levelEasy": "Лёгкий",
+  "levelIntermediate": "Средний",
+  "levelAdvanced": "Продвинутый",
+  "levelHard": "Сложный",
+  "gameInstructions": "Перетаскивай фишки, чтобы составить верное равенство из 4 цифр.",
+  "gameRemoveHint": "Чтобы убрать фишку, вытащи её из выражения или дважды коснись её.",
+  "gameEqualsHolder": "Перетащи = в выражение",
+  "gamePreviewEmpty": "Здесь появится формула, пока ты её собираешь.",
+  "gameCheck": "Проверить",
+  "gameClear": "Очистить",
+  "gameSkip": "Пропустить",
+  "gameNext": "Следующее число",
+  "solvedDialogTitle": "Верно!",
+  "verdictCorrect": "Правильно! Обе части равны {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Пока нет: левая часть равна {left}, а правая — {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Решено!",
+  "errMissingEquals": "Поставь знак = в выражение.",
+  "errMultipleEquals": "Используй только один знак =.",
+  "errEmptyLeft": "Слева от = чего-то не хватает.",
+  "errEmptyRight": "Справа от = чего-то не хватает.",
+  "errDigitsMismatch": "Четыре цифры должны остаться в исходном порядке.",
+  "errOperatorNotAllowed": "Этот оператор недоступен на этом уровне.",
+  "errMissingOperator": "Здесь не хватает оператора. Цифры не склеиваются: 2 3 — это не 23.",
+  "errMissingOperand": "Рядом с этим оператором не хватает числа или выражения.",
+  "errUnclosedGroup": "Эта группа открыта, но не закрыта.",
+  "errUnexpectedCloser": "Эта закрывающая фишка не подходит ни к одной открывающей.",
+  "errMisplacedFactorial": "Знак ! должен стоять сразу после числа или группы.",
+  "errDivisionByZero": "На ноль делить нельзя.",
+  "errNonIntegerDivision": "На этом уровне деление должно давать целое число.",
+  "errNegativeSqrt": "У отрицательных чисел нет квадратного корня.",
+  "errInvalidFactorial": "Факториал существует только для неотрицательных целых чисел.",
+  "errFactorialTooLarge": "Слишком большой факториал (максимум {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Это вычисление не даёт допустимого числа.",
+  "opPlus": "Сложение",
+  "opMinus": "Вычитание или знак минус",
+  "opTimes": "Умножение",
+  "opDivide": "Деление",
+  "opPower": "Степень",
+  "opSqrt": "Квадратный корень",
+  "opCbrt": "Кубический корень",
+  "opFactorial": "Факториал",
+  "opParenOpen": "Открыть скобку",
+  "opParenClose": "Закрыть скобку",
+  "opAbsOpen": "Открыть модуль",
+  "opAbsClose": "Закрыть модуль",
+  "opFloorOpen": "Открыть округление вниз",
+  "opFloorClose": "Закрыть округление вниз",
+  "opCeilOpen": "Открыть округление вверх",
+  "opCeilClose": "Закрыть округление вверх",
+  "opEquals": "Равно",
+  "loginGuest": "Играть без входа",
+  "loginGuestHint": "Без аккаунта прогресс хранится только на этом устройстве.",
+  "accountTitle": "Аккаунт",
+  "accountButton": "Аккаунт",
+  "guestTitle": "Ты играешь как гость",
+  "guestPrompt": "Войди или создай аккаунт, чтобы хранить числа в облаке, попасть в рейтинг и покупать в магазине.",
+  "guestSignIn": "Войти или создать аккаунт",
+  "shopNeedsAccount": "Войди в аккаунт, чтобы покупать в магазине.",
+  "close": "Закрыть",
+  "loginOr": "или",
+  "signOutError": "Не удалось выйти. Попробуй ещё раз.",
+  "loginNoAccount": "Нет аккаунта?",
+  "loginCreateAccount": "Создать аккаунт",
+  "loginHasAccount": "Уже есть аккаунт?",
+  "loginSignInInstead": "Войти"
+}

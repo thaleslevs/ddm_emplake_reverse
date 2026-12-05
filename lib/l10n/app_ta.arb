@@ -1,0 +1,283 @@
+{
+  "@@locale": "ta",
+  "appTitle": "Emplake",
+  "loginSubtitle": "நீங்கள் தீர்த்த எண்களைச் சேமிக்க உள்நுழையுங்கள்.",
+  "registerSubtitle": "நீங்கள் தீர்க்கும் எண்களைச் சேமிக்க ஒரு கணக்கை உருவாக்குங்கள்.",
+  "loginTeam": "உருவாக்கியவர்கள்",
+  "signOut": "வெளியேறு",
+  "loadingSolved": "உங்கள் எண்கள் ஏற்றப்படுகின்றன…",
+  "solvedLoadError": "தீர்த்த எண்களை ஏற்ற முடியவில்லை. புதிய தீர்வுகள் தொடர்ந்து சேமிக்கப்படும்.",
+  "navPlay": "விளையாடு",
+  "navHelp": "உதவி",
+  "navSettings": "அமைப்புகள்",
+  "helpTitle": "எப்படி விளையாடுவது",
+  "helpRuleGoal": "எண்ணின் 4 இலக்கங்களையும் அவை வரும் வரிசையிலேயே பயன்படுத்தி ஒரு சரியான சமன்பாட்டை அமையுங்கள்.",
+  "helpRuleDrag": "செயலிகளை இலக்கங்களுக்கு முன், நடுவில் அல்லது பின் இழுத்து வையுங்கள். ஒரு துண்டை நீக்க, அதை வெளியே இழுக்கவும் அல்லது இருமுறை தட்டவும்.",
+  "helpRuleEquals": "= குறி ஒரே ஒரு துண்டு: சமன்பாடு இரண்டாகப் பிரியும் இடத்தில் வையுங்கள்.",
+  "helpRuleNoJoin": "இலக்கங்கள் ஒட்டாது: 2 3 என்பது 23 அல்ல. இரண்டு இலக்கங்களுக்கு நடுவில் எப்போதும் ஒரு செயலி இருக்க வேண்டும்.",
+  "helpRuleLevels": "நிலை கடினமாக ஆக, செயலிகள் குறையும். முழு எண் வராத வகுத்தலை எளிது நிலை மட்டுமே ஏற்கும்.",
+  "helpRuleSolved": "நீங்கள் தீர்க்கும் ஒவ்வொரு எண்ணும் உங்கள் கணக்கில் சேமிக்கப்பட்டு அந்த நிலையில் மீண்டும் வராது. சிக்கிக்கொண்டால் தவிர் அழுத்துங்கள்.",
+  "helpClose": "புரிந்தது",
+  "helpRuleScore": "தீர்த்த ஒவ்வொரு எண்ணுக்கும் நிலைக்கேற்ப புள்ளிகள்: எளிது 1, நடுத்தரம் 2, மேம்பட்டது 3, கடினம் 5. உங்கள் மதிப்பெண் கணக்கில் சேமிக்கப்படும்.",
+  "helpRuleShop": "கடையில் புள்ளிகளைச் செலவழித்து கோமாளி உடைகளும் வெற்றி விளைவுகளும் வாங்குங்கள். தரவரிசை நீங்கள் பெற்ற எல்லாப் புள்ளிகளையும் எண்ணும், செலவழித்தவை உட்பட.",
+  "navScores": "மதிப்பெண்",
+  "navShop": "கடை",
+  "cancel": "ரத்துசெய்",
+  "save": "சேமி",
+  "earnedLabel": "{points, plural, other{{points} புள்ளிகள் பெறப்பட்டன}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{இருப்பு: {points} புள்ளிகள்}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "மதிப்பெண்",
+  "scoresRanking": "பொதுத் தரவரிசை",
+  "scoresMine": "என் எண்கள்",
+  "rankingNickname": "உங்கள் புனைப்பெயர்: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "மாற்று",
+  "rankingNote": "ஒவ்வொரு வீரரும் பெற்ற எல்லாப் புள்ளிகளையும் வைத்தே தரவரிசை; கடையில் செலவழிப்பதால் யாருடைய இடமும் குறையாது.",
+  "rankingLoadError": "தரவரிசையை ஏற்ற முடியவில்லை.",
+  "rankingEmpty": "இன்னும் யாரும் புள்ளி பெறவில்லை. நீங்களே முதலாவதாக இருங்கள்!",
+  "rankingYou": "நீங்கள்",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "தரவரிசையில் உங்கள் புனைப்பெயர்",
+  "nicknameHint": "1 முதல் 20 எழுத்துகள்",
+  "shopTitle": "கடை",
+  "shopSkins": "கோமாளி உடைகள்",
+  "shopEffects": "வெற்றி விளைவு",
+  "shopEffectsHint": "எண்ணைத் தீர்க்கும்போது திரையில் தோன்றுவது. பார்க்க முயற்சி என்பதைத் தட்டுங்கள்.",
+  "shopBuy": "{price, plural, =0{இலவசம்} other{வாங்கு · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{இன்னும் {points} தேவை}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "பயன்படுத்து",
+  "shopEquipped": "பயன்பாட்டில்",
+  "shopTry": "முயற்சி",
+  "shopBought": "வாங்கப்பட்டது! இப்போது பயன்பாட்டில் உள்ளது.",
+  "shopNotEnough": "போதுமான புள்ளிகள் இல்லை.",
+  "shopBuyError": "வாங்குதலை முடிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.",
+  "skinClassic": "பாரம்பரியம்",
+  "skinWizard": "மந்திரவாதி",
+  "skinRobot": "ரோபோ",
+  "skinPirate": "கடற்கொள்ளையர்",
+  "skinNinja": "நிஞ்சா",
+  "skinAstronaut": "விண்வெளி வீரர்",
+  "skinSkeleton": "எலும்புக்கூடு",
+  "effectClowns": "கோமாளிகள்",
+  "effectConfetti": "வண்ணக் காகிதம்",
+  "effectStars": "நட்சத்திரங்கள்",
+  "effectCoins": "நாணய மழை",
+  "effectFireworks": "வாணவேடிக்கை",
+  "musicVolume": "இசை ஒலியளவு",
+  "soundVolume": "விளைவு ஒலியளவு",
+  "scoreTitle": "புள்ளிகள்",
+  "historySolvedCount": "{count, plural, =0{இன்னும் எந்த எண்ணும் தீர்க்கப்படவில்லை} other{{count} எண்கள் தீர்க்கப்பட்டன}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} புள்ளிகள்}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "நீங்கள் இன்னும் எந்த எண்ணையும் தீர்க்கவில்லை. உங்கள் தீர்வுகள் இங்கே தோன்றும்.",
+  "historyLoadError": "வரலாற்றை ஏற்ற முடியவில்லை.",
+  "settingsTitle": "அமைப்புகள்",
+  "settingsTheme": "தீம்",
+  "settingsLanguage": "மொழி",
+  "settingsAccount": "கணக்கு",
+  "settingsMode": "தோற்றம்",
+  "modeSystem": "சிஸ்டம்",
+  "modeLight": "வெளிர்",
+  "modeDark": "இருள்",
+  "settingsAccent": "முதன்மை நிறம்",
+  "accentTheme": "தீமின் நிறம்",
+  "accentCoral": "பவளம்",
+  "accentSky": "வானம்",
+  "accentMint": "புதினா",
+  "accentViolet": "ஊதா",
+  "accentRose": "ரோஜா",
+  "settingsFont": "எழுத்துரு",
+  "settingsTextSize": "எழுத்தின் அளவு",
+  "sizeSmall": "சிறியது",
+  "sizeMedium": "நடுத்தரம்",
+  "sizeLarge": "பெரியது",
+  "sizeExtraLarge": "மிகப் பெரியது",
+  "settingsPreview": "விளையாட்டின் எழுத்து இப்படித் தோன்றும்.",
+  "settingsSound": "ஒலி",
+  "soundTurnOn": "ஒலியை இயக்கு",
+  "soundTurnOff": "ஒலியை அணை",
+  "musicTurnOn": "இசையை இயக்கு",
+  "musicTurnOff": "இசையை அணை",
+  "music": "இசை",
+  "musicHint": "விளையாட்டே வாசிக்கும் சொந்த இசை. தொடக்கத்தில் அணைந்திருக்கும்.",
+  "themeToLight": "வெளிர் பயன்முறைக்கு மாறு",
+  "themeToDark": "இருள் பயன்முறைக்கு மாறு",
+  "soundEffects": "ஒலி விளைவுகள்",
+  "soundEffectsHint": "சரி, தவறு, துண்டுகள், தவிர்த்தல் ஒலிகள். தொடக்கத்தில் அணைந்திருக்கும்.",
+  "settingsSignedInAs": "{email} ஆக உள்நுழைந்துள்ளீர்கள்",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "ஃபெல்ட்",
+  "themeCosmic": "அண்டம்",
+  "themeMinimal": "எளிமை",
+  "levelEasy": "எளிது",
+  "levelIntermediate": "நடுத்தரம்",
+  "levelAdvanced": "மேம்பட்டது",
+  "levelHard": "கடினம்",
+  "gameInstructions": "4 இலக்கங்களால் சரியான சமன்பாட்டை அமைக்க துண்டுகளை இழுங்கள்.",
+  "gameRemoveHint": "ஒரு துண்டை நீக்க, அதைக் கோவைக்கு வெளியே இழுக்கவும் அல்லது இருமுறை தட்டவும்.",
+  "gameEqualsHolder": "= குறியைக் கோவைக்குள் இழுங்கள்",
+  "gamePreviewEmpty": "நீங்கள் அமைக்கும்போது சூத்திரம் இங்கே தோன்றும்.",
+  "gameCheck": "சரிபார்",
+  "gameClear": "அழி",
+  "gameSkip": "தவிர்",
+  "gameNext": "அடுத்த எண்",
+  "solvedDialogTitle": "சரி!",
+  "verdictCorrect": "சரி! இரு பக்கமும் {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "இன்னும் இல்லை: இடப்பக்கம் {left}, வலப்பக்கம் {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "தீர்ந்தது!",
+  "errMissingEquals": "கோவையில் = குறியை வையுங்கள்.",
+  "errMultipleEquals": "ஒரே ஒரு = குறியைப் பயன்படுத்துங்கள்.",
+  "errEmptyLeft": "= இன் இடப்பக்கம் ஏதோ குறைகிறது.",
+  "errEmptyRight": "= இன் வலப்பக்கம் ஏதோ குறைகிறது.",
+  "errDigitsMismatch": "நான்கு இலக்கங்களும் அவற்றின் அசல் வரிசையிலேயே இருக்க வேண்டும்.",
+  "errOperatorNotAllowed": "இந்த நிலையில் இந்தச் செயலி கிடைக்காது.",
+  "errMissingOperator": "இங்கே ஒரு செயலி குறைகிறது. இலக்கங்கள் ஒட்டாது: 2 3 என்பது 23 அல்ல.",
+  "errMissingOperand": "இந்தச் செயலியின் அருகே ஒரு எண் அல்லது கோவை குறைகிறது.",
+  "errUnclosedGroup": "இந்தக் குழு திறக்கப்பட்டது, ஆனால் மூடப்படவில்லை.",
+  "errUnexpectedCloser": "இந்த மூடல் எந்தத் திறப்புடனும் பொருந்தவில்லை.",
+  "errMisplacedFactorial": "! குறி ஒரு எண் அல்லது குழுவுக்கு உடனே பின் வர வேண்டும்.",
+  "errDivisionByZero": "பூஜ்ஜியத்தால் வகுக்க முடியாது.",
+  "errNonIntegerDivision": "இந்த நிலையில் வகுத்தலின் விடை முழு எண்ணாக இருக்க வேண்டும்.",
+  "errNegativeSqrt": "எதிர்ம எண்களுக்கு வர்க்கமூலம் இல்லை.",
+  "errInvalidFactorial": "காரணீயம் எதிர்மம் அல்லாத முழு எண்களுக்கு மட்டுமே உண்டு.",
+  "errFactorialTooLarge": "காரணீயம் மிகப் பெரியது (அதிகபட்சம் {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "இந்தக் கணக்கு சரியான எண்ணைத் தராது.",
+  "opPlus": "கூட்டல்",
+  "opMinus": "கழித்தல் அல்லது எதிர்மக் குறி",
+  "opTimes": "பெருக்கல்",
+  "opDivide": "வகுத்தல்",
+  "opPower": "அடுக்கு",
+  "opSqrt": "வர்க்கமூலம்",
+  "opCbrt": "கனமூலம்",
+  "opFactorial": "காரணீயம்",
+  "opParenOpen": "அடைப்பைத் திற",
+  "opParenClose": "அடைப்பை மூடு",
+  "opAbsOpen": "தனி மதிப்பைத் திற",
+  "opAbsClose": "தனி மதிப்பை மூடு",
+  "opFloorOpen": "கீழ்நோக்கி முழுமையாக்கலைத் திற",
+  "opFloorClose": "கீழ்நோக்கி முழுமையாக்கலை மூடு",
+  "opCeilOpen": "மேல்நோக்கி முழுமையாக்கலைத் திற",
+  "opCeilClose": "மேல்நோக்கி முழுமையாக்கலை மூடு",
+  "opEquals": "சமம்",
+  "loginGuest": "உள்நுழையாமல் விளையாடு",
+  "loginGuestHint": "கணக்கு இல்லாமல், உங்கள் முன்னேற்றம் இந்தச் சாதனத்தில் மட்டுமே இருக்கும்.",
+  "accountTitle": "கணக்கு",
+  "accountButton": "கணக்கு",
+  "guestTitle": "நீங்கள் விருந்தினராக விளையாடுகிறீர்கள்",
+  "guestPrompt": "உங்கள் எண்களை மேகக்கணியில் சேமிக்க, தரவரிசையில் சேர, கடையில் வாங்க உள்நுழையுங்கள் அல்லது கணக்கை உருவாக்குங்கள்.",
+  "guestSignIn": "உள்நுழை அல்லது கணக்கை உருவாக்கு",
+  "shopNeedsAccount": "கடையில் வாங்க ஒரு கணக்கில் உள்நுழையுங்கள்.",
+  "close": "மூடு",
+  "loginOr": "அல்லது",
+  "signOutError": "வெளியேற முடியவில்லை. மீண்டும் முயலுங்கள்.",
+  "loginNoAccount": "கணக்கு இல்லையா?",
+  "loginCreateAccount": "கணக்கை உருவாக்கு",
+  "loginHasAccount": "ஏற்கெனவே கணக்கு உள்ளதா?",
+  "loginSignInInstead": "உள்நுழை",
+  "fuiSignIn": "உள்நுழை",
+  "fuiRegister": "கணக்கை உருவாக்கு",
+  "fuiEmail": "மின்னஞ்சல்",
+  "fuiPassword": "கடவுச்சொல்",
+  "fuiConfirmPassword": "கடவுச்சொல்லை உறுதிசெய்",
+  "fuiForgotPassword": "கடவுச்சொல் மறந்துவிட்டதா?",
+  "fuiForgotPasswordTitle": "கடவுச்சொல் மறந்துவிட்டது",
+  "fuiForgotPasswordHint": "உங்கள் மின்னஞ்சலை உள்ளிடுங்கள்; கடவுச்சொல்லை மீட்டமைக்க ஒரு இணைப்பை அனுப்புவோம்.",
+  "fuiResetPassword": "கடவுச்சொல்லை மீட்டமை",
+  "fuiGoBack": "திரும்பு",
+  "fuiResetEmailSent": "கடவுச்சொல்லை மீட்டமைக்கும் இணைப்புடன் மின்னஞ்சல் அனுப்பியுள்ளோம். உங்கள் இன்பாக்ஸைப் பாருங்கள்.",
+  "fuiSignInWithGoogle": "Google மூலம் உள்நுழை",
+  "fuiEmailRequired": "மின்னஞ்சல் தேவை",
+  "fuiEmailInvalid": "இது சரியான மின்னஞ்சல் அல்ல",
+  "fuiPasswordRequired": "கடவுச்சொல் தேவை",
+  "fuiConfirmPasswordRequired": "கடவுச்சொல்லை உறுதிசெய்யுங்கள்",
+  "fuiPasswordsDontMatch": "கடவுச்சொற்கள் பொருந்தவில்லை",
+  "fuiWrongPassword": "தவறான கடவுச்சொல், அல்லது கணக்கில் கடவுச்சொல் இல்லை",
+  "fuiUserNotFound": "இந்த மின்னஞ்சலில் கணக்கு இல்லை",
+  "fuiEmailTaken": "இந்த மின்னஞ்சலில் ஏற்கெனவே ஒரு கணக்கு உள்ளது",
+  "fuiWeakPassword": "கடவுச்சொல்லில் குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்",
+  "fuiUnknownError": "ஏதோ தவறு நடந்தது. மீண்டும் முயலுங்கள்."
+}

@@ -1,0 +1,261 @@
+{
+  "@@locale": "pl",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Zaloguj się, aby zapisywać rozwiązane liczby.",
+  "registerSubtitle": "Załóż konto, aby zapisywać liczby, które rozwiążesz.",
+  "loginTeam": "Autorzy",
+  "signOut": "Wyloguj się",
+  "loadingSolved": "Wczytywanie twoich liczb…",
+  "solvedLoadError": "Nie udało się wczytać rozwiązanych liczb. Kolejne rozwiązania i tak zostaną zapisane.",
+  "navPlay": "Graj",
+  "navHelp": "Pomoc",
+  "navSettings": "Ustawienia",
+  "helpTitle": "Jak grać",
+  "helpRuleGoal": "Ułóż prawdziwą równość z 4 cyfr liczby, w kolejności, w jakiej występują.",
+  "helpRuleDrag": "Przeciągaj operatory przed cyfry, między nie lub za nie. Aby usunąć element, wyciągnij go lub dotknij go dwa razy.",
+  "helpRuleEquals": "Znak = to jeden element: postaw go tam, gdzie równość się dzieli.",
+  "helpRuleNoJoin": "Cyfry się nie łączą: 2 3 to nie 23. Między dwiema cyframi zawsze musi być operator.",
+  "helpRuleLevels": "Im trudniejszy poziom, tym mniej operatorów. Tylko Łatwy przyjmuje dzielenie z resztą.",
+  "helpRuleSolved": "Każda rozwiązana liczba zapisuje się na koncie i nie wraca na tym poziomie. Jeśli utkniesz, użyj Pomiń.",
+  "helpClose": "Rozumiem",
+  "helpRuleScore": "Każda rozwiązana liczba daje punkty zależnie od poziomu: Łatwy 1, Średni 2, Zaawansowany 3 i Trudny 5. Wynik zapisuje się na twoim koncie.",
+  "helpRuleShop": "Wydawaj punkty w Sklepie na stroje klaunów i efekty wygranej. Ranking liczy wszystkie zdobyte punkty, także wydane.",
+  "navScores": "Wyniki",
+  "navShop": "Sklep",
+  "cancel": "Anuluj",
+  "save": "Zapisz",
+  "earnedLabel": "{points, plural, one{{points} punkt zdobyty} few{{points} punkty zdobyte} many{{points} punktów zdobytych} other{{points} punktu zdobytego}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, one{Saldo: {points} punkt} few{Saldo: {points} punkty} many{Saldo: {points} punktów} other{Saldo: {points} punktu}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Wyniki",
+  "scoresRanking": "Ranking ogólny",
+  "scoresMine": "Moje liczby",
+  "rankingNickname": "Twój pseudonim: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Zmień",
+  "rankingNote": "Ranking liczy wszystkie punkty zdobyte przez gracza; wydawanie w sklepie nikomu nie odbiera miejsca.",
+  "rankingLoadError": "Nie udało się wczytać rankingu.",
+  "rankingEmpty": "Nikt jeszcze nie zdobył punktów. Bądź pierwszy!",
+  "rankingYou": "ty",
+  "rankingPosition": "{position}.",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Twój pseudonim w rankingu",
+  "nicknameHint": "Od 1 do 20 znaków",
+  "shopTitle": "Sklep",
+  "shopSkins": "Stroje klaunów",
+  "shopEffects": "Efekt wygranej",
+  "shopEffectsHint": "To, co pojawia się na ekranie, gdy rozwiążesz liczbę. Dotknij Wypróbuj, aby zobaczyć.",
+  "shopBuy": "{price, plural, =0{Za darmo} other{Kup · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{Brakuje {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Użyj",
+  "shopEquipped": "W użyciu",
+  "shopTry": "Wypróbuj",
+  "shopBought": "Kupione! Już w użyciu.",
+  "shopNotEnough": "Za mało punktów.",
+  "shopBuyError": "Nie udało się dokończyć zakupu. Spróbuj ponownie.",
+  "skinClassic": "Klasyczny",
+  "skinWizard": "Czarodziej",
+  "skinRobot": "Robot",
+  "skinPirate": "Pirat",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Astronauta",
+  "skinSkeleton": "Szkielet",
+  "effectClowns": "Klauni",
+  "effectConfetti": "Konfetti",
+  "effectStars": "Gwiazdy",
+  "effectCoins": "Deszcz monet",
+  "effectFireworks": "Fajerwerki",
+  "musicVolume": "Głośność muzyki",
+  "soundVolume": "Głośność efektów",
+  "scoreTitle": "Punkty",
+  "historySolvedCount": "{count, plural, =0{Brak rozwiązanych liczb} one{{count} rozwiązana liczba} few{{count} rozwiązane liczby} many{{count} rozwiązanych liczb} other{{count} rozwiązanej liczby}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, one{+{points} punkt} few{+{points} punkty} many{+{points} punktów} other{+{points} punktu}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Nie rozwiązałeś jeszcze żadnej liczby. Twoje rozwiązania pojawią się tutaj.",
+  "historyLoadError": "Nie udało się wczytać historii.",
+  "settingsTitle": "Ustawienia",
+  "settingsTheme": "Motyw",
+  "settingsLanguage": "Język",
+  "settingsAccount": "Konto",
+  "settingsMode": "Wygląd",
+  "modeSystem": "Systemowy",
+  "modeLight": "Jasny",
+  "modeDark": "Ciemny",
+  "settingsAccent": "Kolor akcentu",
+  "accentTheme": "Z motywu",
+  "accentCoral": "Koral",
+  "accentSky": "Niebo",
+  "accentMint": "Mięta",
+  "accentViolet": "Fiolet",
+  "accentRose": "Róż",
+  "settingsFont": "Czcionka tekstu",
+  "settingsTextSize": "Rozmiar tekstu",
+  "sizeSmall": "Mały",
+  "sizeMedium": "Średni",
+  "sizeLarge": "Duży",
+  "sizeExtraLarge": "Bardzo duży",
+  "settingsPreview": "Tak wygląda tekst w grze.",
+  "settingsSound": "Dźwięk",
+  "soundTurnOn": "Włącz dźwięk",
+  "soundTurnOff": "Wyłącz dźwięk",
+  "musicTurnOn": "Włącz muzykę",
+  "musicTurnOff": "Wyłącz muzykę",
+  "music": "Muzyka",
+  "musicHint": "Oryginalna ścieżka dźwiękowa grana przez samą grę. Domyślnie wyłączona.",
+  "themeToLight": "Przełącz na tryb jasny",
+  "themeToDark": "Przełącz na tryb ciemny",
+  "soundEffects": "Efekty dźwiękowe",
+  "soundEffectsHint": "Dźwięki rozwiązania, błędu, elementów i pomijania. Domyślnie wyłączone.",
+  "settingsSignedInAs": "Zalogowano jako {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Filc",
+  "themeCosmic": "Kosmiczny",
+  "themeMinimal": "Minimalistyczny",
+  "levelEasy": "Łatwy",
+  "levelIntermediate": "Średni",
+  "levelAdvanced": "Zaawansowany",
+  "levelHard": "Trudny",
+  "gameInstructions": "Przeciągaj elementy, aby ułożyć prawdziwą równość z 4 cyfr.",
+  "gameRemoveHint": "Aby usunąć element, wyciągnij go z wyrażenia lub dotknij go dwa razy.",
+  "gameEqualsHolder": "Przeciągnij = do wyrażenia",
+  "gamePreviewEmpty": "Tutaj pojawi się wzór, gdy go układasz.",
+  "gameCheck": "Sprawdź",
+  "gameClear": "Wyczyść",
+  "gameSkip": "Pomiń",
+  "gameNext": "Następna liczba",
+  "solvedDialogTitle": "Udało się!",
+  "verdictCorrect": "Dobrze! Obie strony są równe {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Jeszcze nie: lewa strona to {left}, a prawa to {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Rozwiązane!",
+  "errMissingEquals": "Wstaw znak = do wyrażenia.",
+  "errMultipleEquals": "Użyj tylko jednego znaku =.",
+  "errEmptyLeft": "Czegoś brakuje po lewej stronie =.",
+  "errEmptyRight": "Czegoś brakuje po prawej stronie =.",
+  "errDigitsMismatch": "Cztery cyfry muszą zostać w oryginalnej kolejności.",
+  "errOperatorNotAllowed": "Ten operator nie jest dostępny na tym poziomie.",
+  "errMissingOperator": "Tu brakuje operatora. Cyfry się nie łączą: 2 3 to nie 23.",
+  "errMissingOperand": "Przy tym operatorze brakuje liczby lub wyrażenia.",
+  "errUnclosedGroup": "Ta grupa została otwarta, ale nie zamknięta.",
+  "errUnexpectedCloser": "To zamknięcie nie pasuje do żadnego otwarcia.",
+  "errMisplacedFactorial": "Znak ! musi stać zaraz po liczbie lub grupie.",
+  "errDivisionByZero": "Nie można dzielić przez zero.",
+  "errNonIntegerDivision": "Na tym poziomie dzielenie musi dawać liczbę całkowitą.",
+  "errNegativeSqrt": "Liczby ujemne nie mają pierwiastka kwadratowego.",
+  "errInvalidFactorial": "Silnia istnieje tylko dla nieujemnych liczb całkowitych.",
+  "errFactorialTooLarge": "Za duża silnia (maksimum to {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "To działanie nie daje poprawnej liczby.",
+  "opPlus": "Dodawanie",
+  "opMinus": "Odejmowanie lub znak minus",
+  "opTimes": "Mnożenie",
+  "opDivide": "Dzielenie",
+  "opPower": "Potęga",
+  "opSqrt": "Pierwiastek kwadratowy",
+  "opCbrt": "Pierwiastek sześcienny",
+  "opFactorial": "Silnia",
+  "opParenOpen": "Otwórz nawias",
+  "opParenClose": "Zamknij nawias",
+  "opAbsOpen": "Otwórz wartość bezwzględną",
+  "opAbsClose": "Zamknij wartość bezwzględną",
+  "opFloorOpen": "Otwórz podłogę (zaokrąglenie w dół)",
+  "opFloorClose": "Zamknij podłogę",
+  "opCeilOpen": "Otwórz sufit (zaokrąglenie w górę)",
+  "opCeilClose": "Zamknij sufit",
+  "opEquals": "Równa się",
+  "loginGuest": "Graj bez logowania",
+  "loginGuestHint": "Bez konta postęp zostaje tylko na tym urządzeniu.",
+  "accountTitle": "Konto",
+  "accountButton": "Konto",
+  "guestTitle": "Grasz jako gość",
+  "guestPrompt": "Zaloguj się lub załóż konto, aby zapisywać liczby w chmurze, trafić do rankingu i kupować w sklepie.",
+  "guestSignIn": "Zaloguj się lub załóż konto",
+  "shopNeedsAccount": "Zaloguj się na konto, aby kupować w sklepie.",
+  "close": "Zamknij",
+  "loginOr": "lub",
+  "signOutError": "Nie udało się wylogować. Spróbuj ponownie.",
+  "loginNoAccount": "Nie masz konta?",
+  "loginCreateAccount": "Załóż konto",
+  "loginHasAccount": "Masz już konto?",
+  "loginSignInInstead": "Zaloguj się"
+}

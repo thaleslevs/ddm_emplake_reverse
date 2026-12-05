@@ -1,0 +1,261 @@
+{
+  "@@locale": "ja",
+  "appTitle": "Emplake",
+  "loginSubtitle": "ログインすると、解いた数字を保存できます。",
+  "registerSubtitle": "アカウントを作成して、解いた数字を保存しましょう。",
+  "loginTeam": "制作",
+  "signOut": "ログアウト",
+  "loadingSolved": "数字を読み込み中…",
+  "solvedLoadError": "解いた数字を読み込めませんでした。新しい正解は保存されます。",
+  "navPlay": "プレイ",
+  "navHelp": "ヘルプ",
+  "navSettings": "設定",
+  "helpTitle": "遊び方",
+  "helpRuleGoal": "数字の4つの桁を、並んでいる順番のまま使って、正しい等式を作ります。",
+  "helpRuleDrag": "演算子を桁の前・間・後ろにドラッグします。ピースを外すには、外にドラッグするかダブルタップします。",
+  "helpRuleEquals": "= は1つのピースです。等式が左右に分かれる場所に置きます。",
+  "helpRuleNoJoin": "桁はつながりません。2 3 は 23 ではありません。2つの桁の間には必ず演算子が必要です。",
+  "helpRuleLevels": "難しいレベルほど使える演算子が減ります。割り切れない割り算は「かんたん」でだけ使えます。",
+  "helpRuleSolved": "解いた数字はアカウントに保存され、そのレベルでは二度と出ません。行き詰まったら「スキップ」を使いましょう。",
+  "helpClose": "わかった",
+  "helpRuleScore": "解いた数字はレベルごとに得点になります：かんたん 1、ふつう 2、上級 3、むずかしい 5。得点はアカウントに保存されます。",
+  "helpRuleShop": "ショップでポイントを使って、ピエロの衣装や正解エフェクトを買えます。ランキングは使ったポイントも含めた、これまでの全獲得ポイントで決まります。",
+  "navScores": "スコア",
+  "navShop": "ショップ",
+  "cancel": "キャンセル",
+  "save": "保存",
+  "earnedLabel": "{points, plural, other{獲得 {points} ポイント}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{残高：{points} ポイント}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "スコア",
+  "scoresRanking": "総合ランキング",
+  "scoresMine": "自分の数字",
+  "rankingNickname": "ニックネーム：{name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "変更",
+  "rankingNote": "ランキングは各プレイヤーがこれまでに獲得した全ポイントで決まります。ショップで使っても順位は下がりません。",
+  "rankingLoadError": "ランキングを読み込めませんでした。",
+  "rankingEmpty": "まだ誰も得点していません。一番乗りしよう！",
+  "rankingYou": "あなた",
+  "rankingPosition": "{position}位",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "ランキングのニックネーム",
+  "nicknameHint": "1〜20文字",
+  "shopTitle": "ショップ",
+  "shopSkins": "ピエロの衣装",
+  "shopEffects": "正解エフェクト",
+  "shopEffectsHint": "正解したときに画面に出る演出です。「試す」をタップして見てみましょう。",
+  "shopBuy": "{price, plural, =0{無料} other{購入 · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{あと {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "使う",
+  "shopEquipped": "使用中",
+  "shopTry": "試す",
+  "shopBought": "購入しました！使用中です。",
+  "shopNotEnough": "ポイントが足りません。",
+  "shopBuyError": "購入できませんでした。もう一度お試しください。",
+  "skinClassic": "クラシック",
+  "skinWizard": "魔法使い",
+  "skinRobot": "ロボット",
+  "skinPirate": "海賊",
+  "skinNinja": "忍者",
+  "skinAstronaut": "宇宙飛行士",
+  "skinSkeleton": "ガイコツ",
+  "effectClowns": "ピエロ",
+  "effectConfetti": "紙吹雪",
+  "effectStars": "星",
+  "effectCoins": "コインの雨",
+  "effectFireworks": "花火",
+  "musicVolume": "音楽の音量",
+  "soundVolume": "効果音の音量",
+  "scoreTitle": "スコア",
+  "historySolvedCount": "{count, plural, =0{まだ解いた数字はありません} other{{count} 個の数字を解きました}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} ポイント}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "まだ数字を解いていません。解いた数字はここに表示されます。",
+  "historyLoadError": "履歴を読み込めませんでした。",
+  "settingsTitle": "設定",
+  "settingsTheme": "テーマ",
+  "settingsLanguage": "言語",
+  "settingsAccount": "アカウント",
+  "settingsMode": "外観",
+  "modeSystem": "システム",
+  "modeLight": "ライト",
+  "modeDark": "ダーク",
+  "settingsAccent": "アクセントカラー",
+  "accentTheme": "テーマの色",
+  "accentCoral": "コーラル",
+  "accentSky": "スカイ",
+  "accentMint": "ミント",
+  "accentViolet": "バイオレット",
+  "accentRose": "ローズ",
+  "settingsFont": "文字のフォント",
+  "settingsTextSize": "文字の大きさ",
+  "sizeSmall": "小",
+  "sizeMedium": "中",
+  "sizeLarge": "大",
+  "sizeExtraLarge": "特大",
+  "settingsPreview": "ゲームの文字はこのように表示されます。",
+  "settingsSound": "サウンド",
+  "soundTurnOn": "サウンドをオン",
+  "soundTurnOff": "サウンドをオフ",
+  "musicTurnOn": "音楽をオン",
+  "musicTurnOff": "音楽をオフ",
+  "music": "音楽",
+  "musicHint": "ゲーム自身が演奏するオリジナル曲。最初はオフです。",
+  "themeToLight": "ライトモードに切り替え",
+  "themeToDark": "ダークモードに切り替え",
+  "soundEffects": "効果音",
+  "soundEffectsHint": "正解・ミス・ピース・スキップの音。最初はオフです。",
+  "settingsSignedInAs": "{email} でログイン中",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "フェルト",
+  "themeCosmic": "コズミック",
+  "themeMinimal": "ミニマル",
+  "levelEasy": "かんたん",
+  "levelIntermediate": "ふつう",
+  "levelAdvanced": "上級",
+  "levelHard": "むずかしい",
+  "gameInstructions": "ピースをドラッグして、4つの桁で正しい等式を作りましょう。",
+  "gameRemoveHint": "ピースを外すには、式の外にドラッグするかダブルタップします。",
+  "gameEqualsHolder": "= を式にドラッグ",
+  "gamePreviewEmpty": "組み立てると、ここに数式が表示されます。",
+  "gameCheck": "チェック",
+  "gameClear": "クリア",
+  "gameSkip": "スキップ",
+  "gameNext": "次の数字",
+  "solvedDialogTitle": "正解！",
+  "verdictCorrect": "正解！両辺とも {value} です。",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "まだです：左辺は {left}、右辺は {right} です。",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "解けました！",
+  "errMissingEquals": "式に = を置いてください。",
+  "errMultipleEquals": "= は1つだけ使ってください。",
+  "errEmptyLeft": "= の左側に何か足りません。",
+  "errEmptyRight": "= の右側に何か足りません。",
+  "errDigitsMismatch": "4つの桁は元の順番のままにしてください。",
+  "errOperatorNotAllowed": "この演算子はこのレベルでは使えません。",
+  "errMissingOperator": "ここに演算子が足りません。桁はつながりません：2 3 は 23 ではありません。",
+  "errMissingOperand": "この演算子の隣に数字か式が足りません。",
+  "errUnclosedGroup": "このかっこは開いたまま閉じられていません。",
+  "errUnexpectedCloser": "この閉じかっこに対応する開きかっこがありません。",
+  "errMisplacedFactorial": "! は数字かかっこのすぐ後ろに置いてください。",
+  "errDivisionByZero": "0 で割ることはできません。",
+  "errNonIntegerDivision": "このレベルでは、割り算の答えは整数でなければなりません。",
+  "errNegativeSqrt": "負の数には平方根がありません。",
+  "errInvalidFactorial": "階乗は0以上の整数にしかありません。",
+  "errFactorialTooLarge": "階乗が大きすぎます（最大は {max}!）。",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "この計算は有効な数になりません。",
+  "opPlus": "足し算",
+  "opMinus": "引き算またはマイナス記号",
+  "opTimes": "かけ算",
+  "opDivide": "割り算",
+  "opPower": "累乗",
+  "opSqrt": "平方根",
+  "opCbrt": "立方根",
+  "opFactorial": "階乗",
+  "opParenOpen": "開きかっこ",
+  "opParenClose": "閉じかっこ",
+  "opAbsOpen": "絶対値を開く",
+  "opAbsClose": "絶対値を閉じる",
+  "opFloorOpen": "切り捨てを開く",
+  "opFloorClose": "切り捨てを閉じる",
+  "opCeilOpen": "切り上げを開く",
+  "opCeilClose": "切り上げを閉じる",
+  "opEquals": "イコール",
+  "loginGuest": "ログインせずに遊ぶ",
+  "loginGuestHint": "アカウントがない場合、進行状況はこの端末にだけ保存されます。",
+  "accountTitle": "アカウント",
+  "accountButton": "アカウント",
+  "guestTitle": "ゲストとしてプレイ中",
+  "guestPrompt": "ログインまたはアカウントを作成すると、数字をクラウドに保存し、ランキングに参加し、ショップで買い物ができます。",
+  "guestSignIn": "ログインまたはアカウント作成",
+  "shopNeedsAccount": "ショップで買うにはアカウントでログインしてください。",
+  "close": "閉じる",
+  "loginOr": "または",
+  "signOutError": "ログアウトできませんでした。もう一度お試しください。",
+  "loginNoAccount": "アカウントをお持ちでないですか？",
+  "loginCreateAccount": "アカウント作成",
+  "loginHasAccount": "アカウントをお持ちですか？",
+  "loginSignInInstead": "ログイン"
+}

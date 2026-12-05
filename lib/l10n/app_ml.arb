@@ -1,0 +1,283 @@
+{
+  "@@locale": "ml",
+  "appTitle": "Emplake",
+  "loginSubtitle": "നിങ്ങൾ പരിഹരിച്ച സംഖ്യകൾ സൂക്ഷിക്കാൻ സൈൻ ഇൻ ചെയ്യുക.",
+  "registerSubtitle": "നിങ്ങൾ പരിഹരിക്കുന്ന സംഖ്യകൾ സൂക്ഷിക്കാൻ ഒരു അക്കൗണ്ട് ഉണ്ടാക്കുക.",
+  "loginTeam": "നിർമ്മിച്ചത്",
+  "signOut": "സൈൻ ഔട്ട്",
+  "loadingSolved": "നിങ്ങളുടെ സംഖ്യകൾ ലോഡ് ചെയ്യുന്നു…",
+  "solvedLoadError": "പരിഹരിച്ച സംഖ്യകൾ ലോഡ് ചെയ്യാനായില്ല. പുതിയ ഉത്തരങ്ങൾ തുടർന്നും സൂക്ഷിക്കും.",
+  "navPlay": "കളിക്കുക",
+  "navHelp": "സഹായം",
+  "navSettings": "ക്രമീകരണങ്ങൾ",
+  "helpTitle": "എങ്ങനെ കളിക്കാം",
+  "helpRuleGoal": "സംഖ്യയിലെ 4 അക്കങ്ങൾ അവ വരുന്ന ക്രമത്തിൽ തന്നെ ഉപയോഗിച്ച് ശരിയായ ഒരു സമവാക്യം ഉണ്ടാക്കുക.",
+  "helpRuleDrag": "ക്രിയാചിഹ്നങ്ങൾ അക്കങ്ങൾക്ക് മുമ്പോ ഇടയിലോ ശേഷമോ വലിച്ചിടുക. ഒരു കഷണം നീക്കാൻ അത് പുറത്തേക്ക് വലിക്കുക അല്ലെങ്കിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക.",
+  "helpRuleEquals": "= ചിഹ്നം ഒരൊറ്റ കഷണമാണ്: സമവാക്യം രണ്ടായി പിരിയുന്നിടത്ത് വയ്ക്കുക.",
+  "helpRuleNoJoin": "അക്കങ്ങൾ ചേരില്ല: 2 3 എന്നത് 23 അല്ല. രണ്ട് അക്കങ്ങൾക്കിടയിൽ എപ്പോഴും ഒരു ക്രിയാചിഹ്നം വേണം.",
+  "helpRuleLevels": "നില കഠിനമാകുന്തോറും ക്രിയാചിഹ്നങ്ങൾ കുറയും. പൂർണ്ണസംഖ്യ കിട്ടാത്ത ഹരണം എളുപ്പം നിലയിൽ മാത്രം.",
+  "helpRuleSolved": "നിങ്ങൾ പരിഹരിക്കുന്ന ഓരോ സംഖ്യയും അക്കൗണ്ടിൽ സൂക്ഷിക്കും, ആ നിലയിൽ പിന്നെ വരില്ല. കുടുങ്ങിയാൽ ഒഴിവാക്കുക അമർത്തുക.",
+  "helpClose": "മനസ്സിലായി",
+  "helpRuleScore": "പരിഹരിച്ച ഓരോ സംഖ്യയ്ക്കും നിലയനുസരിച്ച് പോയിന്റ്: എളുപ്പം 1, ഇടത്തരം 2, ഉയർന്നത് 3, കഠിനം 5. നിങ്ങളുടെ സ്കോർ അക്കൗണ്ടിൽ സൂക്ഷിക്കും.",
+  "helpRuleShop": "കടയിൽ പോയിന്റ് ചെലവഴിച്ച് കോമാളി വേഷങ്ങളും വിജയ ഇഫക്റ്റുകളും വാങ്ങുക. റാങ്കിംഗ് നിങ്ങൾ നേടിയ എല്ലാ പോയിന്റും കണക്കാക്കും, ചെലവഴിച്ചവ ഉൾപ്പെടെ.",
+  "navScores": "സ്കോർ",
+  "navShop": "കട",
+  "cancel": "റദ്ദാക്കുക",
+  "save": "സേവ് ചെയ്യുക",
+  "earnedLabel": "{points, plural, other{{points} പോയിന്റ് നേടി}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{ബാക്കി: {points} പോയിന്റ്}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "സ്കോർ",
+  "scoresRanking": "പൊതു റാങ്കിംഗ്",
+  "scoresMine": "എന്റെ സംഖ്യകൾ",
+  "rankingNickname": "നിങ്ങളുടെ വിളിപ്പേര്: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "മാറ്റുക",
+  "rankingNote": "ഓരോ കളിക്കാരനും നേടിയ എല്ലാ പോയിന്റും വച്ചാണ് റാങ്കിംഗ്; കടയിൽ ചെലവഴിച്ചാൽ ആരുടെയും സ്ഥാനം താഴില്ല.",
+  "rankingLoadError": "റാങ്കിംഗ് ലോഡ് ചെയ്യാനായില്ല.",
+  "rankingEmpty": "ഇതുവരെ ആരും പോയിന്റ് നേടിയിട്ടില്ല. ആദ്യത്തെയാളാകൂ!",
+  "rankingYou": "നിങ്ങൾ",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "റാങ്കിംഗിലെ നിങ്ങളുടെ വിളിപ്പേര്",
+  "nicknameHint": "1 മുതൽ 20 അക്ഷരങ്ങൾ",
+  "shopTitle": "കട",
+  "shopSkins": "കോമാളി വേഷങ്ങൾ",
+  "shopEffects": "വിജയ ഇഫക്റ്റ്",
+  "shopEffectsHint": "സംഖ്യ പരിഹരിക്കുമ്പോൾ സ്ക്രീനിൽ കാണുന്നത്. കാണാൻ പരീക്ഷിക്കുക ടാപ്പ് ചെയ്യുക.",
+  "shopBuy": "{price, plural, =0{സൗജന്യം} other{വാങ്ങുക · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{ഇനി {points} വേണം}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "ഉപയോഗിക്കുക",
+  "shopEquipped": "ഉപയോഗത്തിൽ",
+  "shopTry": "പരീക്ഷിക്കുക",
+  "shopBought": "വാങ്ങി! ഇപ്പോൾ ഉപയോഗത്തിലാണ്.",
+  "shopNotEnough": "ആവശ്യത്തിന് പോയിന്റില്ല.",
+  "shopBuyError": "വാങ്ങൽ പൂർത്തിയാക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+  "skinClassic": "ക്ലാസിക്",
+  "skinWizard": "മാന്ത്രികൻ",
+  "skinRobot": "റോബോട്ട്",
+  "skinPirate": "കടൽക്കൊള്ളക്കാരൻ",
+  "skinNinja": "നിൻജ",
+  "skinAstronaut": "ബഹിരാകാശ സഞ്ചാരി",
+  "skinSkeleton": "അസ്ഥികൂടം",
+  "effectClowns": "കോമാളികൾ",
+  "effectConfetti": "വർണ്ണക്കടലാസ്",
+  "effectStars": "നക്ഷത്രങ്ങൾ",
+  "effectCoins": "നാണയ മഴ",
+  "effectFireworks": "വെടിക്കെട്ട്",
+  "musicVolume": "സംഗീതത്തിന്റെ ശബ്ദം",
+  "soundVolume": "ഇഫക്റ്റുകളുടെ ശബ്ദം",
+  "scoreTitle": "പോയിന്റ്",
+  "historySolvedCount": "{count, plural, =0{ഇതുവരെ ഒരു സംഖ്യയും പരിഹരിച്ചിട്ടില്ല} other{{count} സംഖ്യകൾ പരിഹരിച്ചു}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} പോയിന്റ്}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "നിങ്ങൾ ഇതുവരെ ഒരു സംഖ്യയും പരിഹരിച്ചിട്ടില്ല. നിങ്ങളുടെ ഉത്തരങ്ങൾ ഇവിടെ കാണാം.",
+  "historyLoadError": "ചരിത്രം ലോഡ് ചെയ്യാനായില്ല.",
+  "settingsTitle": "ക്രമീകരണങ്ങൾ",
+  "settingsTheme": "തീം",
+  "settingsLanguage": "ഭാഷ",
+  "settingsAccount": "അക്കൗണ്ട്",
+  "settingsMode": "രൂപം",
+  "modeSystem": "സിസ്റ്റം",
+  "modeLight": "ലൈറ്റ്",
+  "modeDark": "ഡാർക്ക്",
+  "settingsAccent": "പ്രധാന നിറം",
+  "accentTheme": "തീമിന്റേത്",
+  "accentCoral": "പവിഴം",
+  "accentSky": "ആകാശം",
+  "accentMint": "പുതിന",
+  "accentViolet": "വയലറ്റ്",
+  "accentRose": "റോസ്",
+  "settingsFont": "അക്ഷര ഫോണ്ട്",
+  "settingsTextSize": "അക്ഷര വലിപ്പം",
+  "sizeSmall": "ചെറുത്",
+  "sizeMedium": "ഇടത്തരം",
+  "sizeLarge": "വലുത്",
+  "sizeExtraLarge": "വളരെ വലുത്",
+  "settingsPreview": "കളിയിലെ എഴുത്ത് ഇങ്ങനെയിരിക്കും.",
+  "settingsSound": "ശബ്ദം",
+  "soundTurnOn": "ശബ്ദം ഓണാക്കുക",
+  "soundTurnOff": "ശബ്ദം ഓഫാക്കുക",
+  "musicTurnOn": "സംഗീതം ഓണാക്കുക",
+  "musicTurnOff": "സംഗീതം ഓഫാക്കുക",
+  "music": "സംഗീതം",
+  "musicHint": "കളി തന്നെ വായിക്കുന്ന സ്വന്തം സംഗീതം. തുടക്കത്തിൽ ഓഫാണ്.",
+  "themeToLight": "ലൈറ്റ് മോഡിലേക്ക് മാറുക",
+  "themeToDark": "ഡാർക്ക് മോഡിലേക്ക് മാറുക",
+  "soundEffects": "ശബ്ദ ഇഫക്റ്റുകൾ",
+  "soundEffectsHint": "ശരി, തെറ്റ്, കഷണങ്ങൾ, ഒഴിവാക്കൽ എന്നിവയുടെ ശബ്ദങ്ങൾ. തുടക്കത്തിൽ ഓഫാണ്.",
+  "settingsSignedInAs": "{email} ആയി സൈൻ ഇൻ ചെയ്തു",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "ഫെൽറ്റ്",
+  "themeCosmic": "പ്രപഞ്ചം",
+  "themeMinimal": "ലളിതം",
+  "levelEasy": "എളുപ്പം",
+  "levelIntermediate": "ഇടത്തരം",
+  "levelAdvanced": "ഉയർന്നത്",
+  "levelHard": "കഠിനം",
+  "gameInstructions": "4 അക്കങ്ങൾ കൊണ്ട് ശരിയായ സമവാക്യം ഉണ്ടാക്കാൻ കഷണങ്ങൾ വലിച്ചിടുക.",
+  "gameRemoveHint": "ഒരു കഷണം നീക്കാൻ അത് വ്യഞ്ജകത്തിന് പുറത്തേക്ക് വലിക്കുക അല്ലെങ്കിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക.",
+  "gameEqualsHolder": "= വ്യഞ്ജകത്തിലേക്ക് വലിച്ചിടുക",
+  "gamePreviewEmpty": "നിങ്ങൾ ഉണ്ടാക്കുമ്പോൾ സൂത്രവാക്യം ഇവിടെ കാണാം.",
+  "gameCheck": "പരിശോധിക്കുക",
+  "gameClear": "മായ്ക്കുക",
+  "gameSkip": "ഒഴിവാക്കുക",
+  "gameNext": "അടുത്ത സംഖ്യ",
+  "solvedDialogTitle": "ശരി!",
+  "verdictCorrect": "ശരി! രണ്ടു വശവും {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "ഇനിയും ആയില്ല: ഇടതു വശം {left}, വലതു വശം {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "പരിഹരിച്ചു!",
+  "errMissingEquals": "വ്യഞ്ജകത്തിൽ = ചിഹ്നം വയ്ക്കുക.",
+  "errMultipleEquals": "ഒരു = ചിഹ്നം മാത്രം ഉപയോഗിക്കുക.",
+  "errEmptyLeft": "= ന്റെ ഇടതുവശത്ത് എന്തോ കുറവുണ്ട്.",
+  "errEmptyRight": "= ന്റെ വലതുവശത്ത് എന്തോ കുറവുണ്ട്.",
+  "errDigitsMismatch": "നാല് അക്കങ്ങളും യഥാർത്ഥ ക്രമത്തിൽ തന്നെ ആയിരിക്കണം.",
+  "errOperatorNotAllowed": "ഈ നിലയിൽ ഈ ക്രിയാചിഹ്നം ലഭ്യമല്ല.",
+  "errMissingOperator": "ഇവിടെ ഒരു ക്രിയാചിഹ്നം കുറവാണ്. അക്കങ്ങൾ ചേരില്ല: 2 3 എന്നത് 23 അല്ല.",
+  "errMissingOperand": "ഈ ക്രിയാചിഹ്നത്തിനടുത്ത് ഒരു സംഖ്യയോ വ്യഞ്ജകമോ കുറവാണ്.",
+  "errUnclosedGroup": "ഈ കൂട്ടം തുറന്നു, പക്ഷേ അടച്ചില്ല.",
+  "errUnexpectedCloser": "ഈ അടയ്ക്കൽ ഒരു തുറക്കലുമായും ചേരുന്നില്ല.",
+  "errMisplacedFactorial": "! ഒരു സംഖ്യയ്ക്കോ കൂട്ടത്തിനോ തൊട്ടുപിന്നാലെ വരണം.",
+  "errDivisionByZero": "പൂജ്യം കൊണ്ട് ഹരിക്കാനാവില്ല.",
+  "errNonIntegerDivision": "ഈ നിലയിൽ ഹരണഫലം പൂർണ്ണസംഖ്യ ആയിരിക്കണം.",
+  "errNegativeSqrt": "ന്യൂനസംഖ്യകൾക്ക് വർഗ്ഗമൂലമില്ല.",
+  "errInvalidFactorial": "ക്രമഗുണിതം ന്യൂനമല്ലാത്ത പൂർണ്ണസംഖ്യകൾക്ക് മാത്രമേയുള്ളൂ.",
+  "errFactorialTooLarge": "ക്രമഗുണിതം വളരെ വലുതാണ് (പരമാവധി {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "ഈ കണക്കിൽ നിന്ന് സാധുവായ സംഖ്യ കിട്ടില്ല.",
+  "opPlus": "സങ്കലനം",
+  "opMinus": "വ്യവകലനം അല്ലെങ്കിൽ ന്യൂന ചിഹ്നം",
+  "opTimes": "ഗുണനം",
+  "opDivide": "ഹരണം",
+  "opPower": "കൃതി",
+  "opSqrt": "വർഗ്ഗമൂലം",
+  "opCbrt": "ഘനമൂലം",
+  "opFactorial": "ക്രമഗുണിതം",
+  "opParenOpen": "ബ്രാക്കറ്റ് തുറക്കുക",
+  "opParenClose": "ബ്രാക്കറ്റ് അടയ്ക്കുക",
+  "opAbsOpen": "കേവലമൂല്യം തുറക്കുക",
+  "opAbsClose": "കേവലമൂല്യം അടയ്ക്കുക",
+  "opFloorOpen": "താഴേക്ക് റൗണ്ട് ചെയ്യൽ തുറക്കുക",
+  "opFloorClose": "താഴേക്ക് റൗണ്ട് ചെയ്യൽ അടയ്ക്കുക",
+  "opCeilOpen": "മുകളിലേക്ക് റൗണ്ട് ചെയ്യൽ തുറക്കുക",
+  "opCeilClose": "മുകളിലേക്ക് റൗണ്ട് ചെയ്യൽ അടയ്ക്കുക",
+  "opEquals": "സമം",
+  "loginGuest": "സൈൻ ഇൻ ചെയ്യാതെ കളിക്കുക",
+  "loginGuestHint": "അക്കൗണ്ടില്ലാതെ, നിങ്ങളുടെ പുരോഗതി ഈ ഉപകരണത്തിൽ മാത്രമേ ഉണ്ടാകൂ.",
+  "accountTitle": "അക്കൗണ്ട്",
+  "accountButton": "അക്കൗണ്ട്",
+  "guestTitle": "നിങ്ങൾ അതിഥിയായി കളിക്കുന്നു",
+  "guestPrompt": "സംഖ്യകൾ ക്ലൗഡിൽ സൂക്ഷിക്കാനും റാങ്കിംഗിൽ ചേരാനും കടയിൽ നിന്ന് വാങ്ങാനും സൈൻ ഇൻ ചെയ്യുക അല്ലെങ്കിൽ അക്കൗണ്ട് ഉണ്ടാക്കുക.",
+  "guestSignIn": "സൈൻ ഇൻ അല്ലെങ്കിൽ അക്കൗണ്ട് ഉണ്ടാക്കുക",
+  "shopNeedsAccount": "കടയിൽ നിന്ന് വാങ്ങാൻ അക്കൗണ്ടിൽ സൈൻ ഇൻ ചെയ്യുക.",
+  "close": "അടയ്ക്കുക",
+  "loginOr": "അല്ലെങ്കിൽ",
+  "signOutError": "സൈൻ ഔട്ട് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+  "loginNoAccount": "അക്കൗണ്ട് ഇല്ലേ?",
+  "loginCreateAccount": "അക്കൗണ്ട് ഉണ്ടാക്കുക",
+  "loginHasAccount": "ഇതിനകം അക്കൗണ്ടുണ്ടോ?",
+  "loginSignInInstead": "സൈൻ ഇൻ",
+  "fuiSignIn": "സൈൻ ഇൻ",
+  "fuiRegister": "അക്കൗണ്ട് ഉണ്ടാക്കുക",
+  "fuiEmail": "ഇമെയിൽ",
+  "fuiPassword": "പാസ്‌വേഡ്",
+  "fuiConfirmPassword": "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക",
+  "fuiForgotPassword": "പാസ്‌വേഡ് മറന്നോ?",
+  "fuiForgotPasswordTitle": "പാസ്‌വേഡ് മറന്നു",
+  "fuiForgotPasswordHint": "നിങ്ങളുടെ ഇമെയിൽ നൽകുക; പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാനുള്ള ലിങ്ക് ഞങ്ങൾ അയയ്ക്കും.",
+  "fuiResetPassword": "പാസ്‌വേഡ് പുനഃസജ്ജമാക്കുക",
+  "fuiGoBack": "തിരികെ പോകുക",
+  "fuiResetEmailSent": "പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാനുള്ള ലിങ്കുള്ള ഇമെയിൽ അയച്ചു. ഇൻബോക്സ് നോക്കുക.",
+  "fuiSignInWithGoogle": "Google ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക",
+  "fuiEmailRequired": "ഇമെയിൽ ആവശ്യമാണ്",
+  "fuiEmailInvalid": "ഇത് സാധുവായ ഇമെയിലല്ല",
+  "fuiPasswordRequired": "പാസ്‌വേഡ് ആവശ്യമാണ്",
+  "fuiConfirmPasswordRequired": "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക",
+  "fuiPasswordsDontMatch": "പാസ്‌വേഡുകൾ ഒന്നല്ല",
+  "fuiWrongPassword": "തെറ്റായ പാസ്‌വേഡ്, അല്ലെങ്കിൽ അക്കൗണ്ടിന് പാസ്‌വേഡില്ല",
+  "fuiUserNotFound": "ഈ ഇമെയിലിൽ അക്കൗണ്ടില്ല",
+  "fuiEmailTaken": "ഈ ഇമെയിലിൽ ഇതിനകം ഒരു അക്കൗണ്ടുണ്ട്",
+  "fuiWeakPassword": "പാസ്‌വേഡിന് കുറഞ്ഞത് 6 അക്ഷരങ്ങൾ വേണം",
+  "fuiUnknownError": "എന്തോ പിഴവ് സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക."
+}

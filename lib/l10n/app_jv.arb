@@ -1,0 +1,283 @@
+{
+  "@@locale": "jv",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Mlebu supaya angka sing wis kok pecahke kasimpen.",
+  "registerSubtitle": "Gawe akun supaya angka sing kok pecahke kasimpen.",
+  "loginTeam": "Digawe dening",
+  "signOut": "Metu",
+  "loadingSolved": "Lagi ngemot angkamu…",
+  "solvedLoadError": "Angka sing wis dipecahke ora bisa diemot. Jawaban anyar tetep bakal disimpen.",
+  "navPlay": "Dolanan",
+  "navHelp": "Pitulung",
+  "navSettings": "Setelan",
+  "helpTitle": "Cara dolanan",
+  "helpRuleGoal": "Gawe persamaan sing bener nganggo 4 digit angka kuwi, miturut urutané.",
+  "helpRuleDrag": "Seret operator menyang ngarep, tengah, utawa mburi digit. Kanggo mbuwang kepingan, seret metu utawa tutul kaping pindho.",
+  "helpRuleEquals": "Tandha = iku siji kepingan: selehna ing panggonan persamaan kapérang dadi loro.",
+  "helpRuleNoJoin": "Digit ora bisa digabung: 2 3 dudu 23. Ing antarané rong digit kudu tansah ana operator.",
+  "helpRuleLevels": "Saya angel levelé, saya sithik operatoré. Mung level Gampang sing nampa pambagian sing ora dadi angka wutuh.",
+  "helpRuleSolved": "Saben angka sing kok pecahke disimpen ing akunmu lan ora metu manèh ing level kuwi. Yèn macet, pencet Liwati.",
+  "helpClose": "Ngerti",
+  "helpRuleScore": "Saben angka sing dipecahke éntuk poin miturut level: Gampang 1, Tengahan 2, Lanjut 3 lan Angel 5. Skormu disimpen ing akun.",
+  "helpRuleShop": "Blanjakna poin ing Toko kanggo klambi badhut lan èfèk menang. Peringkat ngétung kabèh poin sing tau kok éntuk, kalebu sing wis diblanjakaké.",
+  "navScores": "Skor",
+  "navShop": "Toko",
+  "cancel": "Batal",
+  "save": "Simpen",
+  "earnedLabel": "{points, plural, other{{points} poin dientuk}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{Saldo: {points} poin}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Skor",
+  "scoresRanking": "Peringkat umum",
+  "scoresMine": "Angkaku",
+  "rankingNickname": "Jeneng celukanmu: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Ganti",
+  "rankingNote": "Peringkat nganggo kabèh poin sing tau dientuk saben pemain; blanja ing toko ora nyuda panggonané sapa waé.",
+  "rankingLoadError": "Peringkat ora bisa diemot.",
+  "rankingEmpty": "Durung ana sing éntuk poin. Dadia sing kapisan!",
+  "rankingYou": "kowé",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Jeneng celukanmu ing peringkat",
+  "nicknameHint": "1 nganti 20 aksara",
+  "shopTitle": "Toko",
+  "shopSkins": "Klambi badhut",
+  "shopEffects": "Èfèk menang",
+  "shopEffectsHint": "Sing katon ing layar nalika kowé mecahke angka. Tutul Jajal kanggo ndeleng.",
+  "shopBuy": "{price, plural, =0{Gratis} other{Tuku · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{Kurang {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Anggo",
+  "shopEquipped": "Dianggo",
+  "shopTry": "Jajal",
+  "shopBought": "Wis dituku! Saiki lagi dianggo.",
+  "shopNotEnough": "Poiné ora cukup.",
+  "shopBuyError": "Tukuné ora bisa rampung. Jajal manèh.",
+  "skinClassic": "Klasik",
+  "skinWizard": "Penyihir",
+  "skinRobot": "Robot",
+  "skinPirate": "Bajak laut",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Astronot",
+  "skinSkeleton": "Balung",
+  "effectClowns": "Badhut",
+  "effectConfetti": "Konfeti",
+  "effectStars": "Lintang",
+  "effectCoins": "Udan dhuwit",
+  "effectFireworks": "Kembang api",
+  "musicVolume": "Volume musik",
+  "soundVolume": "Volume èfèk",
+  "scoreTitle": "Poin",
+  "historySolvedCount": "{count, plural, =0{Durung ana angka sing dipecahke} other{{count} angka wis dipecahke}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} poin}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Kowé durung mecahke angka apa waé. Jawabanmu bakal katon ing kéné.",
+  "historyLoadError": "Riwayat ora bisa diemot.",
+  "settingsTitle": "Setelan",
+  "settingsTheme": "Téma",
+  "settingsLanguage": "Basa",
+  "settingsAccount": "Akun",
+  "settingsMode": "Tampilan",
+  "modeSystem": "Sistem",
+  "modeLight": "Padhang",
+  "modeDark": "Peteng",
+  "settingsAccent": "Werna aksen",
+  "accentTheme": "Saka téma",
+  "accentCoral": "Koral",
+  "accentSky": "Langit",
+  "accentMint": "Mint",
+  "accentViolet": "Wungu",
+  "accentRose": "Mawar",
+  "settingsFont": "Font teks",
+  "settingsTextSize": "Ukuran teks",
+  "sizeSmall": "Cilik",
+  "sizeMedium": "Sedheng",
+  "sizeLarge": "Gedhé",
+  "sizeExtraLarge": "Gedhé banget",
+  "settingsPreview": "Kaya ngéné teks dolanané.",
+  "settingsSound": "Swara",
+  "soundTurnOn": "Uripna swara",
+  "soundTurnOff": "Patènana swara",
+  "musicTurnOn": "Uripna musik",
+  "musicTurnOff": "Patènana musik",
+  "music": "Musik",
+  "musicHint": "Musik asli sing dimainké dhéwé déning dolanan iki. Wiwitané mati.",
+  "themeToLight": "Ganti menyang mode padhang",
+  "themeToDark": "Ganti menyang mode peteng",
+  "soundEffects": "Èfèk swara",
+  "soundEffectsHint": "Swara nalika bener, salah, kepingan lan nglewati. Wiwitané mati.",
+  "settingsSignedInAs": "Mlebu minangka {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Flanel",
+  "themeCosmic": "Kosmik",
+  "themeMinimal": "Minimalis",
+  "levelEasy": "Gampang",
+  "levelIntermediate": "Tengahan",
+  "levelAdvanced": "Lanjut",
+  "levelHard": "Angel",
+  "gameInstructions": "Seret kepingan kanggo nggawe persamaan sing bener nganggo 4 digit.",
+  "gameRemoveHint": "Kanggo mbuwang kepingan, seret metu saka ekspresi utawa tutul kaping pindho.",
+  "gameEqualsHolder": "Seret = menyang ekspresi",
+  "gamePreviewEmpty": "Rumusé katon ing kéné nalika kok susun.",
+  "gameCheck": "Priksa",
+  "gameClear": "Busak",
+  "gameSkip": "Liwati",
+  "gameNext": "Angka sabanjuré",
+  "solvedDialogTitle": "Bener!",
+  "verdictCorrect": "Bener! Loro-loroné regané {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Durung: sisih kiwa regané {left} lan sisih tengen regané {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Wis kapecahke!",
+  "errMissingEquals": "Selehna tandha = ing ekspresi.",
+  "errMultipleEquals": "Anggonen mung siji tandha =.",
+  "errEmptyLeft": "Ana sing kurang ing sisih kiwa =.",
+  "errEmptyRight": "Ana sing kurang ing sisih tengen =.",
+  "errDigitsMismatch": "Papat digit kudu tetep ing urutan asliné.",
+  "errOperatorNotAllowed": "Operator iki ora ana ing level iki.",
+  "errMissingOperator": "Ing kéné kurang operator. Digit ora bisa digabung: 2 3 dudu 23.",
+  "errMissingOperand": "Ing sandhingé operator iki kurang angka utawa ekspresi.",
+  "errUnclosedGroup": "Klompok iki dibukak nanging ora ditutup.",
+  "errUnexpectedCloser": "Panutup iki ora cocog karo pambuka apa waé.",
+  "errMisplacedFactorial": "Tandha ! kudu langsung sawisé angka utawa klompok.",
+  "errDivisionByZero": "Ora bisa dibagi nol.",
+  "errNonIntegerDivision": "Ing level iki, pambagian kudu dadi angka wutuh.",
+  "errNegativeSqrt": "Angka negatif ora duwé oyod kuadrat.",
+  "errInvalidFactorial": "Faktorial mung ana kanggo angka wutuh sing ora negatif.",
+  "errFactorialTooLarge": "Faktorialé kegedhèn (paling gedhé {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Itungan iki ora ngasilaké angka sing sah.",
+  "opPlus": "Penjumlahan",
+  "opMinus": "Pengurangan utawa tandha negatif",
+  "opTimes": "Perkalian",
+  "opDivide": "Pembagian",
+  "opPower": "Pangkat",
+  "opSqrt": "Oyod kuadrat",
+  "opCbrt": "Oyod kubik",
+  "opFactorial": "Faktorial",
+  "opParenOpen": "Bukak kurung",
+  "opParenClose": "Tutup kurung",
+  "opAbsOpen": "Bukak nilai mutlak",
+  "opAbsClose": "Tutup nilai mutlak",
+  "opFloorOpen": "Bukak pembulatan mudhun",
+  "opFloorClose": "Tutup pembulatan mudhun",
+  "opCeilOpen": "Bukak pembulatan munggah",
+  "opCeilClose": "Tutup pembulatan munggah",
+  "opEquals": "Padha karo",
+  "loginGuest": "Dolanan tanpa mlebu",
+  "loginGuestHint": "Tanpa akun, kemajuanmu mung kasimpen ing piranti iki.",
+  "accountTitle": "Akun",
+  "accountButton": "Akun",
+  "guestTitle": "Kowé dolanan minangka tamu",
+  "guestPrompt": "Mlebu utawa gawe akun kanggo nyimpen angkamu ing cloud, mlebu peringkat, lan blanja ing toko.",
+  "guestSignIn": "Mlebu utawa gawe akun",
+  "shopNeedsAccount": "Mlebu nganggo akun kanggo blanja ing toko.",
+  "close": "Tutup",
+  "loginOr": "utawa",
+  "signOutError": "Ora bisa metu. Jajal manèh.",
+  "loginNoAccount": "Durung duwé akun?",
+  "loginCreateAccount": "Gawe akun",
+  "loginHasAccount": "Wis duwé akun?",
+  "loginSignInInstead": "Mlebu",
+  "fuiSignIn": "Mlebu",
+  "fuiRegister": "Gawe akun",
+  "fuiEmail": "Email",
+  "fuiPassword": "Tembung sandi",
+  "fuiConfirmPassword": "Konfirmasi tembung sandi",
+  "fuiForgotPassword": "Lali tembung sandi?",
+  "fuiForgotPasswordTitle": "Lali tembung sandi",
+  "fuiForgotPasswordHint": "Lebokna emailmu lan awaké dhéwé bakal ngirim link kanggo ngreset tembung sandi.",
+  "fuiResetPassword": "Reset tembung sandi",
+  "fuiGoBack": "Bali",
+  "fuiResetEmailSent": "Awaké dhéwé wis ngirim email isi link kanggo ngreset tembung sandi. Priksa kothak mlebumu.",
+  "fuiSignInWithGoogle": "Mlebu nganggo Google",
+  "fuiEmailRequired": "Email kudu diisi",
+  "fuiEmailInvalid": "Iki dudu email sing sah",
+  "fuiPasswordRequired": "Tembung sandi kudu diisi",
+  "fuiConfirmPasswordRequired": "Konfirmasi tembung sandimu",
+  "fuiPasswordsDontMatch": "Tembung sandiné ora padha",
+  "fuiWrongPassword": "Tembung sandi salah, utawa akuné ora duwé tembung sandi",
+  "fuiUserNotFound": "Ora ana akun nganggo email iki",
+  "fuiEmailTaken": "Wis ana akun nganggo email iki",
+  "fuiWeakPassword": "Tembung sandi kudu paling sethithik 6 aksara",
+  "fuiUnknownError": "Ana sing salah. Jajal manèh."
+}

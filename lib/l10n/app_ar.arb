@@ -1,0 +1,261 @@
+{
+  "@@locale": "ar",
+  "appTitle": "Emplake",
+  "loginSubtitle": "سجّل الدخول لحفظ الأرقام التي حللتها.",
+  "registerSubtitle": "أنشئ حسابًا لحفظ الأرقام التي تحلها.",
+  "loginTeam": "من إعداد",
+  "signOut": "تسجيل الخروج",
+  "loadingSolved": "جارٍ تحميل أرقامك…",
+  "solvedLoadError": "تعذّر تحميل الأرقام التي حللتها. سيستمر حفظ الحلول الجديدة.",
+  "navPlay": "العب",
+  "navHelp": "مساعدة",
+  "navSettings": "الإعدادات",
+  "helpTitle": "طريقة اللعب",
+  "helpRuleGoal": "كوّن مساواة صحيحة باستخدام أرقام العدد الأربعة بالترتيب الذي تظهر به.",
+  "helpRuleDrag": "اسحب العوامل قبل الأرقام أو بينها أو بعدها. لإزالة قطعة، اسحبها إلى الخارج أو انقر عليها مرتين.",
+  "helpRuleEquals": "علامة = قطعة واحدة: ضعها حيث تنقسم المساواة إلى طرفين.",
+  "helpRuleNoJoin": "الأرقام لا تلتصق: 2 3 ليست 23. يجب أن يكون بين كل رقمين عامل دائمًا.",
+  "helpRuleLevels": "كلما صعب المستوى قلّت العوامل. المستوى السهل وحده يقبل القسمة التي لا تعطي عددًا صحيحًا.",
+  "helpRuleSolved": "كل عدد تحله يُحفظ في حسابك ولا يظهر مرة أخرى في ذلك المستوى. إذا علقت، استخدم «تخطَّ».",
+  "helpClose": "فهمت",
+  "helpRuleScore": "لكل عدد محلول نقاط حسب المستوى: سهل 1، متوسط 2، متقدم 3، صعب 5. تُحفظ نقاطك في حسابك.",
+  "helpRuleShop": "أنفق النقاط في المتجر على أزياء المهرجين ومؤثرات الفوز. الترتيب يحسب كل النقاط التي كسبتها، حتى التي أنفقتها.",
+  "navScores": "النقاط",
+  "navShop": "المتجر",
+  "cancel": "إلغاء",
+  "save": "حفظ",
+  "earnedLabel": "{points, plural, =0{لا نقاط مكتسبة بعد} =1{نقطة واحدة مكتسبة} =2{نقطتان مكتسبتان} few{{points} نقاط مكتسبة} other{{points} نقطة مكتسبة}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, =0{الرصيد: 0 نقطة} =1{الرصيد: نقطة واحدة} =2{الرصيد: نقطتان} few{الرصيد: {points} نقاط} other{الرصيد: {points} نقطة}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "النقاط",
+  "scoresRanking": "الترتيب العام",
+  "scoresMine": "أرقامي",
+  "rankingNickname": "اسمك المستعار: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "تغيير",
+  "rankingNote": "يعتمد الترتيب على كل النقاط التي كسبها كل لاعب؛ الشراء من المتجر لا يُنزل أحدًا من مكانه.",
+  "rankingLoadError": "تعذّر تحميل الترتيب.",
+  "rankingEmpty": "لم يسجّل أحد نقاطًا بعد. كن الأول!",
+  "rankingYou": "أنت",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "اسمك المستعار في الترتيب",
+  "nicknameHint": "من 1 إلى 20 حرفًا",
+  "shopTitle": "المتجر",
+  "shopSkins": "أزياء المهرجين",
+  "shopEffects": "مؤثر الفوز",
+  "shopEffectsHint": "ما يظهر على الشاشة عندما تحل عددًا. انقر «جرّب» لتراه.",
+  "shopBuy": "{price, plural, =0{مجاني} other{شراء · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{ينقصك {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "استخدم",
+  "shopEquipped": "قيد الاستخدام",
+  "shopTry": "جرّب",
+  "shopBought": "تم الشراء! وهو قيد الاستخدام الآن.",
+  "shopNotEnough": "النقاط غير كافية.",
+  "shopBuyError": "تعذّر إتمام الشراء. حاول مرة أخرى.",
+  "skinClassic": "كلاسيكي",
+  "skinWizard": "ساحر",
+  "skinRobot": "روبوت",
+  "skinPirate": "قرصان",
+  "skinNinja": "نينجا",
+  "skinAstronaut": "رائد فضاء",
+  "skinSkeleton": "هيكل عظمي",
+  "effectClowns": "مهرجون",
+  "effectConfetti": "قصاصات ملونة",
+  "effectStars": "نجوم",
+  "effectCoins": "مطر من العملات",
+  "effectFireworks": "ألعاب نارية",
+  "musicVolume": "مستوى صوت الموسيقى",
+  "soundVolume": "مستوى صوت المؤثرات",
+  "scoreTitle": "النقاط",
+  "historySolvedCount": "{count, plural, =0{لم تحل أي عدد بعد} =1{حللت عددًا واحدًا} =2{حللت عددين} few{حللت {count} أعداد} other{حللت {count} عددًا}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, =1{+نقطة واحدة} =2{+نقطتان} few{+{points} نقاط} other{+{points} نقطة}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "لم تحل أي عدد بعد. ستظهر حلولك هنا.",
+  "historyLoadError": "تعذّر تحميل السجل.",
+  "settingsTitle": "الإعدادات",
+  "settingsTheme": "السمة",
+  "settingsLanguage": "اللغة",
+  "settingsAccount": "الحساب",
+  "settingsMode": "المظهر",
+  "modeSystem": "النظام",
+  "modeLight": "فاتح",
+  "modeDark": "داكن",
+  "settingsAccent": "لون التمييز",
+  "accentTheme": "لون السمة",
+  "accentCoral": "مرجاني",
+  "accentSky": "سماوي",
+  "accentMint": "نعناعي",
+  "accentViolet": "بنفسجي",
+  "accentRose": "وردي",
+  "settingsFont": "خط النص",
+  "settingsTextSize": "حجم النص",
+  "sizeSmall": "صغير",
+  "sizeMedium": "متوسط",
+  "sizeLarge": "كبير",
+  "sizeExtraLarge": "كبير جدًا",
+  "settingsPreview": "هكذا يبدو نص اللعبة.",
+  "settingsSound": "الصوت",
+  "soundTurnOn": "تشغيل الصوت",
+  "soundTurnOff": "إيقاف الصوت",
+  "musicTurnOn": "تشغيل الموسيقى",
+  "musicTurnOff": "إيقاف الموسيقى",
+  "music": "الموسيقى",
+  "musicHint": "موسيقى أصلية تعزفها اللعبة نفسها. متوقفة في البداية.",
+  "themeToLight": "التبديل إلى الوضع الفاتح",
+  "themeToDark": "التبديل إلى الوضع الداكن",
+  "soundEffects": "المؤثرات الصوتية",
+  "soundEffectsHint": "أصوات الحل والخطأ والقطع والتخطي. متوقفة في البداية.",
+  "settingsSignedInAs": "تم تسجيل الدخول باسم {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "لباد",
+  "themeCosmic": "كوني",
+  "themeMinimal": "بسيط",
+  "levelEasy": "سهل",
+  "levelIntermediate": "متوسط",
+  "levelAdvanced": "متقدم",
+  "levelHard": "صعب",
+  "gameInstructions": "اسحب القطع لتكوين مساواة صحيحة بالأرقام الأربعة.",
+  "gameRemoveHint": "لإزالة قطعة، اسحبها خارج التعبير أو انقر عليها مرتين.",
+  "gameEqualsHolder": "اسحب = إلى التعبير",
+  "gamePreviewEmpty": "تظهر الصيغة هنا أثناء بنائها.",
+  "gameCheck": "تحقّق",
+  "gameClear": "امسح",
+  "gameSkip": "تخطَّ",
+  "gameNext": "العدد التالي",
+  "solvedDialogTitle": "أحسنت!",
+  "verdictCorrect": "صحيح! كلا الطرفين يساوي {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "ليس بعد: الطرف الأيسر يساوي {left} والطرف الأيمن يساوي {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "تم الحل!",
+  "errMissingEquals": "ضع علامة = في التعبير.",
+  "errMultipleEquals": "استخدم علامة = واحدة فقط.",
+  "errEmptyLeft": "ينقص شيء على يسار علامة =.",
+  "errEmptyRight": "ينقص شيء على يمين علامة =.",
+  "errDigitsMismatch": "يجب أن تبقى الأرقام الأربعة بترتيبها الأصلي.",
+  "errOperatorNotAllowed": "هذا العامل غير متاح في هذا المستوى.",
+  "errMissingOperator": "ينقص عامل هنا. الأرقام لا تلتصق: 2 3 ليست 23.",
+  "errMissingOperand": "ينقص عدد أو تعبير بجانب هذا العامل.",
+  "errUnclosedGroup": "فُتحت هذه المجموعة ولم تُغلق.",
+  "errUnexpectedCloser": "هذا الإغلاق لا يطابق أي فتح.",
+  "errMisplacedFactorial": "يجب أن تأتي ! مباشرة بعد عدد أو مجموعة.",
+  "errDivisionByZero": "لا يمكن القسمة على صفر.",
+  "errNonIntegerDivision": "في هذا المستوى يجب أن تعطي القسمة عددًا صحيحًا.",
+  "errNegativeSqrt": "الأعداد السالبة ليس لها جذر تربيعي.",
+  "errInvalidFactorial": "المضروب موجود فقط للأعداد الصحيحة غير السالبة.",
+  "errFactorialTooLarge": "المضروب كبير جدًا (الحد الأقصى {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "هذه العملية لا تعطي عددًا صالحًا.",
+  "opPlus": "جمع",
+  "opMinus": "طرح أو إشارة سالبة",
+  "opTimes": "ضرب",
+  "opDivide": "قسمة",
+  "opPower": "أس",
+  "opSqrt": "جذر تربيعي",
+  "opCbrt": "جذر تكعيبي",
+  "opFactorial": "مضروب",
+  "opParenOpen": "فتح قوس",
+  "opParenClose": "إغلاق قوس",
+  "opAbsOpen": "فتح القيمة المطلقة",
+  "opAbsClose": "إغلاق القيمة المطلقة",
+  "opFloorOpen": "فتح التقريب للأسفل",
+  "opFloorClose": "إغلاق التقريب للأسفل",
+  "opCeilOpen": "فتح التقريب للأعلى",
+  "opCeilClose": "إغلاق التقريب للأعلى",
+  "opEquals": "يساوي",
+  "loginGuest": "العب دون تسجيل الدخول",
+  "loginGuestHint": "بدون حساب يبقى تقدمك على هذا الجهاز فقط.",
+  "accountTitle": "الحساب",
+  "accountButton": "الحساب",
+  "guestTitle": "أنت تلعب كضيف",
+  "guestPrompt": "سجّل الدخول أو أنشئ حسابًا لحفظ أرقامك في السحابة ودخول الترتيب والشراء من المتجر.",
+  "guestSignIn": "تسجيل الدخول أو إنشاء حساب",
+  "shopNeedsAccount": "سجّل الدخول بحساب للشراء من المتجر.",
+  "close": "إغلاق",
+  "loginOr": "أو",
+  "signOutError": "تعذّر تسجيل الخروج. حاول مرة أخرى.",
+  "loginNoAccount": "ليس لديك حساب؟",
+  "loginCreateAccount": "إنشاء حساب",
+  "loginHasAccount": "لديك حساب بالفعل؟",
+  "loginSignInInstead": "تسجيل الدخول"
+}

@@ -1,0 +1,283 @@
+{
+  "@@locale": "pa",
+  "appTitle": "Emplake",
+  "loginSubtitle": "حل کیتے نمبر سانبھن لئی سائن ان کرو۔",
+  "registerSubtitle": "جیہڑے نمبر تسیں حل کرو اوہناں نوں سانبھن لئی اکاؤنٹ بناؤ۔",
+  "loginTeam": "بنان والے",
+  "signOut": "سائن آؤٹ",
+  "loadingSolved": "تہاڈے نمبر لوڈ ہو رہے نیں…",
+  "solvedLoadError": "حل کیتے نمبر لوڈ نہیں ہو سکے۔ نویں حل فیر وی سانبھے جان گے۔",
+  "navPlay": "کھیڈو",
+  "navHelp": "مدد",
+  "navSettings": "ترتیباں",
+  "helpTitle": "کیویں کھیڈنا اے",
+  "helpRuleGoal": "نمبر دے 4 ہندسیاں نوں اوسے ترتیب وچ ورت کے اک ٹھیک مساوات بناؤ۔",
+  "helpRuleDrag": "آپریٹراں نوں ہندسیاں توں پہلاں، وچکار یا بعد وچ کھچو۔ کوئی ٹکڑا ہٹان لئی اوہنوں باہر کھچو یا دو وار ٹھپو۔",
+  "helpRuleEquals": "= دا نشان اکو ٹکڑا اے: اوہنوں اوتھے رکھو جتھے مساوات دو حصیاں وچ ونڈی جاندی اے۔",
+  "helpRuleNoJoin": "ہندسے آپس وچ نہیں جڑدے: 2 3 دا مطلب 23 نہیں۔ دو ہندسیاں وچکار ہمیشہ اک آپریٹر ہونا چاہیدا اے۔",
+  "helpRuleLevels": "پدھر جنا اوکھا، آپریٹر اونے گھٹ۔ صرف سوکھے پدھر تے اوہ ونڈ چلدی اے جیہدا جواب پورا عدد نہ ہووے۔",
+  "helpRuleSolved": "تہاڈا حل کیتا ہر نمبر تہاڈے اکاؤنٹ وچ سانبھیا جاندا اے تے اوس پدھر تے فیر نہیں آؤندا۔ پھس جاؤ تے چھڈو دباؤ۔",
+  "helpClose": "سمجھ گیا",
+  "helpRuleScore": "ہر حل کیتا نمبر پدھر دے حساب نال پوائنٹ دیندا اے: سوکھا 1، وچکارلا 2، اگیرا 3 تے اوکھا 5۔ تہاڈا اسکور اکاؤنٹ وچ سانبھیا جاندا اے۔",
+  "helpRuleShop": "دکان وچ پوائنٹ خرچ کر کے مسخرے دے کپڑے تے جت دے اثر خریدو۔ درجہ بندی تہاڈے کمائے سارے پوائنٹ گندی اے، خرچ کیتے وی۔",
+  "navScores": "اسکور",
+  "navShop": "دکان",
+  "cancel": "منسوخ کرو",
+  "save": "سانبھو",
+  "earnedLabel": "{points, plural, other{{points} پوائنٹ کمائے}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{بقایا: {points} پوائنٹ}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "اسکور",
+  "scoresRanking": "کل درجہ بندی",
+  "scoresMine": "میرے نمبر",
+  "rankingNickname": "تہاڈا اچا ناں: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "بدلو",
+  "rankingNote": "درجہ بندی ہر کھڈاری دے کمائے سارے پوائنٹاں نال ہوندی اے؛ دکان وچ خرچ کرن نال کسے دی تھاں نہیں ڈگدی۔",
+  "rankingLoadError": "درجہ بندی لوڈ نہیں ہو سکی۔",
+  "rankingEmpty": "حالے کسے نے پوائنٹ نہیں کمائے۔ پہلے تسیں بنو!",
+  "rankingYou": "تسیں",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "درجہ بندی وچ تہاڈا اچا ناں",
+  "nicknameHint": "1 توں 20 اکھر",
+  "shopTitle": "دکان",
+  "shopSkins": "مسخرے دے کپڑے",
+  "shopEffects": "جت دا اثر",
+  "shopEffectsHint": "جدوں تسیں نمبر حل کردے او تے اسکرین تے ایہ دسدا اے۔ ویکھن لئی ازماؤ دباؤ۔",
+  "shopBuy": "{price, plural, =0{مفت} other{خریدو · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{ہور {points} چاہیدے}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "ورتو",
+  "shopEquipped": "ورتیا جا رہیا اے",
+  "shopTry": "ازماؤ",
+  "shopBought": "خرید لیا! ہن ورتیا جا رہیا اے۔",
+  "shopNotEnough": "پوائنٹ پورے نہیں۔",
+  "shopBuyError": "خریداری پوری نہیں ہو سکی۔ فیر کوشش کرو۔",
+  "skinClassic": "کلاسک",
+  "skinWizard": "جادوگر",
+  "skinRobot": "روبوٹ",
+  "skinPirate": "سمندری ڈاکو",
+  "skinNinja": "ننجا",
+  "skinAstronaut": "خلا باز",
+  "skinSkeleton": "پنجر",
+  "effectClowns": "مسخرے",
+  "effectConfetti": "رنگلے کاغذ",
+  "effectStars": "تارے",
+  "effectCoins": "سکیاں دا مینہ",
+  "effectFireworks": "آتش بازی",
+  "musicVolume": "موسیقی دی آواز",
+  "soundVolume": "اثراں دی آواز",
+  "scoreTitle": "پوائنٹ",
+  "historySolvedCount": "{count, plural, =0{حالے کوئی نمبر حل نہیں ہویا} other{{count} نمبر حل ہوئے}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} پوائنٹ}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "تسیں حالے کوئی نمبر حل نہیں کیتا۔ تہاڈے حل ایتھے دسن گے۔",
+  "historyLoadError": "تاریخ لوڈ نہیں ہو سکی۔",
+  "settingsTitle": "ترتیباں",
+  "settingsTheme": "تھیم",
+  "settingsLanguage": "بولی",
+  "settingsAccount": "اکاؤنٹ",
+  "settingsMode": "شکل",
+  "modeSystem": "سسٹم",
+  "modeLight": "چانن",
+  "modeDark": "ہنیرا",
+  "settingsAccent": "خاص رنگ",
+  "accentTheme": "تھیم دا",
+  "accentCoral": "مونگا",
+  "accentSky": "اسمانی",
+  "accentMint": "پودینہ",
+  "accentViolet": "بنفشی",
+  "accentRose": "گلابی",
+  "settingsFont": "لکھت دا فونٹ",
+  "settingsTextSize": "لکھت دا سائز",
+  "sizeSmall": "نکا",
+  "sizeMedium": "وچکارلا",
+  "sizeLarge": "وڈا",
+  "sizeExtraLarge": "بہت وڈا",
+  "settingsPreview": "کھیڈ دی لکھت انج دسے گی۔",
+  "settingsSound": "آواز",
+  "soundTurnOn": "آواز چلاؤ",
+  "soundTurnOff": "آواز بند کرو",
+  "musicTurnOn": "موسیقی چلاؤ",
+  "musicTurnOff": "موسیقی بند کرو",
+  "music": "موسیقی",
+  "musicHint": "اصل موسیقی جیہڑی کھیڈ آپ وجاندی اے۔ شروع وچ بند ہوندی اے۔",
+  "themeToLight": "چانن موڈ تے جاؤ",
+  "themeToDark": "ہنیرے موڈ تے جاؤ",
+  "soundEffects": "آواز دے اثر",
+  "soundEffectsHint": "ٹھیک، غلط، ٹکڑیاں تے چھڈن دیاں آوازاں۔ شروع وچ بند ہوندیاں نیں۔",
+  "settingsSignedInAs": "{email} وجوں سائن ان",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "فیلٹ",
+  "themeCosmic": "کائناتی",
+  "themeMinimal": "سادہ",
+  "levelEasy": "سوکھا",
+  "levelIntermediate": "وچکارلا",
+  "levelAdvanced": "اگیرا",
+  "levelHard": "اوکھا",
+  "gameInstructions": "4 ہندسیاں نال ٹھیک مساوات بنان لئی ٹکڑے کھچو۔",
+  "gameRemoveHint": "کوئی ٹکڑا ہٹان لئی اوہنوں عبارت توں باہر کھچو یا دو وار ٹھپو۔",
+  "gameEqualsHolder": "= نوں عبارت وچ کھچو",
+  "gamePreviewEmpty": "جیویں جیویں تسیں بناؤ گے، فارمولا ایتھے دسے گا۔",
+  "gameCheck": "جانچو",
+  "gameClear": "صاف کرو",
+  "gameSkip": "چھڈو",
+  "gameNext": "اگلا نمبر",
+  "solvedDialogTitle": "ٹھیک!",
+  "verdictCorrect": "ٹھیک! دوویں پاسے {value} اے۔",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "حالے نہیں: کھبا پاسا {left} تے سجا پاسا {right} اے۔",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "حل ہو گیا!",
+  "errMissingEquals": "عبارت وچ = دا نشان لاؤ۔",
+  "errMultipleEquals": "صرف اک = دا نشان ورتو۔",
+  "errEmptyLeft": "= دے کھبے پاسے کجھ گھٹ اے۔",
+  "errEmptyRight": "= دے سجے پاسے کجھ گھٹ اے۔",
+  "errDigitsMismatch": "چارے ہندسے اپنی اصل ترتیب وچ رہنے چاہیدے نیں۔",
+  "errOperatorNotAllowed": "ایہ آپریٹر ایس پدھر تے نہیں ملدا۔",
+  "errMissingOperator": "ایتھے اک آپریٹر گھٹ اے۔ ہندسے آپس وچ نہیں جڑدے: 2 3 دا مطلب 23 نہیں۔",
+  "errMissingOperand": "ایس آپریٹر دے نال کوئی نمبر یا عبارت گھٹ اے۔",
+  "errUnclosedGroup": "ایہ ٹولی کھولی گئی پر بند نہیں کیتی گئی۔",
+  "errUnexpectedCloser": "ایہ بندش کسے کھلن نال نہیں رلدی۔",
+  "errMisplacedFactorial": "! دا نشان کسے نمبر یا ٹولی دے فوراً بعد آؤنا چاہیدا اے۔",
+  "errDivisionByZero": "صفر نال ونڈ نہیں ہو سکدی۔",
+  "errNonIntegerDivision": "ایس پدھر تے ونڈ دا جواب پورا عدد ہونا چاہیدا اے۔",
+  "errNegativeSqrt": "منفی عدداں دا جذر المربع نہیں ہوندا۔",
+  "errInvalidFactorial": "فیکٹوریل صرف غیر منفی پورے عدداں دا ہوندا اے۔",
+  "errFactorialTooLarge": "فیکٹوریل بہت وڈا اے (ودھ توں ودھ {max}!)۔",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "ایس حساب نال کوئی ٹھیک نمبر نہیں نکلدا۔",
+  "opPlus": "جمع",
+  "opMinus": "تفریق یا منفی دا نشان",
+  "opTimes": "ضرب",
+  "opDivide": "ونڈ",
+  "opPower": "قوت",
+  "opSqrt": "جذر المربع",
+  "opCbrt": "جذر المکعب",
+  "opFactorial": "فیکٹوریل",
+  "opParenOpen": "قوس کھولو",
+  "opParenClose": "قوس بند کرو",
+  "opAbsOpen": "مطلق قدر کھولو",
+  "opAbsClose": "مطلق قدر بند کرو",
+  "opFloorOpen": "تھلے ول گول کرنا کھولو",
+  "opFloorClose": "تھلے ول گول کرنا بند کرو",
+  "opCeilOpen": "اتے ول گول کرنا کھولو",
+  "opCeilClose": "اتے ول گول کرنا بند کرو",
+  "opEquals": "برابر",
+  "loginGuest": "سائن ان کیتے بغیر کھیڈو",
+  "loginGuestHint": "اکاؤنٹ توں بغیر تہاڈی ترقی صرف ایسے ڈیوائس تے رہے گی۔",
+  "accountTitle": "اکاؤنٹ",
+  "accountButton": "اکاؤنٹ",
+  "guestTitle": "تسیں پروہنے وجوں کھیڈ رہے او",
+  "guestPrompt": "اپنے نمبر کلاؤڈ وچ سانبھن، درجہ بندی وچ رلن تے دکان توں خریدن لئی سائن ان کرو یا اکاؤنٹ بناؤ۔",
+  "guestSignIn": "سائن ان کرو یا اکاؤنٹ بناؤ",
+  "shopNeedsAccount": "دکان توں خریدن لئی اکاؤنٹ وچ سائن ان کرو۔",
+  "close": "بند کرو",
+  "loginOr": "یا",
+  "signOutError": "سائن آؤٹ نہیں ہو سکیا۔ فیر کوشش کرو۔",
+  "loginNoAccount": "اکاؤنٹ نہیں اے؟",
+  "loginCreateAccount": "اکاؤنٹ بناؤ",
+  "loginHasAccount": "پہلاں توں اکاؤنٹ اے؟",
+  "loginSignInInstead": "سائن ان",
+  "fuiSignIn": "سائن ان",
+  "fuiRegister": "اکاؤنٹ بناؤ",
+  "fuiEmail": "ای میل",
+  "fuiPassword": "پاس ورڈ",
+  "fuiConfirmPassword": "پاس ورڈ دی تصدیق کرو",
+  "fuiForgotPassword": "پاس ورڈ بھل گئے؟",
+  "fuiForgotPasswordTitle": "پاس ورڈ بھل گئے",
+  "fuiForgotPasswordHint": "اپنا ای میل لکھو، اسیں پاس ورڈ ری سیٹ کرن دا لنک گھلاں گے۔",
+  "fuiResetPassword": "پاس ورڈ ری سیٹ کرو",
+  "fuiGoBack": "پچھے جاؤ",
+  "fuiResetEmailSent": "اسیں پاس ورڈ ری سیٹ کرن دے لنک نال ای میل گھل دتی اے۔ اپنا ان باکس ویکھو۔",
+  "fuiSignInWithGoogle": "Google نال سائن ان کرو",
+  "fuiEmailRequired": "ای میل ضروری اے",
+  "fuiEmailInvalid": "ایہ ٹھیک ای میل نہیں",
+  "fuiPasswordRequired": "پاس ورڈ ضروری اے",
+  "fuiConfirmPasswordRequired": "پاس ورڈ دی تصدیق کرو",
+  "fuiPasswordsDontMatch": "پاس ورڈ نہیں رلدے",
+  "fuiWrongPassword": "غلط پاس ورڈ، یا اکاؤنٹ دا کوئی پاس ورڈ نہیں",
+  "fuiUserNotFound": "ایس ای میل دا کوئی اکاؤنٹ نہیں",
+  "fuiEmailTaken": "ایس ای میل دا اکاؤنٹ پہلاں توں موجود اے",
+  "fuiWeakPassword": "پاس ورڈ وچ گھٹ توں گھٹ 6 اکھر ہونے چاہیدے نیں",
+  "fuiUnknownError": "کجھ غلط ہو گیا۔ فیر کوشش کرو۔"
+}

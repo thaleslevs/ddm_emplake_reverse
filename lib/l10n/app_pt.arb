@@ -1,21 +1,15 @@
 {
   "@@locale": "pt",
   "appTitle": "Emplake",
-
   "loginSubtitle": "Entre para guardar os números que você já resolveu.",
   "registerSubtitle": "Crie uma conta para guardar os números que você resolver.",
   "loginTeam": "Desenvolvido por",
-  "languagePortuguese": "Português",
-  "languageEnglish": "English",
   "signOut": "Sair",
   "loadingSolved": "Carregando seus números…",
   "solvedLoadError": "Não deu para carregar seus números resolvidos. Os próximos acertos continuam sendo salvos.",
-
   "navPlay": "Jogar",
-  "navHistory": "Histórico",
   "navHelp": "Ajuda",
   "navSettings": "Configurações",
-
   "helpTitle": "Como jogar",
   "helpRuleGoal": "Monte uma igualdade verdadeira usando os 4 dígitos do número, na ordem em que aparecem.",
   "helpRuleDrag": "Arraste operadores para antes, entre ou depois dos dígitos. Para tirar uma peça, arraste-a para fora ou toque nela duas vezes.",
@@ -25,42 +19,73 @@
   "helpRuleSolved": "Cada número resolvido fica salvo na sua conta e não volta a aparecer naquele nível. Se travar, use Pular.",
   "helpClose": "Entendi",
   "helpRuleScore": "Cada número resolvido vale pontos conforme o nível: Fácil 1, Intermediário 2, Avançado 3 e Difícil 5. A pontuação fica salva na sua conta.",
-
   "helpRuleShop": "Gaste pontos na Loja em skins para os palhaços e efeitos de acerto. O ranking conta todos os pontos que você já ganhou, mesmo os que gastou.",
-
   "navScores": "Placar",
   "navShop": "Loja",
   "cancel": "Cancelar",
   "save": "Salvar",
-
   "earnedLabel": "{points, plural, =0{0 pontos ganhos} =1{1 ponto ganho} other{{points} pontos ganhos}}",
-  "@earnedLabel": { "placeholders": { "points": { "type": "int" } } },
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
   "balanceLabel": "{points, plural, =0{Saldo: 0 pontos} =1{Saldo: 1 ponto} other{Saldo: {points} pontos}}",
-  "@balanceLabel": { "placeholders": { "points": { "type": "int" } } },
-
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
   "scoresTitle": "Placar",
   "scoresRanking": "Ranking geral",
   "scoresMine": "Meus números",
   "rankingNickname": "Seu apelido: {name}",
-  "@rankingNickname": { "placeholders": { "name": { "type": "String" } } },
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "rankingEditNickname": "Mudar",
   "rankingNote": "O ranking usa todos os pontos que cada jogador já ganhou; gastar na loja não tira ninguém do lugar.",
   "rankingLoadError": "Não deu para carregar o ranking.",
   "rankingEmpty": "Ninguém pontuou ainda. Seja o primeiro!",
   "rankingYou": "você",
   "rankingPosition": "{position}º",
-  "@rankingPosition": { "placeholders": { "position": { "type": "int" } } },
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
   "nicknameDialogTitle": "Seu apelido no ranking",
   "nicknameHint": "De 1 a 20 caracteres",
-
   "shopTitle": "Loja",
   "shopSkins": "Skins dos palhaços",
   "shopEffects": "Efeito de acerto",
   "shopEffectsHint": "O que aparece na tela quando você acerta. Toque em Testar para ver.",
   "shopBuy": "{price, plural, =0{Grátis} other{Comprar · {price}}}",
-  "@shopBuy": { "placeholders": { "price": { "type": "int" } } },
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
   "shopMissing": "{points, plural, =0{Faltam 0} =1{Falta 1} other{Faltam {points}}}",
-  "@shopMissing": { "placeholders": { "points": { "type": "int" } } },
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
   "shopEquip": "Usar",
   "shopEquipped": "Em uso",
   "shopTry": "Testar",
@@ -79,22 +104,27 @@
   "effectStars": "Estrelas",
   "effectCoins": "Chuva de moedas",
   "effectFireworks": "Fogos de artifício",
-
   "musicVolume": "Volume da música",
   "soundVolume": "Volume dos efeitos",
-
   "scoreTitle": "Pontos",
-  "scoreLabel": "{score, plural, =0{0 pontos} =1{1 ponto} other{{score} pontos}}",
-  "@scoreLabel": { "placeholders": { "score": { "type": "int" } } },
   "historySolvedCount": "{count, plural, =0{Nenhum número resolvido ainda} =1{1 número resolvido} other{{count} números resolvidos}}",
-  "@historySolvedCount": { "placeholders": { "count": { "type": "int" } } },
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "pointsGained": "{points, plural, =0{+0 pontos} =1{+1 ponto} other{+{points} pontos}}",
-  "@pointsGained": { "placeholders": { "points": { "type": "int" } } },
-
-  "historyTitle": "Histórico",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
   "historyEmpty": "Você ainda não resolveu nenhum número. Os acertos aparecem aqui.",
   "historyLoadError": "Não deu para carregar o histórico.",
-
   "settingsTitle": "Configurações",
   "settingsTheme": "Tema",
   "settingsLanguage": "Idioma",
@@ -129,19 +159,20 @@
   "soundEffects": "Efeitos sonoros",
   "soundEffectsHint": "Sons de acerto, erro, peças e pular. Começa desligado.",
   "settingsSignedInAs": "Conectado como {email}",
-  "@settingsSignedInAs": { "placeholders": { "email": { "type": "String" } } },
-
-  "themeTooltip": "Trocar tema (atual: {name})",
-  "@themeTooltip": { "placeholders": { "name": { "type": "String" } } },
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
   "themeFelt": "Feltro",
   "themeCosmic": "Cósmico",
   "themeMinimal": "Minimalista",
-
   "levelEasy": "Fácil",
   "levelIntermediate": "Intermediário",
   "levelAdvanced": "Avançado",
   "levelHard": "Difícil",
-
   "gameInstructions": "Arraste as peças para formar uma igualdade verdadeira com os 4 dígitos.",
   "gameRemoveHint": "Para remover uma peça, arraste-a para fora da expressão ou toque nela duas vezes.",
   "gameEqualsHolder": "Arraste o = para a expressão",
@@ -151,15 +182,26 @@
   "gameSkip": "Pular",
   "gameNext": "Próximo número",
   "solvedDialogTitle": "Acertou!",
-  "gameNumberLabel": "Número {number}",
-  "@gameNumberLabel": { "placeholders": { "number": { "type": "String" } } },
-
   "verdictCorrect": "Correto! Os dois lados valem {value}.",
-  "@verdictCorrect": { "placeholders": { "value": { "type": "String" } } },
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
   "verdictIncorrect": "Ainda não: a esquerda vale {left} e a direita vale {right}.",
-  "@verdictIncorrect": { "placeholders": { "left": { "type": "String" }, "right": { "type": "String" } } },
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
   "solvedTitle": "Resolvido!",
-
   "errMissingEquals": "Coloque o sinal de = na expressão.",
   "errMultipleEquals": "Use apenas um sinal de =.",
   "errEmptyLeft": "Falta uma expressão à esquerda do =.",
@@ -176,9 +218,14 @@
   "errNegativeSqrt": "Não existe raiz quadrada de número negativo.",
   "errInvalidFactorial": "O fatorial só existe para inteiros não negativos.",
   "errFactorialTooLarge": "Fatorial grande demais (o máximo é {max}!).",
-  "@errFactorialTooLarge": { "placeholders": { "max": { "type": "int" } } },
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
   "errUndefinedResult": "Esta conta não resulta em um número válido.",
-
   "opPlus": "Soma",
   "opMinus": "Subtração ou sinal negativo",
   "opTimes": "Multiplicação",
@@ -196,7 +243,6 @@
   "opCeilOpen": "Abre teto (arredonda para cima)",
   "opCeilClose": "Fecha teto",
   "opEquals": "Igual",
-
   "loginGuest": "Jogar sem entrar",
   "loginGuestHint": "Sem conta, seu progresso fica só neste aparelho.",
   "accountTitle": "Conta",
@@ -211,5 +257,27 @@
   "loginNoAccount": "Não tem uma conta?",
   "loginCreateAccount": "Criar conta",
   "loginHasAccount": "Já tem uma conta?",
-  "loginSignInInstead": "Entrar"
+  "loginSignInInstead": "Entrar",
+  "fuiSignIn": "Entrar",
+  "fuiRegister": "Criar conta",
+  "fuiEmail": "E-mail",
+  "fuiPassword": "Senha",
+  "fuiConfirmPassword": "Confirme a senha",
+  "fuiForgotPassword": "Esqueceu a senha?",
+  "fuiForgotPasswordTitle": "Esqueceu a senha",
+  "fuiForgotPasswordHint": "Informe seu e-mail e enviaremos um link para redefinir a senha.",
+  "fuiResetPassword": "Redefinir senha",
+  "fuiGoBack": "Voltar",
+  "fuiResetEmailSent": "Enviamos um e-mail com o link para redefinir a senha. Confira sua caixa de entrada.",
+  "fuiSignInWithGoogle": "Entrar com o Google",
+  "fuiEmailRequired": "Informe o e-mail",
+  "fuiEmailInvalid": "Este não é um e-mail válido",
+  "fuiPasswordRequired": "Informe a senha",
+  "fuiConfirmPasswordRequired": "Confirme a senha",
+  "fuiPasswordsDontMatch": "As senhas não são iguais",
+  "fuiWrongPassword": "Senha errada ou conta sem senha",
+  "fuiUserNotFound": "Não existe conta com este e-mail",
+  "fuiEmailTaken": "Já existe uma conta com este e-mail",
+  "fuiWeakPassword": "A senha precisa ter pelo menos 6 caracteres",
+  "fuiUnknownError": "Algo deu errado. Tente de novo."
 }

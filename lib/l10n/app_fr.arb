@@ -1,0 +1,261 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Connecte-toi pour garder les nombres que tu as déjà résolus.",
+  "registerSubtitle": "Crée un compte pour garder les nombres que tu résous.",
+  "loginTeam": "Réalisé par",
+  "signOut": "Se déconnecter",
+  "loadingSolved": "Chargement de tes nombres…",
+  "solvedLoadError": "Impossible de charger tes nombres résolus. Les prochaines réussites seront quand même enregistrées.",
+  "navPlay": "Jouer",
+  "navHelp": "Aide",
+  "navSettings": "Réglages",
+  "helpTitle": "Comment jouer",
+  "helpRuleGoal": "Forme une égalité vraie avec les 4 chiffres du nombre, dans l'ordre où ils apparaissent.",
+  "helpRuleDrag": "Fais glisser des opérateurs avant, entre ou après les chiffres. Pour retirer une pièce, fais-la glisser dehors ou touche-la deux fois.",
+  "helpRuleEquals": "Le signe = est une seule pièce : place-le là où l'égalité se sépare.",
+  "helpRuleNoJoin": "Les chiffres ne se collent pas : 2 3 ne fait pas 23. Il faut toujours un opérateur entre deux chiffres.",
+  "helpRuleLevels": "Plus le niveau est difficile, moins il y a d'opérateurs. Seul Facile accepte les divisions qui ne tombent pas juste.",
+  "helpRuleSolved": "Chaque nombre résolu est enregistré sur ton compte et ne revient plus à ce niveau. Si tu bloques, utilise Passer.",
+  "helpClose": "Compris",
+  "helpRuleScore": "Chaque nombre résolu rapporte des points selon le niveau : Facile 1, Intermédiaire 2, Avancé 3 et Difficile 5. Ton score est enregistré sur ton compte.",
+  "helpRuleShop": "Dépense tes points dans la Boutique pour des costumes de clowns et des effets de victoire. Le classement compte tous les points gagnés, même ceux dépensés.",
+  "navScores": "Scores",
+  "navShop": "Boutique",
+  "cancel": "Annuler",
+  "save": "Enregistrer",
+  "earnedLabel": "{points, plural, =1{{points} point gagné} other{{points} points gagnés}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, =1{Solde : {points} point} other{Solde : {points} points}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Scores",
+  "scoresRanking": "Classement général",
+  "scoresMine": "Mes nombres",
+  "rankingNickname": "Ton pseudo : {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Changer",
+  "rankingNote": "Le classement compte tous les points gagnés par chaque joueur ; dépenser à la boutique ne fait reculer personne.",
+  "rankingLoadError": "Impossible de charger le classement.",
+  "rankingEmpty": "Personne n'a encore marqué. Sois le premier !",
+  "rankingYou": "toi",
+  "rankingPosition": "{position}e",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Ton pseudo dans le classement",
+  "nicknameHint": "De 1 à 20 caractères",
+  "shopTitle": "Boutique",
+  "shopSkins": "Costumes des clowns",
+  "shopEffects": "Effet de victoire",
+  "shopEffectsHint": "Ce qui apparaît à l'écran quand tu réussis. Touche Essayer pour le voir.",
+  "shopBuy": "{price, plural, =0{Gratuit} other{Acheter · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, =1{Il manque {points}} other{Il manque {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Utiliser",
+  "shopEquipped": "Utilisé",
+  "shopTry": "Essayer",
+  "shopBought": "Acheté ! Il est déjà utilisé.",
+  "shopNotEnough": "Pas assez de points.",
+  "shopBuyError": "Impossible de terminer l'achat. Réessaie.",
+  "skinClassic": "Classique",
+  "skinWizard": "Magicien",
+  "skinRobot": "Robot",
+  "skinPirate": "Pirate",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Astronaute",
+  "skinSkeleton": "Squelette",
+  "effectClowns": "Clowns",
+  "effectConfetti": "Confettis",
+  "effectStars": "Étoiles",
+  "effectCoins": "Pluie de pièces",
+  "effectFireworks": "Feu d'artifice",
+  "musicVolume": "Volume de la musique",
+  "soundVolume": "Volume des effets",
+  "scoreTitle": "Points",
+  "historySolvedCount": "{count, plural, =0{Aucun nombre résolu pour l'instant} =1{{count} nombre résolu} other{{count} nombres résolus}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, =1{+{points} point} other{+{points} points}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Tu n'as encore résolu aucun nombre. Tes réussites apparaissent ici.",
+  "historyLoadError": "Impossible de charger l'historique.",
+  "settingsTitle": "Réglages",
+  "settingsTheme": "Thème",
+  "settingsLanguage": "Langue",
+  "settingsAccount": "Compte",
+  "settingsMode": "Apparence",
+  "modeSystem": "Système",
+  "modeLight": "Clair",
+  "modeDark": "Sombre",
+  "settingsAccent": "Couleur d'accent",
+  "accentTheme": "Du thème",
+  "accentCoral": "Corail",
+  "accentSky": "Ciel",
+  "accentMint": "Menthe",
+  "accentViolet": "Violet",
+  "accentRose": "Rose",
+  "settingsFont": "Police du texte",
+  "settingsTextSize": "Taille du texte",
+  "sizeSmall": "Petite",
+  "sizeMedium": "Moyenne",
+  "sizeLarge": "Grande",
+  "sizeExtraLarge": "Très grande",
+  "settingsPreview": "Voici à quoi ressemble le texte du jeu.",
+  "settingsSound": "Son",
+  "soundTurnOn": "Activer le son",
+  "soundTurnOff": "Couper le son",
+  "musicTurnOn": "Activer la musique",
+  "musicTurnOff": "Couper la musique",
+  "music": "Musique",
+  "musicHint": "Bande originale, jouée par le jeu lui-même. Désactivée au départ.",
+  "themeToLight": "Passer en mode clair",
+  "themeToDark": "Passer en mode sombre",
+  "soundEffects": "Effets sonores",
+  "soundEffectsHint": "Sons de réussite, d'erreur, des pièces et pour passer. Désactivés au départ.",
+  "settingsSignedInAs": "Connecté en tant que {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Feutre",
+  "themeCosmic": "Cosmique",
+  "themeMinimal": "Minimaliste",
+  "levelEasy": "Facile",
+  "levelIntermediate": "Intermédiaire",
+  "levelAdvanced": "Avancé",
+  "levelHard": "Difficile",
+  "gameInstructions": "Fais glisser les pièces pour former une égalité vraie avec les 4 chiffres.",
+  "gameRemoveHint": "Pour retirer une pièce, fais-la glisser hors de l'expression ou touche-la deux fois.",
+  "gameEqualsHolder": "Fais glisser le = dans l'expression",
+  "gamePreviewEmpty": "La formule apparaît ici pendant que tu la construis.",
+  "gameCheck": "Vérifier",
+  "gameClear": "Effacer",
+  "gameSkip": "Passer",
+  "gameNext": "Nombre suivant",
+  "solvedDialogTitle": "Bravo !",
+  "verdictCorrect": "Correct ! Les deux côtés valent {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Pas encore : le côté gauche vaut {left} et le côté droit vaut {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Résolu !",
+  "errMissingEquals": "Place le signe = dans l'expression.",
+  "errMultipleEquals": "Utilise un seul signe =.",
+  "errEmptyLeft": "Il manque quelque chose à gauche du =.",
+  "errEmptyRight": "Il manque quelque chose à droite du =.",
+  "errDigitsMismatch": "Les quatre chiffres doivent rester dans leur ordre d'origine.",
+  "errOperatorNotAllowed": "Cet opérateur n'est pas disponible à ce niveau.",
+  "errMissingOperator": "Il manque un opérateur ici. Les chiffres ne se collent pas : 2 3 ne fait pas 23.",
+  "errMissingOperand": "Il manque un nombre ou une expression à côté de cet opérateur.",
+  "errUnclosedGroup": "Ce groupe a été ouvert mais jamais fermé.",
+  "errUnexpectedCloser": "Cette fermeture ne correspond à aucune ouverture.",
+  "errMisplacedFactorial": "Le ! doit venir juste après un nombre ou un groupe.",
+  "errDivisionByZero": "On ne peut pas diviser par zéro.",
+  "errNonIntegerDivision": "À ce niveau, les divisions doivent donner un nombre entier.",
+  "errNegativeSqrt": "Les nombres négatifs n'ont pas de racine carrée.",
+  "errInvalidFactorial": "La factorielle n'existe que pour les entiers positifs ou nuls.",
+  "errFactorialTooLarge": "Factorielle trop grande (le maximum est {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Ce calcul ne donne pas un nombre valide.",
+  "opPlus": "Addition",
+  "opMinus": "Soustraction ou signe négatif",
+  "opTimes": "Multiplication",
+  "opDivide": "Division",
+  "opPower": "Puissance",
+  "opSqrt": "Racine carrée",
+  "opCbrt": "Racine cubique",
+  "opFactorial": "Factorielle",
+  "opParenOpen": "Ouvrir la parenthèse",
+  "opParenClose": "Fermer la parenthèse",
+  "opAbsOpen": "Ouvrir la valeur absolue",
+  "opAbsClose": "Fermer la valeur absolue",
+  "opFloorOpen": "Ouvrir la partie entière (arrondi vers le bas)",
+  "opFloorClose": "Fermer la partie entière",
+  "opCeilOpen": "Ouvrir le plafond (arrondi vers le haut)",
+  "opCeilClose": "Fermer le plafond",
+  "opEquals": "Égal",
+  "loginGuest": "Jouer sans se connecter",
+  "loginGuestHint": "Sans compte, ta progression reste uniquement sur cet appareil.",
+  "accountTitle": "Compte",
+  "accountButton": "Compte",
+  "guestTitle": "Tu joues en tant qu'invité",
+  "guestPrompt": "Connecte-toi ou crée un compte pour garder tes nombres dans le cloud, entrer dans le classement et acheter dans la boutique.",
+  "guestSignIn": "Se connecter ou créer un compte",
+  "shopNeedsAccount": "Connecte-toi avec un compte pour acheter dans la boutique.",
+  "close": "Fermer",
+  "loginOr": "ou",
+  "signOutError": "Impossible de se déconnecter. Réessaie.",
+  "loginNoAccount": "Pas encore de compte ?",
+  "loginCreateAccount": "Créer un compte",
+  "loginHasAccount": "Tu as déjà un compte ?",
+  "loginSignInInstead": "Se connecter"
+}

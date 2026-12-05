@@ -1,21 +1,15 @@
 {
   "@@locale": "en",
   "appTitle": "Emplake",
-
   "loginSubtitle": "Sign in to keep track of the numbers you've solved.",
   "registerSubtitle": "Create an account to keep track of the numbers you solve.",
   "loginTeam": "Made by",
-  "languagePortuguese": "Português",
-  "languageEnglish": "English",
   "signOut": "Sign out",
   "loadingSolved": "Loading your numbers…",
   "solvedLoadError": "Couldn't load your solved numbers. New solves will still be saved.",
-
   "navPlay": "Play",
-  "navHistory": "History",
   "navHelp": "Help",
   "navSettings": "Settings",
-
   "helpTitle": "How to play",
   "helpRuleGoal": "Build a true equality using the 4 digits of the number, in the order they appear.",
   "helpRuleDrag": "Drag operators before, between or after the digits. To remove a piece, drag it out or double-tap it.",
@@ -25,17 +19,13 @@
   "helpRuleSolved": "Every number you solve is saved to your account and won't show up again at that level. If you get stuck, use Skip.",
   "helpClose": "Got it",
   "helpRuleScore": "Every solved number is worth points by level: Easy 1, Intermediate 2, Advanced 3 and Hard 5. Your score is saved to your account.",
-
   "helpRuleShop": "Spend points in the Shop on clown skins and win effects. The ranking counts every point you have ever earned, even the ones you spent.",
-
   "navScores": "Scores",
   "navShop": "Shop",
   "cancel": "Cancel",
   "save": "Save",
-
   "earnedLabel": "{points, plural, =1{1 point earned} other{{points} points earned}}",
   "balanceLabel": "{points, plural, =1{Balance: 1 point} other{Balance: {points} points}}",
-
   "scoresTitle": "Scores",
   "scoresRanking": "Global ranking",
   "scoresMine": "My numbers",
@@ -48,7 +38,6 @@
   "rankingPosition": "#{position}",
   "nicknameDialogTitle": "Your ranking nickname",
   "nicknameHint": "1 to 20 characters",
-
   "shopTitle": "Shop",
   "shopSkins": "Clown skins",
   "shopEffects": "Win effect",
@@ -73,19 +62,13 @@
   "effectStars": "Stars",
   "effectCoins": "Coin rain",
   "effectFireworks": "Fireworks",
-
   "musicVolume": "Music volume",
   "soundVolume": "Effects volume",
-
   "scoreTitle": "Score",
-  "scoreLabel": "{score, plural, =1{1 point} other{{score} points}}",
   "historySolvedCount": "{count, plural, =0{No numbers solved yet} =1{1 number solved} other{{count} numbers solved}}",
   "pointsGained": "{points, plural, =1{+1 point} other{+{points} points}}",
-
-  "historyTitle": "History",
   "historyEmpty": "You haven't solved any number yet. Your solves show up here.",
   "historyLoadError": "Couldn't load your history.",
-
   "settingsTitle": "Settings",
   "settingsTheme": "Theme",
   "settingsLanguage": "Language",
@@ -120,17 +103,13 @@
   "soundEffects": "Sound effects",
   "soundEffectsHint": "Sounds for solving, mistakes, pieces and skipping. Off by default.",
   "settingsSignedInAs": "Signed in as {email}",
-
-  "themeTooltip": "Change theme (current: {name})",
   "themeFelt": "Felt",
   "themeCosmic": "Cosmic",
   "themeMinimal": "Minimal",
-
   "levelEasy": "Easy",
   "levelIntermediate": "Intermediate",
   "levelAdvanced": "Advanced",
   "levelHard": "Hard",
-
   "gameInstructions": "Drag the pieces to build a true equality with the 4 digits.",
   "gameRemoveHint": "To remove a piece, drag it out of the expression or double-tap it.",
   "gameEqualsHolder": "Drag the = into the expression",
@@ -140,12 +119,9 @@
   "gameSkip": "Skip",
   "gameNext": "Next number",
   "solvedDialogTitle": "You got it!",
-  "gameNumberLabel": "Number {number}",
-
   "verdictCorrect": "Correct! Both sides equal {value}.",
   "verdictIncorrect": "Not yet: the left side is {left} and the right side is {right}.",
   "solvedTitle": "Solved!",
-
   "errMissingEquals": "Place the = sign in the expression.",
   "errMultipleEquals": "Use only one = sign.",
   "errEmptyLeft": "Something is missing on the left of the =.",
@@ -163,7 +139,6 @@
   "errInvalidFactorial": "Factorial only exists for non-negative integers.",
   "errFactorialTooLarge": "Factorial too large (the maximum is {max}!).",
   "errUndefinedResult": "This calculation doesn't produce a valid number.",
-
   "opPlus": "Addition",
   "opMinus": "Subtraction or negative sign",
   "opTimes": "Multiplication",
@@ -181,7 +156,6 @@
   "opCeilOpen": "Open ceiling (round up)",
   "opCeilClose": "Close ceiling",
   "opEquals": "Equals",
-
   "loginGuest": "Play without signing in",
   "loginGuestHint": "Without an account, your progress stays on this device only.",
   "accountTitle": "Account",
@@ -196,5 +170,27 @@
   "loginNoAccount": "Don't have an account?",
   "loginCreateAccount": "Create account",
   "loginHasAccount": "Already have an account?",
-  "loginSignInInstead": "Sign in"
+  "loginSignInInstead": "Sign in",
+  "fuiSignIn": "Sign in",
+  "fuiRegister": "Register",
+  "fuiEmail": "Email",
+  "fuiPassword": "Password",
+  "fuiConfirmPassword": "Confirm password",
+  "fuiForgotPassword": "Forgot password?",
+  "fuiForgotPasswordTitle": "Forgot password",
+  "fuiForgotPasswordHint": "Enter your email and we'll send you a link to reset your password.",
+  "fuiResetPassword": "Reset password",
+  "fuiGoBack": "Go back",
+  "fuiResetEmailSent": "We sent you an email with a link to reset your password. Check your inbox.",
+  "fuiSignInWithGoogle": "Sign in with Google",
+  "fuiEmailRequired": "Email is required",
+  "fuiEmailInvalid": "This is not a valid email",
+  "fuiPasswordRequired": "Password is required",
+  "fuiConfirmPasswordRequired": "Please confirm your password",
+  "fuiPasswordsDontMatch": "Passwords don't match",
+  "fuiWrongPassword": "Wrong password, or the account has no password",
+  "fuiUserNotFound": "There is no account with this email",
+  "fuiEmailTaken": "An account with this email already exists",
+  "fuiWeakPassword": "The password must have at least 6 characters",
+  "fuiUnknownError": "Something went wrong. Try again."
 }

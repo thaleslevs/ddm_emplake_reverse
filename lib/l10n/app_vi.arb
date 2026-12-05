@@ -1,0 +1,283 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Emplake",
+  "loginSubtitle": "Đăng nhập để lưu những số bạn đã giải.",
+  "registerSubtitle": "Tạo tài khoản để lưu những số bạn giải được.",
+  "loginTeam": "Thực hiện bởi",
+  "signOut": "Đăng xuất",
+  "loadingSolved": "Đang tải các số của bạn…",
+  "solvedLoadError": "Không tải được các số đã giải. Những lần giải mới vẫn sẽ được lưu.",
+  "navPlay": "Chơi",
+  "navHelp": "Trợ giúp",
+  "navSettings": "Cài đặt",
+  "helpTitle": "Cách chơi",
+  "helpRuleGoal": "Lập một đẳng thức đúng bằng 4 chữ số của số, theo đúng thứ tự xuất hiện.",
+  "helpRuleDrag": "Kéo phép toán vào trước, giữa hoặc sau các chữ số. Để bỏ một mảnh, kéo nó ra ngoài hoặc chạm hai lần.",
+  "helpRuleEquals": "Dấu = là một mảnh duy nhất: đặt nó ở chỗ đẳng thức chia làm hai vế.",
+  "helpRuleNoJoin": "Các chữ số không ghép lại: 2 3 không phải 23. Giữa hai chữ số luôn phải có một phép toán.",
+  "helpRuleLevels": "Cấp càng khó thì càng ít phép toán. Chỉ cấp Dễ chấp nhận phép chia không ra số nguyên.",
+  "helpRuleSolved": "Mỗi số bạn giải được lưu vào tài khoản và không xuất hiện lại ở cấp đó. Nếu bí, hãy bấm Bỏ qua.",
+  "helpClose": "Đã hiểu",
+  "helpRuleScore": "Mỗi số giải được có điểm theo cấp: Dễ 1, Trung bình 2, Nâng cao 3 và Khó 5. Điểm được lưu vào tài khoản.",
+  "helpRuleShop": "Dùng điểm trong Cửa hàng để mua trang phục chú hề và hiệu ứng chiến thắng. Bảng xếp hạng tính mọi điểm bạn từng kiếm được, kể cả điểm đã tiêu.",
+  "navScores": "Điểm",
+  "navShop": "Cửa hàng",
+  "cancel": "Hủy",
+  "save": "Lưu",
+  "earnedLabel": "{points, plural, other{Đã kiếm {points} điểm}}",
+  "@earnedLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "balanceLabel": "{points, plural, other{Số dư: {points} điểm}}",
+  "@balanceLabel": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "scoresTitle": "Điểm",
+  "scoresRanking": "Bảng xếp hạng chung",
+  "scoresMine": "Số của tôi",
+  "rankingNickname": "Biệt danh của bạn: {name}",
+  "@rankingNickname": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rankingEditNickname": "Đổi",
+  "rankingNote": "Bảng xếp hạng dùng mọi điểm mỗi người chơi từng kiếm được; tiêu điểm ở cửa hàng không làm ai tụt hạng.",
+  "rankingLoadError": "Không tải được bảng xếp hạng.",
+  "rankingEmpty": "Chưa ai ghi điểm. Hãy là người đầu tiên!",
+  "rankingYou": "bạn",
+  "rankingPosition": "#{position}",
+  "@rankingPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "nicknameDialogTitle": "Biệt danh của bạn trên bảng xếp hạng",
+  "nicknameHint": "Từ 1 đến 20 ký tự",
+  "shopTitle": "Cửa hàng",
+  "shopSkins": "Trang phục chú hề",
+  "shopEffects": "Hiệu ứng chiến thắng",
+  "shopEffectsHint": "Thứ xuất hiện trên màn hình khi bạn giải đúng. Chạm Thử để xem.",
+  "shopBuy": "{price, plural, =0{Miễn phí} other{Mua · {price}}}",
+  "@shopBuy": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "shopMissing": "{points, plural, other{Còn thiếu {points}}}",
+  "@shopMissing": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "shopEquip": "Dùng",
+  "shopEquipped": "Đang dùng",
+  "shopTry": "Thử",
+  "shopBought": "Đã mua! Đang được dùng.",
+  "shopNotEnough": "Không đủ điểm.",
+  "shopBuyError": "Không hoàn tất được giao dịch. Hãy thử lại.",
+  "skinClassic": "Cổ điển",
+  "skinWizard": "Phù thủy",
+  "skinRobot": "Người máy",
+  "skinPirate": "Cướp biển",
+  "skinNinja": "Ninja",
+  "skinAstronaut": "Phi hành gia",
+  "skinSkeleton": "Bộ xương",
+  "effectClowns": "Chú hề",
+  "effectConfetti": "Pháo giấy",
+  "effectStars": "Ngôi sao",
+  "effectCoins": "Mưa tiền xu",
+  "effectFireworks": "Pháo hoa",
+  "musicVolume": "Âm lượng nhạc",
+  "soundVolume": "Âm lượng hiệu ứng",
+  "scoreTitle": "Điểm",
+  "historySolvedCount": "{count, plural, =0{Chưa giải số nào} other{Đã giải {count} số}}",
+  "@historySolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsGained": "{points, plural, other{+{points} điểm}}",
+  "@pointsGained": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Bạn chưa giải số nào. Các lần giải sẽ hiện ở đây.",
+  "historyLoadError": "Không tải được lịch sử.",
+  "settingsTitle": "Cài đặt",
+  "settingsTheme": "Chủ đề",
+  "settingsLanguage": "Ngôn ngữ",
+  "settingsAccount": "Tài khoản",
+  "settingsMode": "Giao diện",
+  "modeSystem": "Hệ thống",
+  "modeLight": "Sáng",
+  "modeDark": "Tối",
+  "settingsAccent": "Màu nhấn",
+  "accentTheme": "Theo chủ đề",
+  "accentCoral": "San hô",
+  "accentSky": "Bầu trời",
+  "accentMint": "Bạc hà",
+  "accentViolet": "Tím",
+  "accentRose": "Hồng",
+  "settingsFont": "Phông chữ",
+  "settingsTextSize": "Cỡ chữ",
+  "sizeSmall": "Nhỏ",
+  "sizeMedium": "Vừa",
+  "sizeLarge": "Lớn",
+  "sizeExtraLarge": "Rất lớn",
+  "settingsPreview": "Chữ trong trò chơi trông như thế này.",
+  "settingsSound": "Âm thanh",
+  "soundTurnOn": "Bật âm thanh",
+  "soundTurnOff": "Tắt âm thanh",
+  "musicTurnOn": "Bật nhạc",
+  "musicTurnOff": "Tắt nhạc",
+  "music": "Nhạc",
+  "musicHint": "Nhạc gốc do chính trò chơi phát. Mặc định tắt.",
+  "themeToLight": "Chuyển sang chế độ sáng",
+  "themeToDark": "Chuyển sang chế độ tối",
+  "soundEffects": "Hiệu ứng âm thanh",
+  "soundEffectsHint": "Âm thanh khi giải đúng, sai, đặt mảnh và bỏ qua. Mặc định tắt.",
+  "settingsSignedInAs": "Đã đăng nhập: {email}",
+  "@settingsSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "themeFelt": "Nỉ",
+  "themeCosmic": "Vũ trụ",
+  "themeMinimal": "Tối giản",
+  "levelEasy": "Dễ",
+  "levelIntermediate": "Trung bình",
+  "levelAdvanced": "Nâng cao",
+  "levelHard": "Khó",
+  "gameInstructions": "Kéo các mảnh để lập một đẳng thức đúng với 4 chữ số.",
+  "gameRemoveHint": "Để bỏ một mảnh, kéo nó ra khỏi biểu thức hoặc chạm hai lần.",
+  "gameEqualsHolder": "Kéo dấu = vào biểu thức",
+  "gamePreviewEmpty": "Công thức sẽ hiện ở đây khi bạn ghép.",
+  "gameCheck": "Kiểm tra",
+  "gameClear": "Xóa",
+  "gameSkip": "Bỏ qua",
+  "gameNext": "Số tiếp theo",
+  "solvedDialogTitle": "Đúng rồi!",
+  "verdictCorrect": "Chính xác! Cả hai vế đều bằng {value}.",
+  "@verdictCorrect": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictIncorrect": "Chưa đúng: vế trái bằng {left} và vế phải bằng {right}.",
+  "@verdictIncorrect": {
+    "placeholders": {
+      "left": {
+        "type": "String"
+      },
+      "right": {
+        "type": "String"
+      }
+    }
+  },
+  "solvedTitle": "Đã giải!",
+  "errMissingEquals": "Hãy đặt dấu = vào biểu thức.",
+  "errMultipleEquals": "Chỉ dùng một dấu =.",
+  "errEmptyLeft": "Bên trái dấu = còn thiếu.",
+  "errEmptyRight": "Bên phải dấu = còn thiếu.",
+  "errDigitsMismatch": "Bốn chữ số phải giữ nguyên thứ tự ban đầu.",
+  "errOperatorNotAllowed": "Phép toán này không có ở cấp này.",
+  "errMissingOperator": "Chỗ này thiếu một phép toán. Các chữ số không ghép lại: 2 3 không phải 23.",
+  "errMissingOperand": "Cạnh phép toán này còn thiếu một số hoặc biểu thức.",
+  "errUnclosedGroup": "Nhóm này đã mở nhưng chưa đóng.",
+  "errUnexpectedCloser": "Dấu đóng này không khớp với dấu mở nào.",
+  "errMisplacedFactorial": "Dấu ! phải đứng ngay sau một số hoặc một nhóm.",
+  "errDivisionByZero": "Không thể chia cho 0.",
+  "errNonIntegerDivision": "Ở cấp này, phép chia phải ra số nguyên.",
+  "errNegativeSqrt": "Số âm không có căn bậc hai.",
+  "errInvalidFactorial": "Giai thừa chỉ có với số nguyên không âm.",
+  "errFactorialTooLarge": "Giai thừa quá lớn (tối đa là {max}!).",
+  "@errFactorialTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errUndefinedResult": "Phép tính này không ra một số hợp lệ.",
+  "opPlus": "Phép cộng",
+  "opMinus": "Phép trừ hoặc dấu âm",
+  "opTimes": "Phép nhân",
+  "opDivide": "Phép chia",
+  "opPower": "Lũy thừa",
+  "opSqrt": "Căn bậc hai",
+  "opCbrt": "Căn bậc ba",
+  "opFactorial": "Giai thừa",
+  "opParenOpen": "Mở ngoặc",
+  "opParenClose": "Đóng ngoặc",
+  "opAbsOpen": "Mở giá trị tuyệt đối",
+  "opAbsClose": "Đóng giá trị tuyệt đối",
+  "opFloorOpen": "Mở làm tròn xuống",
+  "opFloorClose": "Đóng làm tròn xuống",
+  "opCeilOpen": "Mở làm tròn lên",
+  "opCeilClose": "Đóng làm tròn lên",
+  "opEquals": "Bằng",
+  "loginGuest": "Chơi không cần đăng nhập",
+  "loginGuestHint": "Không có tài khoản, tiến trình chỉ được lưu trên thiết bị này.",
+  "accountTitle": "Tài khoản",
+  "accountButton": "Tài khoản",
+  "guestTitle": "Bạn đang chơi với tư cách khách",
+  "guestPrompt": "Đăng nhập hoặc tạo tài khoản để lưu số lên đám mây, vào bảng xếp hạng và mua sắm trong cửa hàng.",
+  "guestSignIn": "Đăng nhập hoặc tạo tài khoản",
+  "shopNeedsAccount": "Hãy đăng nhập bằng tài khoản để mua trong cửa hàng.",
+  "close": "Đóng",
+  "loginOr": "hoặc",
+  "signOutError": "Không đăng xuất được. Hãy thử lại.",
+  "loginNoAccount": "Chưa có tài khoản?",
+  "loginCreateAccount": "Tạo tài khoản",
+  "loginHasAccount": "Đã có tài khoản?",
+  "loginSignInInstead": "Đăng nhập",
+  "fuiSignIn": "Đăng nhập",
+  "fuiRegister": "Tạo tài khoản",
+  "fuiEmail": "Email",
+  "fuiPassword": "Mật khẩu",
+  "fuiConfirmPassword": "Xác nhận mật khẩu",
+  "fuiForgotPassword": "Quên mật khẩu?",
+  "fuiForgotPasswordTitle": "Quên mật khẩu",
+  "fuiForgotPasswordHint": "Nhập email, chúng tôi sẽ gửi liên kết để đặt lại mật khẩu.",
+  "fuiResetPassword": "Đặt lại mật khẩu",
+  "fuiGoBack": "Quay lại",
+  "fuiResetEmailSent": "Chúng tôi đã gửi email có liên kết đặt lại mật khẩu. Hãy kiểm tra hộp thư.",
+  "fuiSignInWithGoogle": "Đăng nhập bằng Google",
+  "fuiEmailRequired": "Cần nhập email",
+  "fuiEmailInvalid": "Email không hợp lệ",
+  "fuiPasswordRequired": "Cần nhập mật khẩu",
+  "fuiConfirmPasswordRequired": "Hãy xác nhận mật khẩu",
+  "fuiPasswordsDontMatch": "Mật khẩu không khớp",
+  "fuiWrongPassword": "Sai mật khẩu hoặc tài khoản không có mật khẩu",
+  "fuiUserNotFound": "Không có tài khoản nào với email này",
+  "fuiEmailTaken": "Đã có tài khoản dùng email này",
+  "fuiWeakPassword": "Mật khẩu phải có ít nhất 6 ký tự",
+  "fuiUnknownError": "Đã xảy ra lỗi. Hãy thử lại."
+}

@@ -166,9 +166,17 @@ class _GamePageState extends ConsumerState<GamePage> {
                             style: Theme.of(context).textTheme.bodyLarge!.copyWith(color: p.textMuted),
                           ),
                           const SizedBox(height: 20),
-                          ExpressionBoard(key: ValueKey(_level), level: _level, keys: _keys),
+                          // A conta é sempre lida da esquerda para a direita, mesmo em
+                          // árabe, urdu e panjabi (que escrevem da direita para a esquerda).
+                          Directionality(
+                            textDirection: TextDirection.ltr,
+                            child: ExpressionBoard(key: ValueKey(_level), level: _level, keys: _keys),
+                          ),
                           const SizedBox(height: 12),
-                          LatexPreview(latex: boardToLatex(state.board), emptyText: l10n.gamePreviewEmpty),
+                          Directionality(
+                            textDirection: TextDirection.ltr,
+                            child: LatexPreview(latex: boardToLatex(state.board), emptyText: l10n.gamePreviewEmpty),
+                          ),
                           const SizedBox(height: 14),
                           // Verificar logo abaixo da expressão: sempre à vista.
                           Wrap(
@@ -207,7 +215,10 @@ class _GamePageState extends ConsumerState<GamePage> {
                             child: EqualsHolder(placed: state.equalsPlaced, keys: _keys, size: pieceSize),
                           ),
                           const SizedBox(height: 16),
-                          OperatorPalette(level: _level, keys: _keys, size: pieceSize),
+                          Directionality(
+                            textDirection: TextDirection.ltr,
+                            child: OperatorPalette(level: _level, keys: _keys, size: pieceSize),
+                          ),
                           const SizedBox(height: 12),
                           Text(
                             l10n.gameRemoveHint,

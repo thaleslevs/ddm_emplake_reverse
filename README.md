@@ -21,12 +21,14 @@ Arraste operadores para antes, entre ou depois dos 4 dígitos do número, sem mu
 
 Fora do Fácil, toda divisão precisa dar um número inteiro.
 
-A fórmula aparece em LaTeX logo abaixo da expressão. Os números resolvidos ficam salvos na conta e não voltam a ser sorteados; o sorteio só escolhe números que têm solução.
+A fórmula aparece em LaTeX logo abaixo da expressão, com a divisão escrita como `n/m`. Os números resolvidos ficam salvos na conta e não voltam a ser sorteados; o sorteio só escolhe números que têm solução.
 
 ## O que o trabalho pede e onde está
 
-- **Login** (`lib/features/auth/`): `firebase_ui_auth` com e-mail/senha e Google, nomes do grupo e seletor de idioma com bandeiras.
-- **Idiomas** (`lib/l10n/`): português e inglês em todos os textos, inclusive os do `firebase_ui`. O código gerado já está em `lib/l10n/gen/`.
+- **Login** (`lib/features/auth/`): `firebase_ui_auth` com e-mail/senha e Google, nomes do grupo e botão de bandeira que abre a lista de idiomas.
+- **Jogar sem login:** o botão "Jogar sem entrar" deixa jogar como visitante; os acertos e pontos ficam só no aparelho (`SharedPreferences`). Placar e Loja pedem para entrar.
+- **Conta:** o ícone no canto superior direito mostra o e-mail e o botão Sair (ou, para o visitante, o convite para entrar).
+- **Idiomas** (`lib/l10n/`, `lib/core/l10n/app_languages.dart`): 23 idiomas com o pacote de internacionalização do Flutter (`gen-l10n` + `intl`): árabe, bengali, mandarim, alemão, inglês, filipino, francês, hindi, indonésio, italiano, javanês, japonês, coreano, malaiala, panjabi ocidental (escrita shahmukhi), polonês, português, russo, espanhol, tâmil, turco, urdu e vietnamita. Árabe, urdu e panjabi ficam da direita para a esquerda, mas a expressão do jogo continua da esquerda para a direita. Onde o Flutter ou o `firebase_ui` não têm tradução (javanês, panjabi, bengali, filipino, malaiala, tâmil, urdu, vietnamita), os textos vêm dos nossos ARB. O código gerado já está em `lib/l10n/gen/`.
 - **Navegação** (`lib/app/`): `go_router` e `curved_navigation_bar` em todas as páginas depois do login: Jogar, Placar, Loja, Ajuda (`showDialog`) e Configurações. O app reabre na última página visitada (`SharedPreferences`).
 - **Configurações** (`lib/features/settings/`): modo claro/escuro/sistema, tamanho e tipo da fonte, cor semente, temas prontos, música e efeitos sonoros (desligados por padrão) com volume separado. Os botões de música e som no canto superior direito ligam e desligam cada um, e mostram a barra de volume ao passar o mouse (no celular, com um toque longo).
 - **Estado:** Riverpod (`lib/features/*/state/`, `lib/core/settings/`).
