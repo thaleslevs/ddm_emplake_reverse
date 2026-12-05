@@ -44,8 +44,11 @@ class Solver {
   final int maxTier;
   final int maxSetSize;
 
-  /// Mesmo limite do isExprTrue do professor, que é quem dá a palavra final.
-  static const _maxMagnitude = 32536;
+  static const _maxMagnitude = 1e6;
+
+  /// O isExprTrue do professor recusa soma, produto ou potência acima disto
+  /// (subtração, divisão e fatorial até 9! ele não confere).
+  static const _professorMax = 32536;
 
   final _cache = <String, Map<int, _Cand>>{};
 
@@ -129,9 +132,11 @@ class Solver {
     List<_Piece> wrap(TokenKind op) =>
         [(TokenKind.parenOpen, null), ...a.pieces, (op, null), ...b.pieces, (TokenKind.parenClose, null)];
 
-    _add(out, _Cand(Evaluator.cancel(a.value + b.value, a.value, b.value), wrap(TokenKind.plus)));
+    final sum = Evaluator.cancel(a.value + b.value, a.value, b.value);
+    if (sum <= _professorMax) _add(out, _Cand(sum, wrap(TokenKind.plus)));
     _add(out, _Cand(Evaluator.cancel(a.value - b.value, a.value, b.value), wrap(TokenKind.minus)));
-    _add(out, _Cand(a.value * b.value, wrap(TokenKind.times)));
+    final product = a.value * b.value;
+    if (product.abs() <= _professorMax) _add(out, _Cand(product, wrap(TokenKind.times)));
     if (b.value.abs() > 1e-9) {
       final q = a.value / b.value;
       if (_fractional || _isInt(q)) _add(out, _Cand(q, wrap(TokenKind.divide)));
@@ -141,7 +146,9 @@ class Solver {
         final p = math.pow(a.value, b.value).toDouble();
         // O professor só faz potência de inteiros até 9, com expoente >= 0.
         final professorOk = _isInt(a.value) && a.value.abs() <= 9 && b.value >= 0;
-        if (professorOk || (_fractional && !_isInt(p))) _add(out, _Cand(p, wrap(TokenKind.power)));
+        if ((professorOk && p <= _professorMax) || (_fractional && !_isInt(p))) {
+          _add(out, _Cand(p, wrap(TokenKind.power)));
+        }
       }
     }
   }
