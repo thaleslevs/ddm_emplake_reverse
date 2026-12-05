@@ -53,11 +53,15 @@ Future<void> showSolvedDialog(BuildContext context, {required SolvedInfo solved,
         ),
         actionsAlignment: MainAxisAlignment.center,
         actions: [
-          GameButton(
-            label: l10n.gameNext,
-            icon: Icons.arrow_forward_rounded,
-            kind: GameButtonKind.primary,
-            onPressed: () => Navigator.of(context).pop(),
+          // Encolhe em telas muito estreitas em vez de estourar a janela.
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: GameButton(
+              label: l10n.gameNext,
+              icon: Icons.arrow_forward_rounded,
+              kind: GameButtonKind.primary,
+              onPressed: () => Navigator.of(context).pop(),
+            ),
           ),
         ],
       );

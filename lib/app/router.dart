@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../core/l10n/locale_controller.dart';
 import '../features/auth/auth_providers.dart';
+import '../features/auth/guest_mode.dart';
 import '../features/auth/login_page.dart';
 import '../features/game/state/game_controller.dart';
 import '../features/game/state/solved_store.dart';
@@ -30,7 +31,8 @@ abstract final class AppRoutes {
 const _lastRouteKey = 'lastRoute';
 
 /// Rotas do app:
-/// - `/login` fora do shell, só para quem não está logado;
+/// - `/login` fora do shell, para quem não está logado (o visitante também
+///   pode abrir, para entrar ou criar uma conta);
 /// - `/play`, `/history` e `/settings` dentro do shell com a navbar.
 ///
 /// A última aba aberta fica salva e o app reabre nela.
@@ -43,6 +45,17 @@ final routerProvider = Provider<GoRouter>((ref) {
     ..listen(authUserProvider, (previous, next) {
       // Ao trocar de conta, descarta o estado do jogador anterior.
       if (previous?.value?.uid != next.value?.uid) {
+        ref
+          ..invalidate(gameControllerProvider)
+          ..invalidate(solvedProvider)
+          ..invalidate(accountProvider);
+      }
+      // Quem entra com uma conta deixa de ser visitante.
+      if (next.value != null) ref.read(guestModeProvider.notifier).leave();
+      authChanged.value++;
+    })
+    ..listen(guestModeProvider, (previous, next) {
+      if (previous != next) {
         ref
           ..invalidate(gameControllerProvider)
           ..invalidate(solvedProvider)
@@ -64,9 +77,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       // `main()` espera o Firebase restaurar a sessão antes de abrir o app,
       // então o usuário atual já é confiável aqui.
       final signedIn = FirebaseAuth.instance.currentUser != null;
+      final guest = ref.read(guestModeProvider);
       final atLogin = state.matchedLocation == AppRoutes.login;
-      if (!signedIn) return atLogin ? null : AppRoutes.login;
-      if (atLogin) return lastTab();
+      // O visitante pode voltar ao login para entrar ou criar uma conta.
+      if (atLogin) return signedIn ? lastTab() : null;
+      if (!signedIn && !guest) return AppRoutes.login;
       return null;
     },
     routes: [

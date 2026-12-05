@@ -6,6 +6,7 @@ import '../../core/theme/app_theme.dart';
 import '../../core/theme/game_palette.dart';
 import '../../core/ui/page_frame.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../auth/account_button.dart';
 import '../game/state/solved_store.dart';
 import '../history/history_page.dart';
 import '../shop/account.dart';
@@ -75,7 +76,13 @@ class _ScoresPageState extends ConsumerState<ScoresPage> {
           ],
         ),
         const SizedBox(height: 16),
-        if (_showRanking) const _RankingView() else const HistoryList(),
+        // Visitante: ranking e histórico ficam na nuvem, então só com conta.
+        if (ref.watch(leaderboardRepositoryProvider) == null)
+          const GuestNotice()
+        else if (_showRanking)
+          const _RankingView()
+        else
+          const HistoryList(),
       ],
     );
   }

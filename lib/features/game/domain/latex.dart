@@ -20,7 +20,8 @@ String _op(BinaryOp op) => switch (op) {
   BinaryOp.add => '+',
   BinaryOp.subtract => '-',
   BinaryOp.multiply => '\\times',
-  BinaryOp.divide => '\\div',
+  // O professor pediu n/m (e não \frac nem ÷): fica fácil ligar ao número original.
+  BinaryOp.divide => '/',
 };
 
 String _unwrapParen(Expr e) =>
@@ -62,7 +63,7 @@ String _tokenLatex(Token t) => switch (t.kind) {
   TokenKind.plus => '+',
   TokenKind.minus => '-',
   TokenKind.times => '\\times',
-  TokenKind.divide => '\\div',
+  TokenKind.divide => '/',
   TokenKind.power => '{\\ast\\ast}',
   TokenKind.sqrt => '\\surd',
   TokenKind.cbrt => '\\sqrt[3]{\\,}',

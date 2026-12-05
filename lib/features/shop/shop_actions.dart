@@ -6,7 +6,7 @@ import 'account.dart';
 import 'account_repository.dart';
 import 'shop_catalog.dart';
 
-enum BuyResult { bought, alreadyOwned, notEnoughPoints, failed }
+enum BuyResult { bought, alreadyOwned, notEnoughPoints, needsAccount, failed }
 
 /// Comprar, usar e renomear: atualiza o estado na hora e grava no Firestore.
 final shopActionsProvider = Provider<ShopActions>(ShopActions.new);
@@ -22,9 +22,10 @@ class ShopActions {
   Future<BuyResult> buy(ShopItem item) async {
     final account = _ref.read(accountProvider);
     if (account.owns(item)) return BuyResult.alreadyOwned;
-    if (_ref.read(balanceProvider) < item.price) return BuyResult.notEnoughPoints;
     final repo = _repo;
-    if (repo == null) return BuyResult.failed;
+    // Visitante: as compras ficam na conta, então é preciso entrar.
+    if (repo == null) return BuyResult.needsAccount;
+    if (_ref.read(balanceProvider) < item.price) return BuyResult.notEnoughPoints;
     try {
       await repo.buy(item);
     } catch (_) {

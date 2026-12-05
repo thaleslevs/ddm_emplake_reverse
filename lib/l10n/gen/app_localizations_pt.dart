@@ -108,6 +108,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: '$points pontos ganhos',
       one: '1 ponto ganho',
+      zero: '0 pontos ganhos',
     );
     return '$_temp0';
   }
@@ -119,6 +120,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: 'Saldo: $points pontos',
       one: 'Saldo: 1 ponto',
+      zero: 'Saldo: 0 pontos',
     );
     return '$_temp0';
   }
@@ -195,6 +197,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: 'Faltam $points',
       one: 'Falta 1',
+      zero: 'Faltam 0',
     );
     return '$_temp0';
   }
@@ -269,6 +272,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: '$score pontos',
       one: '1 ponto',
+      zero: '0 pontos',
     );
     return '$_temp0';
   }
@@ -292,6 +296,7 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: '+$points pontos',
       one: '+1 ponto',
+      zero: '+0 pontos',
     );
     return '$_temp0';
   }
@@ -597,4 +602,36 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get opEquals => 'Igual';
+
+  @override
+  String get loginGuest => 'Jogar sem entrar';
+
+  @override
+  String get loginGuestHint =>
+      'Sem conta, seu progresso fica só neste aparelho.';
+
+  @override
+  String get accountTitle => 'Conta';
+
+  @override
+  String get accountButton => 'Conta';
+
+  @override
+  String get guestTitle => 'Você está jogando como visitante';
+
+  @override
+  String get guestPrompt =>
+      'Entre ou crie uma conta para salvar seus números na nuvem, entrar no ranking e comprar na loja.';
+
+  @override
+  String get guestSignIn => 'Entrar ou criar conta';
+
+  @override
+  String get shopNeedsAccount => 'Entre com uma conta para comprar na loja.';
+
+  @override
+  String get close => 'Fechar';
+
+  @override
+  String get loginOr => 'ou';
 }

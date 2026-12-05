@@ -263,13 +263,13 @@ abstract class AppLocalizations {
   /// No description provided for @earnedLabel.
   ///
   /// In pt, this message translates to:
-  /// **'{points, plural, =1{1 ponto ganho} other{{points} pontos ganhos}}'**
+  /// **'{points, plural, =0{0 pontos ganhos} =1{1 ponto ganho} other{{points} pontos ganhos}}'**
   String earnedLabel(int points);
 
   /// No description provided for @balanceLabel.
   ///
   /// In pt, this message translates to:
-  /// **'{points, plural, =1{Saldo: 1 ponto} other{Saldo: {points} pontos}}'**
+  /// **'{points, plural, =0{Saldo: 0 pontos} =1{Saldo: 1 ponto} other{Saldo: {points} pontos}}'**
   String balanceLabel(int points);
 
   /// No description provided for @scoresTitle.
@@ -377,7 +377,7 @@ abstract class AppLocalizations {
   /// No description provided for @shopMissing.
   ///
   /// In pt, this message translates to:
-  /// **'{points, plural, =1{Falta 1} other{Faltam {points}}}'**
+  /// **'{points, plural, =0{Faltam 0} =1{Falta 1} other{Faltam {points}}}'**
   String shopMissing(int points);
 
   /// No description provided for @shopEquip.
@@ -509,7 +509,7 @@ abstract class AppLocalizations {
   /// No description provided for @scoreLabel.
   ///
   /// In pt, this message translates to:
-  /// **'{score, plural, =1{1 ponto} other{{score} pontos}}'**
+  /// **'{score, plural, =0{0 pontos} =1{1 ponto} other{{score} pontos}}'**
   String scoreLabel(int score);
 
   /// No description provided for @historySolvedCount.
@@ -521,7 +521,7 @@ abstract class AppLocalizations {
   /// No description provided for @pointsGained.
   ///
   /// In pt, this message translates to:
-  /// **'{points, plural, =1{+1 ponto} other{+{points} pontos}}'**
+  /// **'{points, plural, =0{+0 pontos} =1{+1 ponto} other{+{points} pontos}}'**
   String pointsGained(int points);
 
   /// No description provided for @historyTitle.
@@ -1075,6 +1075,66 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Igual'**
   String get opEquals;
+
+  /// No description provided for @loginGuest.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jogar sem entrar'**
+  String get loginGuest;
+
+  /// No description provided for @loginGuestHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sem conta, seu progresso fica só neste aparelho.'**
+  String get loginGuestHint;
+
+  /// No description provided for @accountTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conta'**
+  String get accountTitle;
+
+  /// No description provided for @accountButton.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conta'**
+  String get accountButton;
+
+  /// No description provided for @guestTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está jogando como visitante'**
+  String get guestTitle;
+
+  /// No description provided for @guestPrompt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entre ou crie uma conta para salvar seus números na nuvem, entrar no ranking e comprar na loja.'**
+  String get guestPrompt;
+
+  /// No description provided for @guestSignIn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar ou criar conta'**
+  String get guestSignIn;
+
+  /// No description provided for @shopNeedsAccount.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entre com uma conta para comprar na loja.'**
+  String get shopNeedsAccount;
+
+  /// No description provided for @close.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fechar'**
+  String get close;
+
+  /// No description provided for @loginOr.
+  ///
+  /// In pt, this message translates to:
+  /// **'ou'**
+  String get loginOr;
 }
 
 class _AppLocalizationsDelegate

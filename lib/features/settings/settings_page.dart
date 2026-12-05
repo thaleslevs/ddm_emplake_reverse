@@ -1,5 +1,3 @@
-import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_ui_auth/firebase_ui_auth.dart' show FirebaseUIAuth;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -12,6 +10,7 @@ import '../../core/theme/game_palette.dart';
 import '../../core/ui/language_selector.dart';
 import '../../core/ui/page_frame.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../auth/account_button.dart';
 import '../game/ui/game_texts.dart';
 
 /// Configurações: aparência (sistema/claro/escuro), tema pronto, cor de
@@ -27,7 +26,6 @@ class SettingsPage extends ConsumerWidget {
     final brightness = Theme.of(context).brightness;
     final settings = ref.watch(settingsProvider);
     final controller = ref.read(settingsProvider.notifier);
-    final email = FirebaseAuth.instance.currentUser?.email;
 
     return PageFrame(
       title: l10n.settingsTitle,
@@ -152,21 +150,7 @@ class SettingsPage extends ConsumerWidget {
         ),
         _Section(
           title: l10n.settingsAccount,
-          child: Wrap(
-            spacing: 12,
-            runSpacing: 12,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            alignment: WrapAlignment.spaceBetween,
-            children: [
-              if (email != null) Text(l10n.settingsSignedInAs(email), style: text.bodyMedium!.copyWith(color: p.textMuted)),
-              OutlinedButton.icon(
-                onPressed: () => FirebaseUIAuth.signOut(context: context),
-                icon: Icon(Icons.logout_rounded, color: p.red),
-                label: Text(l10n.signOut, style: TextStyle(color: p.red)),
-                style: OutlinedButton.styleFrom(side: BorderSide(color: p.red.withValues(alpha: 0.6))),
-              ),
-            ],
-          ),
+          child: const AccountDetails(),
         ),
       ],
     );

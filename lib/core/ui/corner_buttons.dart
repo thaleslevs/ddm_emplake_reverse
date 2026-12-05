@@ -32,7 +32,7 @@ class SoundToggleButton extends ConsumerWidget {
     final on = ref.watch(settingsProvider.select((s) => s.soundEnabled));
     return _VolumeHover(
       channel: _Channel.sound,
-      child: _CornerButton(
+      child: CornerButton(
         active: on,
         icon: on ? Icons.volume_up_rounded : Icons.volume_off_rounded,
         label: on ? l10n.soundTurnOff : l10n.soundTurnOn,
@@ -56,7 +56,7 @@ class MusicToggleButton extends ConsumerWidget {
     final on = ref.watch(settingsProvider.select((s) => s.musicEnabled));
     return _VolumeHover(
       channel: _Channel.music,
-      child: _CornerButton(
+      child: CornerButton(
         active: on,
         icon: on ? Icons.music_note_rounded : Icons.music_off_rounded,
         label: on ? l10n.musicTurnOff : l10n.musicTurnOn,
@@ -260,7 +260,7 @@ class ThemeModeToggleButton extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final dark = Theme.of(context).brightness == Brightness.dark;
-    return _CornerButton(
+    return CornerButton(
       active: false,
       // Mostra o modo para onde o botão leva.
       icon: dark ? Icons.light_mode_rounded : Icons.dark_mode_rounded,
@@ -270,8 +270,10 @@ class ThemeModeToggleButton extends ConsumerWidget {
   }
 }
 
-class _CornerButton extends StatelessWidget {
-  const _CornerButton({
+/// Botão redondo dos cantos da tela (tema, áudio, conta).
+class CornerButton extends StatelessWidget {
+  const CornerButton({
+    super.key,
     required this.active,
     required this.icon,
     required this.label,

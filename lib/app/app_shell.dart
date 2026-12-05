@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../core/theme/game_palette.dart';
 import '../core/ui/felt_background.dart';
 import '../core/ui/corner_buttons.dart';
+import '../features/auth/account_button.dart';
 import '../l10n/gen/app_localizations.dart';
 import 'help_dialog.dart';
 
@@ -47,7 +48,7 @@ class AppShell extends StatelessWidget {
         body: Stack(
           children: [
             shell,
-            // Visíveis em todas as abas: tema à esquerda, música e som à direita.
+            // Visíveis em todas as abas: tema à esquerda; música, som e conta à direita.
             const Positioned(
               top: 8,
               left: 8,
@@ -56,7 +57,12 @@ class AppShell extends StatelessWidget {
             const Positioned(
               top: 8,
               right: 8,
-              child: SafeArea(child: AudioButtons()),
+              child: SafeArea(
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [AudioButtons(), SizedBox(width: 8), AccountButton()],
+                ),
+              ),
             ),
           ],
         ),

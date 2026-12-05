@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../auth/guest_mode.dart';
 import '../../ranking/leaderboard_repository.dart';
 import '../data/solved_repository.dart';
 import 'solved_store.dart';
@@ -156,10 +157,15 @@ class GameController extends Notifier<GameState> {
       ref.read(solvedProvider.notifier).add(level, solved.number);
       // Sem esperar: se a gravação falhar, o jogo segue e o número só volta
       // a poder ser sorteado depois de recarregar.
-      ref
-          .read(solvedRepositoryProvider)
-          ?.markSolved(level, solved.number, latex: solved.latex)
-          .catchError((Object e) => debugPrint('Falha ao salvar resolvido: $e'));
+      final repository = ref.read(solvedRepositoryProvider);
+      if (repository == null) {
+        // Visitante: guarda só no aparelho.
+        ref.read(guestProgressProvider).save(ref.read(solvedProvider));
+      } else {
+        repository
+            .markSolved(level, solved.number, latex: solved.latex)
+            .catchError((Object e) => debugPrint('Falha ao salvar resolvido: $e'));
+      }
       ref
           .read(leaderboardRepositoryProvider)
           ?.addPoints(level.points)

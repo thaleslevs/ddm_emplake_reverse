@@ -138,7 +138,8 @@ class _GamePageState extends ConsumerState<GamePage> {
                 return SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(
                     wide ? 32 : 16,
-                    wide ? 40 : 24,
+                    // No celular, o título desce para não ficar atrás dos botões dos cantos.
+                    wide ? 40 : (constraints.maxWidth < 480 ? 60 : 24),
                     wide ? 32 : 16,
                     PageFrame.bottomInset,
                   ),

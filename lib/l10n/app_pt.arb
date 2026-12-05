@@ -33,9 +33,9 @@
   "cancel": "Cancelar",
   "save": "Salvar",
 
-  "earnedLabel": "{points, plural, =1{1 ponto ganho} other{{points} pontos ganhos}}",
+  "earnedLabel": "{points, plural, =0{0 pontos ganhos} =1{1 ponto ganho} other{{points} pontos ganhos}}",
   "@earnedLabel": { "placeholders": { "points": { "type": "int" } } },
-  "balanceLabel": "{points, plural, =1{Saldo: 1 ponto} other{Saldo: {points} pontos}}",
+  "balanceLabel": "{points, plural, =0{Saldo: 0 pontos} =1{Saldo: 1 ponto} other{Saldo: {points} pontos}}",
   "@balanceLabel": { "placeholders": { "points": { "type": "int" } } },
 
   "scoresTitle": "Placar",
@@ -59,7 +59,7 @@
   "shopEffectsHint": "O que aparece na tela quando você acerta. Toque em Testar para ver.",
   "shopBuy": "{price, plural, =0{Grátis} other{Comprar · {price}}}",
   "@shopBuy": { "placeholders": { "price": { "type": "int" } } },
-  "shopMissing": "{points, plural, =1{Falta 1} other{Faltam {points}}}",
+  "shopMissing": "{points, plural, =0{Faltam 0} =1{Falta 1} other{Faltam {points}}}",
   "@shopMissing": { "placeholders": { "points": { "type": "int" } } },
   "shopEquip": "Usar",
   "shopEquipped": "Em uso",
@@ -84,11 +84,11 @@
   "soundVolume": "Volume dos efeitos",
 
   "scoreTitle": "Pontos",
-  "scoreLabel": "{score, plural, =1{1 ponto} other{{score} pontos}}",
+  "scoreLabel": "{score, plural, =0{0 pontos} =1{1 ponto} other{{score} pontos}}",
   "@scoreLabel": { "placeholders": { "score": { "type": "int" } } },
   "historySolvedCount": "{count, plural, =0{Nenhum número resolvido ainda} =1{1 número resolvido} other{{count} números resolvidos}}",
   "@historySolvedCount": { "placeholders": { "count": { "type": "int" } } },
-  "pointsGained": "{points, plural, =1{+1 ponto} other{+{points} pontos}}",
+  "pointsGained": "{points, plural, =0{+0 pontos} =1{+1 ponto} other{+{points} pontos}}",
   "@pointsGained": { "placeholders": { "points": { "type": "int" } } },
 
   "historyTitle": "Histórico",
@@ -195,5 +195,16 @@
   "opFloorClose": "Fecha piso",
   "opCeilOpen": "Abre teto (arredonda para cima)",
   "opCeilClose": "Fecha teto",
-  "opEquals": "Igual"
+  "opEquals": "Igual",
+
+  "loginGuest": "Jogar sem entrar",
+  "loginGuestHint": "Sem conta, seu progresso fica só neste aparelho.",
+  "accountTitle": "Conta",
+  "accountButton": "Conta",
+  "guestTitle": "Você está jogando como visitante",
+  "guestPrompt": "Entre ou crie uma conta para salvar seus números na nuvem, entrar no ranking e comprar na loja.",
+  "guestSignIn": "Entrar ou criar conta",
+  "shopNeedsAccount": "Entre com uma conta para comprar na loja.",
+  "close": "Fechar",
+  "loginOr": "ou"
 }

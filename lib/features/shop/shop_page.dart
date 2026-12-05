@@ -10,7 +10,9 @@ import '../../core/ui/pixel_clown.dart';
 import '../../l10n/gen/app_localizations.dart';
 import '../game/state/solved_store.dart';
 import '../game/ui/clown_burst.dart';
+import '../auth/account_button.dart';
 import 'account.dart';
+import 'account_repository.dart';
 import 'shop_actions.dart';
 import 'shop_catalog.dart';
 
@@ -47,6 +49,7 @@ class _ShopPageState extends ConsumerState<ShopPage> {
           BuyResult.bought => l10n.shopBought,
           BuyResult.notEnoughPoints => l10n.shopNotEnough,
           BuyResult.alreadyOwned => l10n.shopBought,
+          BuyResult.needsAccount => l10n.shopNeedsAccount,
           BuyResult.failed => l10n.shopBuyError,
         }),
       ),
@@ -75,6 +78,7 @@ class _ShopPageState extends ConsumerState<ShopPage> {
         PageFrame(
           title: l10n.shopTitle,
           children: [
+            if (ref.watch(accountRepositoryProvider) == null) ...[const GuestNotice(), const SizedBox(height: 16)],
             GamePanel(
               child: Row(
                 children: [

@@ -172,7 +172,7 @@ void main() {
     test('operators and groups', () {
       expect(
         equationToLatex(parseEquation(board('|< 1 - 4 >| = ⌊ 7 / 2 ⌋ * ∛ 1'))),
-        r'\left| 1 - 4 \right| = \left\lfloor 7 \div 2 \right\rfloor \times \sqrt[3]{1}',
+        r'\left| 1 - 4 \right| = \left\lfloor 7 / 2 \right\rfloor \times \sqrt[3]{1}',
       );
     });
     test('factorial base is braced', () {

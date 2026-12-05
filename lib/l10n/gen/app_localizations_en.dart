@@ -597,4 +597,36 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get opEquals => 'Equals';
+
+  @override
+  String get loginGuest => 'Play without signing in';
+
+  @override
+  String get loginGuestHint =>
+      'Without an account, your progress stays on this device only.';
+
+  @override
+  String get accountTitle => 'Account';
+
+  @override
+  String get accountButton => 'Account';
+
+  @override
+  String get guestTitle => 'You\'re playing as a guest';
+
+  @override
+  String get guestPrompt =>
+      'Sign in or create an account to save your numbers in the cloud, join the ranking and buy in the shop.';
+
+  @override
+  String get guestSignIn => 'Sign in or create account';
+
+  @override
+  String get shopNeedsAccount => 'Sign in with an account to buy in the shop.';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get loginOr => 'or';
 }

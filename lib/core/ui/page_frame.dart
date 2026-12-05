@@ -23,7 +23,8 @@ class PageFrame extends StatelessWidget {
       body: SafeArea(
         bottom: false,
         child: SingleChildScrollView(
-          padding: EdgeInsets.fromLTRB(16, narrow ? 24 : 40, 16, bottomInset),
+          // No celular, o título desce para não ficar atrás dos botões dos cantos.
+          padding: EdgeInsets.fromLTRB(16, narrow ? 60 : 40, 16, bottomInset),
           child: Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 640),

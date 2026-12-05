@@ -180,5 +180,16 @@
   "opFloorClose": "Close floor",
   "opCeilOpen": "Open ceiling (round up)",
   "opCeilClose": "Close ceiling",
-  "opEquals": "Equals"
+  "opEquals": "Equals",
+
+  "loginGuest": "Play without signing in",
+  "loginGuestHint": "Without an account, your progress stays on this device only.",
+  "accountTitle": "Account",
+  "accountButton": "Account",
+  "guestTitle": "You're playing as a guest",
+  "guestPrompt": "Sign in or create an account to save your numbers in the cloud, join the ranking and buy in the shop.",
+  "guestSignIn": "Sign in or create account",
+  "shopNeedsAccount": "Sign in with an account to buy in the shop.",
+  "close": "Close",
+  "loginOr": "or"
 }
